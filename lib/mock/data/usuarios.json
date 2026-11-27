@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "login": "demo",
+    "nome": "Usuário Demo",
+    "perfil": "ADMIN",
+    "ativo": 1,
+    "criadoEm": "2025-10-22T13:00:00"
+  },
+  {
+    "id": 2,
+    "login": "ana.ribeiro",
+    "nome": "Ana Ribeiro",
+    "perfil": "PROTOCOLOS",
+    "ativo": 1,
+    "criadoEm": "2025-11-11T09:00:00"
+  },
+  {
+    "id": 3,
+    "login": "carla.mendes",
+    "nome": "Carla Mendes",
+    "perfil": "ADMIN",
+    "ativo": 1,
+    "criadoEm": "2025-12-01T14:00:00"
+  },
+  {
+    "id": 4,
+    "login": "diego.alves",
+    "nome": "Diego Alves",
+    "perfil": "PROTOCOLOS",
+    "ativo": 1,
+    "criadoEm": "2026-03-21T16:00:00"
+  },
+  {
+    "id": 5,
+    "login": "bruno.lima",
+    "nome": "Bruno Lima",
+    "perfil": "IMAGENS",
+    "ativo": 1,
+    "criadoEm": "2026-04-30T09:00:00"
+  },
+  {
+    "id": 6,
+    "login": "fernanda.costa",
+    "nome": "Fernanda Costa",
+    "perfil": "IMAGENS",
+    "ativo": 1,
+    "criadoEm": "2026-07-29T17:00:00"
+  },
+  {
+    "id": 7,
+    "login": "gustavo.prado",
+    "nome": "Gustavo Prado",
+    "perfil": "PROTOCOLOS",
+    "ativo": 0,
+    "criadoEm": "2026-01-30T09:00:00"
+  },
+  {
+    "id": 8,
+    "login": "helena.martins",
+    "nome": "Helena Martins",
+    "perfil": "IMAGENS",
+    "ativo": 0,
+    "criadoEm": "2026-02-19T11:00:00"
+  }
+]

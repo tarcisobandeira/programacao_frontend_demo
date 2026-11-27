@@ -1,0 +1,608 @@
+[
+  {
+    "codItem": "MP-1001",
+    "descricao": "BOPP Transparente 20µm",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1002",
+    "descricao": "BOPP Perolizado 30µm",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1003",
+    "descricao": "PET Transparente 12µm",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1004",
+    "descricao": "PEBD Branco 60µm",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1005",
+    "descricao": "BOPP Metalizado 18µm",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1006",
+    "descricao": "PE Transparente 70µm",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1007",
+    "descricao": "PET Metalizado 12µm",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1008",
+    "descricao": "PEBD Coex 80µm",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1009",
+    "descricao": "Adesivo PU Sem Solvente",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1010",
+    "descricao": "Adesivo PU Base Solvente",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1011",
+    "descricao": "Tinta Branco NC Base Solvente",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1012",
+    "descricao": "Tinta Branco PU Base Solvente",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1013",
+    "descricao": "Tinta Branco Base Água",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1014",
+    "descricao": "Tinta Ciano NC Base Solvente",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1015",
+    "descricao": "Tinta Ciano PU Base Solvente",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1016",
+    "descricao": "Tinta Ciano Base Água",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1017",
+    "descricao": "Tinta Magenta NC Base Solvente",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1018",
+    "descricao": "Tinta Magenta PU Base Solvente",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1019",
+    "descricao": "Tinta Magenta Base Água",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1020",
+    "descricao": "Tinta Amarelo NC Base Solvente",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1021",
+    "descricao": "Tinta Amarelo PU Base Solvente",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1022",
+    "descricao": "Tinta Amarelo Base Água",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1023",
+    "descricao": "Tinta Preto NC Base Solvente",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1024",
+    "descricao": "Tinta Preto PU Base Solvente",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1025",
+    "descricao": "Tinta Preto Base Água",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1026",
+    "descricao": "Tinta Vermelho Especial NC Base Solvente",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1027",
+    "descricao": "Tinta Vermelho Especial PU Base Solvente",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1028",
+    "descricao": "Tinta Vermelho Especial Base Água",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1029",
+    "descricao": "Tinta Verde Especial NC Base Solvente",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1030",
+    "descricao": "Tinta Verde Especial PU Base Solvente",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1031",
+    "descricao": "Tinta Verde Especial Base Água",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1032",
+    "descricao": "Tinta Azul Especial NC Base Solvente",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1033",
+    "descricao": "Tinta Azul Especial PU Base Solvente",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1034",
+    "descricao": "Tinta Azul Especial Base Água",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1035",
+    "descricao": "Tinta Laranja Especial NC Base Solvente",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1036",
+    "descricao": "Tinta Laranja Especial PU Base Solvente",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1037",
+    "descricao": "Tinta Laranja Especial Base Água",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1038",
+    "descricao": "Tinta Dourado NC Base Solvente",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1039",
+    "descricao": "Tinta Dourado PU Base Solvente",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1040",
+    "descricao": "Tinta Dourado Base Água",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1041",
+    "descricao": "Tinta Prata NC Base Solvente",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1042",
+    "descricao": "Tinta Prata PU Base Solvente",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1043",
+    "descricao": "Tinta Prata Base Água",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1044",
+    "descricao": "Tinta Marrom Café NC Base Solvente",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1045",
+    "descricao": "Tinta Marrom Café PU Base Solvente",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1046",
+    "descricao": "Tinta Marrom Café Base Água",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1047",
+    "descricao": "Verniz Sobreimpressão Brilho",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1048",
+    "descricao": "Verniz Sobreimpressão Fosco",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1050",
+    "descricao": "Solvente Álcool Etílico",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "PA-70000",
+    "descricao": "Café Torrado e Moído 500g",
+    "status": "Ativo",
+    "apelido": "CAFÉ TORRADO"
+  },
+  {
+    "codItem": "PA-70013",
+    "descricao": "Café Tradicional 250g",
+    "status": "Ativo",
+    "apelido": "CAFÉ TRADICIONAL"
+  },
+  {
+    "codItem": "PA-70013-B",
+    "descricao": "Café Tradicional 250g (Exportação)",
+    "status": "Ativo",
+    "apelido": "CAFÉ TRADICIONAL"
+  },
+  {
+    "codItem": "PA-70026",
+    "descricao": "Leite em Pó Integral 400g",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "PA-70026-B",
+    "descricao": "Leite em Pó Integral 400g (Leve 3 Pague 2)",
+    "status": "Ativo",
+    "apelido": "LEITE INTEGRAL"
+  },
+  {
+    "codItem": "PA-70039",
+    "descricao": "Queijo Ralado 50g",
+    "status": "Inativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "PA-70052",
+    "descricao": "Biscoito Recheado Chocolate 140g",
+    "status": "Inativo",
+    "apelido": "BISCOITO RECHEADO"
+  },
+  {
+    "codItem": "PA-70065",
+    "descricao": "Biscoito Cream Cracker 200g",
+    "status": "Ativo",
+    "apelido": "BISCOITO CREAM"
+  },
+  {
+    "codItem": "PA-70078",
+    "descricao": "Batata Palha 120g",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "PA-70091",
+    "descricao": "Salgadinho Milho Queijo 45g",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "PA-70091-B",
+    "descricao": "Salgadinho Milho Queijo 45g (Exportação)",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "PA-70104",
+    "descricao": "Ração Cães Adultos 1kg",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "PA-70117",
+    "descricao": "Petisco Gatos 60g",
+    "status": "Ativo",
+    "apelido": "PETISCO GATOS"
+  },
+  {
+    "codItem": "PA-70117-B",
+    "descricao": "Petisco Gatos 60g (Promocional)",
+    "status": "Ativo",
+    "apelido": "PETISCO GATOS"
+  },
+  {
+    "codItem": "PA-70130",
+    "descricao": "Picolé Morango",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "PA-70130-B",
+    "descricao": "Picolé Morango (Leve 3 Pague 2)",
+    "status": "Ativo",
+    "apelido": "PICOLÉ MORANGO"
+  },
+  {
+    "codItem": "PA-70143",
+    "descricao": "Pote Sorvete Napolitano - Tampa",
+    "status": "Inativo",
+    "apelido": "POTE SORVETE"
+  },
+  {
+    "codItem": "PA-70156",
+    "descricao": "Legumes Congelados 300g",
+    "status": "Ativo",
+    "apelido": "LEGUMES CONGELADOS"
+  },
+  {
+    "codItem": "PA-70169",
+    "descricao": "Pão de Queijo Congelado 1kg",
+    "status": "Ativo",
+    "apelido": "PÃO QUEIJO"
+  },
+  {
+    "codItem": "PA-70182",
+    "descricao": "Macarrão Espaguete 500g",
+    "status": "Ativo",
+    "apelido": "MACARRÃO ESPAGUETE"
+  },
+  {
+    "codItem": "PA-70195",
+    "descricao": "Macarrão Parafuso 500g",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "PA-70208",
+    "descricao": "Lenço Umedecido 50un",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "PA-70221",
+    "descricao": "Sabonete Líquido Refil 200ml",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "PA-70234",
+    "descricao": "Cereal Matinal 300g",
+    "status": "Inativo",
+    "apelido": "CEREAL MATINAL"
+  },
+  {
+    "codItem": "PA-70234-B",
+    "descricao": "Cereal Matinal 300g (Exportação)",
+    "status": "Ativo",
+    "apelido": "CEREAL MATINAL"
+  },
+  {
+    "codItem": "PA-70247",
+    "descricao": "Granola Tradicional 800g",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "PA-70247-B",
+    "descricao": "Granola Tradicional 800g (Promocional)",
+    "status": "Ativo",
+    "apelido": "GRANOLA TRADICIONAL"
+  },
+  {
+    "codItem": "PA-70260",
+    "descricao": "Café Torrado e Moído 500g",
+    "status": "Inativo",
+    "apelido": "CAFÉ TORRADO"
+  },
+  {
+    "codItem": "PA-70273",
+    "descricao": "Café Tradicional 250g",
+    "status": "Ativo",
+    "apelido": "CAFÉ TRADICIONAL"
+  },
+  {
+    "codItem": "PA-70273-B",
+    "descricao": "Café Tradicional 250g (Leve 3 Pague 2)",
+    "status": "Ativo",
+    "apelido": "CAFÉ TRADICIONAL"
+  },
+  {
+    "codItem": "PA-70286",
+    "descricao": "Leite em Pó Integral 400g",
+    "status": "Inativo",
+    "apelido": "LEITE INTEGRAL"
+  },
+  {
+    "codItem": "PA-70299",
+    "descricao": "Queijo Ralado 50g",
+    "status": "Ativo",
+    "apelido": "QUEIJO RALADO"
+  },
+  {
+    "codItem": "PA-70312",
+    "descricao": "Biscoito Recheado Chocolate 140g",
+    "status": "Ativo",
+    "apelido": "BISCOITO RECHEADO"
+  },
+  {
+    "codItem": "PA-70312-B",
+    "descricao": "Biscoito Recheado Chocolate 140g (Leve 3 Pague 2)",
+    "status": "Ativo",
+    "apelido": "BISCOITO RECHEADO"
+  },
+  {
+    "codItem": "PA-70325",
+    "descricao": "Biscoito Cream Cracker 200g",
+    "status": "Ativo",
+    "apelido": "BISCOITO CREAM"
+  },
+  {
+    "codItem": "PA-70338",
+    "descricao": "Batata Palha 120g",
+    "status": "Ativo",
+    "apelido": "BATATA PALHA"
+  },
+  {
+    "codItem": "PA-70351",
+    "descricao": "Salgadinho Milho Queijo 45g",
+    "status": "Ativo",
+    "apelido": "SALGADINHO MILHO"
+  },
+  {
+    "codItem": "PA-70351-B",
+    "descricao": "Salgadinho Milho Queijo 45g (Exportação)",
+    "status": "Ativo",
+    "apelido": "SALGADINHO MILHO"
+  },
+  {
+    "codItem": "PA-70364",
+    "descricao": "Ração Cães Adultos 1kg",
+    "status": "Ativo",
+    "apelido": "RAÇÃO CÃES"
+  },
+  {
+    "codItem": "PA-70377",
+    "descricao": "Petisco Gatos 60g",
+    "status": "Ativo",
+    "apelido": "PETISCO GATOS"
+  },
+  {
+    "codItem": "PA-70377-B",
+    "descricao": "Petisco Gatos 60g (Promocional)",
+    "status": "Inativo",
+    "apelido": "PETISCO GATOS"
+  },
+  {
+    "codItem": "PA-70390",
+    "descricao": "Picolé Morango",
+    "status": "Ativo",
+    "apelido": "PICOLÉ MORANGO"
+  },
+  {
+    "codItem": "PA-70403",
+    "descricao": "Pote Sorvete Napolitano - Tampa",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "PA-70416",
+    "descricao": "Legumes Congelados 300g",
+    "status": "Ativo",
+    "apelido": "LEGUMES CONGELADOS"
+  },
+  {
+    "codItem": "PA-70429",
+    "descricao": "Pão de Queijo Congelado 1kg",
+    "status": "Ativo",
+    "apelido": "PÃO QUEIJO"
+  },
+  {
+    "codItem": "PA-70429-B",
+    "descricao": "Pão de Queijo Congelado 1kg (Exportação)",
+    "status": "Ativo",
+    "apelido": ""
+  },
+  {
+    "codItem": "PA-70442",
+    "descricao": "Macarrão Espaguete 500g",
+    "status": "Ativo",
+    "apelido": "MACARRÃO ESPAGUETE"
+  },
+  {
+    "codItem": "PA-70442-B",
+    "descricao": "Macarrão Espaguete 500g (Exportação)",
+    "status": "Ativo",
+    "apelido": "MACARRÃO ESPAGUETE"
+  },
+  {
+    "codItem": "PA-70455",
+    "descricao": "Macarrão Parafuso 500g",
+    "status": "Ativo",
+    "apelido": "MACARRÃO PARAFUSO"
+  }
+]

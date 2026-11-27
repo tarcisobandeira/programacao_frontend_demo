@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "nome": "Parâmetros de Impressão",
+    "corpo": "{\"colunas\":[{\"id\":\"param\",\"nome\":\"Parâmetro\",\"tipo\":\"texto\"},{\"id\":\"valor\",\"nome\":\"Valor\",\"tipo\":\"texto\"},{\"id\":\"tol\",\"nome\":\"Tolerância\",\"tipo\":\"texto\"}],\"linhas\":[{\"label\":\"Velocidade (m/min)\",\"obrigatorio\":true},{\"label\":\"Temperatura de secagem (°C)\",\"obrigatorio\":true},{\"label\":\"Tensão desbobinador (N)\"},{\"label\":\"Tensão rebobinador (N)\"},{\"label\":\"Viscosidade da tinta (s Copo Zahn 2)\"},{\"label\":\"Tratamento corona (dyn/cm)\",\"codRecursos\":[\"IMP-01\",\"IMP-03\"]},{\"label\":\"Pressão do raclete (bar)\",\"codRecursos\":[\"IMP-02\",\"IMP-04\"]}]}",
+    "criadoPor": "demo",
+    "criadoEm": "2026-07-14T16:00:00",
+    "alteradoPor": "ana.ribeiro",
+    "alteradoEm": "2026-09-27T10:00:00",
+    "ativo": 1
+  },
+  {
+    "id": 2,
+    "nome": "Parâmetros de Laminação",
+    "corpo": "{\"colunas\":[{\"id\":\"param\",\"nome\":\"Parâmetro\",\"tipo\":\"texto\"},{\"id\":\"valor\",\"nome\":\"Valor\",\"tipo\":\"texto\"},{\"id\":\"tol\",\"nome\":\"Tolerância\",\"tipo\":\"texto\"}],\"linhas\":[{\"label\":\"Adesivo\",\"obrigatorio\":true},{\"label\":\"Gramatura de adesivo (g/m²)\",\"obrigatorio\":true},{\"label\":\"Temperatura do cilindro laminador (°C)\"},{\"label\":\"Pressão de laminação (bar)\"},{\"label\":\"Tempo de cura (h)\"}]}",
+    "criadoPor": "ana.ribeiro",
+    "criadoEm": "2026-07-16T11:00:00",
+    "alteradoPor": null,
+    "alteradoEm": null,
+    "ativo": 1
+  },
+  {
+    "id": 3,
+    "nome": "Rebobinagem e Corte",
+    "corpo": "{\"colunas\":[{\"id\":\"param\",\"nome\":\"Parâmetro\",\"tipo\":\"texto\"},{\"id\":\"valor\",\"nome\":\"Valor\",\"tipo\":\"texto\"},{\"id\":\"obs\",\"nome\":\"Observação\",\"tipo\":\"texto\"}],\"linhas\":[{\"label\":\"Largura da bobina (mm)\",\"obrigatorio\":true},{\"label\":\"Diâmetro externo máx. (mm)\"},{\"label\":\"Diâmetro do tubete (pol)\"},{\"label\":\"Emendas por bobina (máx.)\"},{\"label\":\"Sentido de desbobinamento\"}]}",
+    "criadoPor": "carla.mendes",
+    "criadoEm": "2026-07-10T11:00:00",
+    "alteradoPor": "diego.alves",
+    "alteradoEm": "2026-10-18T09:00:00",
+    "ativo": 1
+  },
+  {
+    "id": 4,
+    "nome": "Controle de Qualidade",
+    "corpo": "{\"colunas\":[{\"id\":\"item\",\"nome\":\"Item\",\"tipo\":\"texto\"},{\"id\":\"espec\",\"nome\":\"Especificação\",\"tipo\":\"texto\"},{\"id\":\"metodo\",\"nome\":\"Método\",\"tipo\":\"texto\"},{\"id\":\"freq\",\"nome\":\"Frequência\",\"tipo\":\"texto\"}],\"linhas\":[{\"label\":\"Registro de cores\"},{\"label\":\"Delta E vs. padrão\",\"obrigatorio\":true},{\"label\":\"Aderência da tinta\"},{\"label\":\"Solvente residual (mg/m²)\"}]}",
+    "criadoPor": "diego.alves",
+    "criadoEm": "2026-05-24T10:00:00",
+    "alteradoPor": null,
+    "alteradoEm": null,
+    "ativo": 1
+  }
+]

@@ -1,0 +1,4448 @@
+[
+  {
+    "id": 1,
+    "codItem": "MP-1004",
+    "descricao": "PEBD Branco 60µm",
+    "quantidade": 756,
+    "unidade": "KG",
+    "numOrdem": "261001",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 2,
+    "codItem": "MP-1014",
+    "descricao": "Tinta Ciano NC Base Solvente",
+    "quantidade": 21,
+    "unidade": "KG",
+    "numOrdem": "261001",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 3,
+    "codItem": "MP-1017",
+    "descricao": "Tinta Magenta NC Base Solvente",
+    "quantidade": 21,
+    "unidade": "KG",
+    "numOrdem": "261001",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 4,
+    "codItem": "MP-1020",
+    "descricao": "Tinta Amarelo NC Base Solvente",
+    "quantidade": 21,
+    "unidade": "KG",
+    "numOrdem": "261001",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 5,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 41,
+    "unidade": "KG",
+    "numOrdem": "261001",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 6,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 9,
+    "unidade": "UN",
+    "numOrdem": "261001",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 7,
+    "codItem": "MP-1002",
+    "descricao": "BOPP Perolizado 30µm",
+    "quantidade": 410,
+    "unidade": "KG",
+    "numOrdem": "261005",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 8,
+    "codItem": "MP-1014",
+    "descricao": "Tinta Ciano NC Base Solvente",
+    "quantidade": 11,
+    "unidade": "KG",
+    "numOrdem": "261005",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 9,
+    "codItem": "MP-1017",
+    "descricao": "Tinta Magenta NC Base Solvente",
+    "quantidade": 11,
+    "unidade": "KG",
+    "numOrdem": "261005",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 10,
+    "codItem": "MP-1020",
+    "descricao": "Tinta Amarelo NC Base Solvente",
+    "quantidade": 11,
+    "unidade": "KG",
+    "numOrdem": "261005",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 11,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 22,
+    "unidade": "KG",
+    "numOrdem": "261005",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 12,
+    "codItem": "MP-1002",
+    "descricao": "BOPP Perolizado 30µm",
+    "quantidade": 347,
+    "unidade": "KG",
+    "numOrdem": "261006",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 13,
+    "codItem": "MP-1014",
+    "descricao": "Tinta Ciano NC Base Solvente",
+    "quantidade": 9,
+    "unidade": "KG",
+    "numOrdem": "261006",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 14,
+    "codItem": "MP-1017",
+    "descricao": "Tinta Magenta NC Base Solvente",
+    "quantidade": 9,
+    "unidade": "KG",
+    "numOrdem": "261006",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 15,
+    "codItem": "MP-1020",
+    "descricao": "Tinta Amarelo NC Base Solvente",
+    "quantidade": 9,
+    "unidade": "KG",
+    "numOrdem": "261006",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 16,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 19,
+    "unidade": "KG",
+    "numOrdem": "261006",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 17,
+    "codItem": "MP-1003",
+    "descricao": "PET Transparente 12µm",
+    "quantidade": 794,
+    "unidade": "KG",
+    "numOrdem": "261011",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 18,
+    "codItem": "MP-1016",
+    "descricao": "Tinta Ciano Base Água",
+    "quantidade": 22,
+    "unidade": "KG",
+    "numOrdem": "261011",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 19,
+    "codItem": "MP-1019",
+    "descricao": "Tinta Magenta Base Água",
+    "quantidade": 22,
+    "unidade": "KG",
+    "numOrdem": "261011",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 20,
+    "codItem": "MP-1022",
+    "descricao": "Tinta Amarelo Base Água",
+    "quantidade": 22,
+    "unidade": "KG",
+    "numOrdem": "261011",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 21,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 43,
+    "unidade": "KG",
+    "numOrdem": "261011",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 22,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 5,
+    "unidade": "UN",
+    "numOrdem": "261012",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 23,
+    "codItem": "MP-1003",
+    "descricao": "PET Transparente 12µm",
+    "quantidade": 1600,
+    "unidade": "KG",
+    "numOrdem": "261016",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 24,
+    "codItem": "MP-1015",
+    "descricao": "Tinta Ciano PU Base Solvente",
+    "quantidade": 44,
+    "unidade": "KG",
+    "numOrdem": "261016",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 25,
+    "codItem": "MP-1018",
+    "descricao": "Tinta Magenta PU Base Solvente",
+    "quantidade": 44,
+    "unidade": "KG",
+    "numOrdem": "261016",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 26,
+    "codItem": "MP-1021",
+    "descricao": "Tinta Amarelo PU Base Solvente",
+    "quantidade": 44,
+    "unidade": "KG",
+    "numOrdem": "261016",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 27,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 87,
+    "unidade": "KG",
+    "numOrdem": "261016",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 28,
+    "codItem": "MP-1005",
+    "descricao": "BOPP Metalizado 18µm",
+    "quantidade": 1164,
+    "unidade": "KG",
+    "numOrdem": "261016",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 29,
+    "codItem": "MP-1009",
+    "descricao": "Adesivo PU Sem Solvente",
+    "quantidade": 58,
+    "unidade": "KG",
+    "numOrdem": "261016",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 30,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 10,
+    "unidade": "UN",
+    "numOrdem": "261016",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 31,
+    "codItem": "MP-1002",
+    "descricao": "BOPP Perolizado 30µm",
+    "quantidade": 2481,
+    "unidade": "KG",
+    "numOrdem": "261020",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 32,
+    "codItem": "MP-1014",
+    "descricao": "Tinta Ciano NC Base Solvente",
+    "quantidade": 68,
+    "unidade": "KG",
+    "numOrdem": "261020",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 33,
+    "codItem": "MP-1017",
+    "descricao": "Tinta Magenta NC Base Solvente",
+    "quantidade": 68,
+    "unidade": "KG",
+    "numOrdem": "261020",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 34,
+    "codItem": "MP-1020",
+    "descricao": "Tinta Amarelo NC Base Solvente",
+    "quantidade": 68,
+    "unidade": "KG",
+    "numOrdem": "261020",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 35,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 135,
+    "unidade": "KG",
+    "numOrdem": "261020",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 36,
+    "codItem": "MP-1006",
+    "descricao": "PE Transparente 70µm",
+    "quantidade": 1804,
+    "unidade": "KG",
+    "numOrdem": "261020",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 37,
+    "codItem": "MP-1010",
+    "descricao": "Adesivo PU Base Solvente",
+    "quantidade": 90,
+    "unidade": "KG",
+    "numOrdem": "261020",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 38,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 14,
+    "unidade": "UN",
+    "numOrdem": "261020",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 39,
+    "codItem": "MP-1001",
+    "descricao": "BOPP Transparente 20µm",
+    "quantidade": 1751,
+    "unidade": "KG",
+    "numOrdem": "261022",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 40,
+    "codItem": "MP-1014",
+    "descricao": "Tinta Ciano NC Base Solvente",
+    "quantidade": 48,
+    "unidade": "KG",
+    "numOrdem": "261022",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 41,
+    "codItem": "MP-1017",
+    "descricao": "Tinta Magenta NC Base Solvente",
+    "quantidade": 48,
+    "unidade": "KG",
+    "numOrdem": "261022",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 42,
+    "codItem": "MP-1020",
+    "descricao": "Tinta Amarelo NC Base Solvente",
+    "quantidade": 48,
+    "unidade": "KG",
+    "numOrdem": "261022",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 43,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 95,
+    "unidade": "KG",
+    "numOrdem": "261022",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 44,
+    "codItem": "MP-1008",
+    "descricao": "PEBD Coex 80µm",
+    "quantidade": 1273,
+    "unidade": "KG",
+    "numOrdem": "261022",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 45,
+    "codItem": "MP-1010",
+    "descricao": "Adesivo PU Base Solvente",
+    "quantidade": 64,
+    "unidade": "KG",
+    "numOrdem": "261022",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 46,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 11,
+    "unidade": "UN",
+    "numOrdem": "261022",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 47,
+    "codItem": "MP-1002",
+    "descricao": "BOPP Perolizado 30µm",
+    "quantidade": 904,
+    "unidade": "KG",
+    "numOrdem": "261024",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 48,
+    "codItem": "MP-1015",
+    "descricao": "Tinta Ciano PU Base Solvente",
+    "quantidade": 25,
+    "unidade": "KG",
+    "numOrdem": "261024",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 49,
+    "codItem": "MP-1018",
+    "descricao": "Tinta Magenta PU Base Solvente",
+    "quantidade": 25,
+    "unidade": "KG",
+    "numOrdem": "261024",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 50,
+    "codItem": "MP-1021",
+    "descricao": "Tinta Amarelo PU Base Solvente",
+    "quantidade": 25,
+    "unidade": "KG",
+    "numOrdem": "261024",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 51,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 49,
+    "unidade": "KG",
+    "numOrdem": "261024",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 52,
+    "codItem": "MP-1005",
+    "descricao": "BOPP Metalizado 18µm",
+    "quantidade": 658,
+    "unidade": "KG",
+    "numOrdem": "261024",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 53,
+    "codItem": "MP-1010",
+    "descricao": "Adesivo PU Base Solvente",
+    "quantidade": 33,
+    "unidade": "KG",
+    "numOrdem": "261024",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 54,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 5,
+    "unidade": "UN",
+    "numOrdem": "261024",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 55,
+    "codItem": "MP-1003",
+    "descricao": "PET Transparente 12µm",
+    "quantidade": 1175,
+    "unidade": "KG",
+    "numOrdem": "261028",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 56,
+    "codItem": "MP-1016",
+    "descricao": "Tinta Ciano Base Água",
+    "quantidade": 32,
+    "unidade": "KG",
+    "numOrdem": "261028",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 57,
+    "codItem": "MP-1019",
+    "descricao": "Tinta Magenta Base Água",
+    "quantidade": 32,
+    "unidade": "KG",
+    "numOrdem": "261028",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 58,
+    "codItem": "MP-1022",
+    "descricao": "Tinta Amarelo Base Água",
+    "quantidade": 32,
+    "unidade": "KG",
+    "numOrdem": "261028",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 59,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 64,
+    "unidade": "KG",
+    "numOrdem": "261028",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 60,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 14,
+    "unidade": "UN",
+    "numOrdem": "261028",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 61,
+    "codItem": "MP-1001",
+    "descricao": "BOPP Transparente 20µm",
+    "quantidade": 1767,
+    "unidade": "KG",
+    "numOrdem": "261030",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 62,
+    "codItem": "MP-1012",
+    "descricao": "Tinta Branco PU Base Solvente",
+    "quantidade": 48,
+    "unidade": "KG",
+    "numOrdem": "261030",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 63,
+    "codItem": "MP-1015",
+    "descricao": "Tinta Ciano PU Base Solvente",
+    "quantidade": 48,
+    "unidade": "KG",
+    "numOrdem": "261030",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 64,
+    "codItem": "MP-1018",
+    "descricao": "Tinta Magenta PU Base Solvente",
+    "quantidade": 48,
+    "unidade": "KG",
+    "numOrdem": "261030",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 65,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 96,
+    "unidade": "KG",
+    "numOrdem": "261030",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 66,
+    "codItem": "MP-1006",
+    "descricao": "PE Transparente 70µm",
+    "quantidade": 1285,
+    "unidade": "KG",
+    "numOrdem": "261030",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 67,
+    "codItem": "MP-1009",
+    "descricao": "Adesivo PU Sem Solvente",
+    "quantidade": 64,
+    "unidade": "KG",
+    "numOrdem": "261030",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 68,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 12,
+    "unidade": "UN",
+    "numOrdem": "261030",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 69,
+    "codItem": "MP-1001",
+    "descricao": "BOPP Transparente 20µm",
+    "quantidade": 185,
+    "unidade": "KG",
+    "numOrdem": "261033",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 70,
+    "codItem": "MP-1013",
+    "descricao": "Tinta Branco Base Água",
+    "quantidade": 5,
+    "unidade": "KG",
+    "numOrdem": "261033",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 71,
+    "codItem": "MP-1016",
+    "descricao": "Tinta Ciano Base Água",
+    "quantidade": 5,
+    "unidade": "KG",
+    "numOrdem": "261033",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 72,
+    "codItem": "MP-1019",
+    "descricao": "Tinta Magenta Base Água",
+    "quantidade": 5,
+    "unidade": "KG",
+    "numOrdem": "261033",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 73,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 10,
+    "unidade": "KG",
+    "numOrdem": "261033",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 74,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 3,
+    "unidade": "UN",
+    "numOrdem": "261033",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 75,
+    "codItem": "MP-1003",
+    "descricao": "PET Transparente 12µm",
+    "quantidade": 308,
+    "unidade": "KG",
+    "numOrdem": "261037",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 76,
+    "codItem": "MP-1014",
+    "descricao": "Tinta Ciano NC Base Solvente",
+    "quantidade": 8,
+    "unidade": "KG",
+    "numOrdem": "261037",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 77,
+    "codItem": "MP-1017",
+    "descricao": "Tinta Magenta NC Base Solvente",
+    "quantidade": 8,
+    "unidade": "KG",
+    "numOrdem": "261037",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 78,
+    "codItem": "MP-1020",
+    "descricao": "Tinta Amarelo NC Base Solvente",
+    "quantidade": 8,
+    "unidade": "KG",
+    "numOrdem": "261037",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 79,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 17,
+    "unidade": "KG",
+    "numOrdem": "261037",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 80,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 4,
+    "unidade": "UN",
+    "numOrdem": "261037",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 81,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 10,
+    "unidade": "UN",
+    "numOrdem": "261040",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 82,
+    "codItem": "MP-1002",
+    "descricao": "BOPP Perolizado 30µm",
+    "quantidade": 196,
+    "unidade": "KG",
+    "numOrdem": "261043",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 83,
+    "codItem": "MP-1015",
+    "descricao": "Tinta Ciano PU Base Solvente",
+    "quantidade": 5,
+    "unidade": "KG",
+    "numOrdem": "261043",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 84,
+    "codItem": "MP-1018",
+    "descricao": "Tinta Magenta PU Base Solvente",
+    "quantidade": 5,
+    "unidade": "KG",
+    "numOrdem": "261043",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 85,
+    "codItem": "MP-1021",
+    "descricao": "Tinta Amarelo PU Base Solvente",
+    "quantidade": 5,
+    "unidade": "KG",
+    "numOrdem": "261043",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 86,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 11,
+    "unidade": "KG",
+    "numOrdem": "261043",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 87,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 3,
+    "unidade": "UN",
+    "numOrdem": "261043",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 88,
+    "codItem": "MP-1001",
+    "descricao": "BOPP Transparente 20µm",
+    "quantidade": 744,
+    "unidade": "KG",
+    "numOrdem": "261045",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 89,
+    "codItem": "MP-1011",
+    "descricao": "Tinta Branco NC Base Solvente",
+    "quantidade": 20,
+    "unidade": "KG",
+    "numOrdem": "261045",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 90,
+    "codItem": "MP-1014",
+    "descricao": "Tinta Ciano NC Base Solvente",
+    "quantidade": 20,
+    "unidade": "KG",
+    "numOrdem": "261045",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 91,
+    "codItem": "MP-1017",
+    "descricao": "Tinta Magenta NC Base Solvente",
+    "quantidade": 20,
+    "unidade": "KG",
+    "numOrdem": "261045",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 92,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 41,
+    "unidade": "KG",
+    "numOrdem": "261045",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 93,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 9,
+    "unidade": "UN",
+    "numOrdem": "261045",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 94,
+    "codItem": "MP-1001",
+    "descricao": "BOPP Transparente 20µm",
+    "quantidade": 1001,
+    "unidade": "KG",
+    "numOrdem": "261050",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 95,
+    "codItem": "MP-1011",
+    "descricao": "Tinta Branco NC Base Solvente",
+    "quantidade": 27,
+    "unidade": "KG",
+    "numOrdem": "261050",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 96,
+    "codItem": "MP-1014",
+    "descricao": "Tinta Ciano NC Base Solvente",
+    "quantidade": 27,
+    "unidade": "KG",
+    "numOrdem": "261050",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 97,
+    "codItem": "MP-1017",
+    "descricao": "Tinta Magenta NC Base Solvente",
+    "quantidade": 27,
+    "unidade": "KG",
+    "numOrdem": "261050",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 98,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 55,
+    "unidade": "KG",
+    "numOrdem": "261050",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 99,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 14,
+    "unidade": "UN",
+    "numOrdem": "261050",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 100,
+    "codItem": "MP-1001",
+    "descricao": "BOPP Transparente 20µm",
+    "quantidade": 776,
+    "unidade": "KG",
+    "numOrdem": "261053",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 101,
+    "codItem": "MP-1015",
+    "descricao": "Tinta Ciano PU Base Solvente",
+    "quantidade": 21,
+    "unidade": "KG",
+    "numOrdem": "261053",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 102,
+    "codItem": "MP-1018",
+    "descricao": "Tinta Magenta PU Base Solvente",
+    "quantidade": 21,
+    "unidade": "KG",
+    "numOrdem": "261053",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 103,
+    "codItem": "MP-1021",
+    "descricao": "Tinta Amarelo PU Base Solvente",
+    "quantidade": 21,
+    "unidade": "KG",
+    "numOrdem": "261053",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 104,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 42,
+    "unidade": "KG",
+    "numOrdem": "261053",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 105,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 9,
+    "unidade": "UN",
+    "numOrdem": "261053",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 106,
+    "codItem": "MP-1003",
+    "descricao": "PET Transparente 12µm",
+    "quantidade": 1596,
+    "unidade": "KG",
+    "numOrdem": "261056",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 107,
+    "codItem": "MP-1014",
+    "descricao": "Tinta Ciano NC Base Solvente",
+    "quantidade": 44,
+    "unidade": "KG",
+    "numOrdem": "261056",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 108,
+    "codItem": "MP-1017",
+    "descricao": "Tinta Magenta NC Base Solvente",
+    "quantidade": 44,
+    "unidade": "KG",
+    "numOrdem": "261056",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 109,
+    "codItem": "MP-1020",
+    "descricao": "Tinta Amarelo NC Base Solvente",
+    "quantidade": 44,
+    "unidade": "KG",
+    "numOrdem": "261056",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 110,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 87,
+    "unidade": "KG",
+    "numOrdem": "261056",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 111,
+    "codItem": "MP-1006",
+    "descricao": "PE Transparente 70µm",
+    "quantidade": 1160,
+    "unidade": "KG",
+    "numOrdem": "261056",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 112,
+    "codItem": "MP-1009",
+    "descricao": "Adesivo PU Sem Solvente",
+    "quantidade": 58,
+    "unidade": "KG",
+    "numOrdem": "261056",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 113,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 12,
+    "unidade": "UN",
+    "numOrdem": "261056",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 114,
+    "codItem": "MP-1003",
+    "descricao": "PET Transparente 12µm",
+    "quantidade": 615,
+    "unidade": "KG",
+    "numOrdem": "261057",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 115,
+    "codItem": "MP-1011",
+    "descricao": "Tinta Branco NC Base Solvente",
+    "quantidade": 17,
+    "unidade": "KG",
+    "numOrdem": "261057",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 116,
+    "codItem": "MP-1014",
+    "descricao": "Tinta Ciano NC Base Solvente",
+    "quantidade": 17,
+    "unidade": "KG",
+    "numOrdem": "261057",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 117,
+    "codItem": "MP-1017",
+    "descricao": "Tinta Magenta NC Base Solvente",
+    "quantidade": 17,
+    "unidade": "KG",
+    "numOrdem": "261057",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 118,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 34,
+    "unidade": "KG",
+    "numOrdem": "261057",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 119,
+    "codItem": "MP-1007",
+    "descricao": "PET Metalizado 12µm",
+    "quantidade": 447,
+    "unidade": "KG",
+    "numOrdem": "261057",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 120,
+    "codItem": "MP-1009",
+    "descricao": "Adesivo PU Sem Solvente",
+    "quantidade": 22,
+    "unidade": "KG",
+    "numOrdem": "261057",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 121,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 5,
+    "unidade": "UN",
+    "numOrdem": "261057",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 122,
+    "codItem": "MP-1002",
+    "descricao": "BOPP Perolizado 30µm",
+    "quantidade": 1025,
+    "unidade": "KG",
+    "numOrdem": "261062",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 123,
+    "codItem": "MP-1014",
+    "descricao": "Tinta Ciano NC Base Solvente",
+    "quantidade": 28,
+    "unidade": "KG",
+    "numOrdem": "261062",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 124,
+    "codItem": "MP-1017",
+    "descricao": "Tinta Magenta NC Base Solvente",
+    "quantidade": 28,
+    "unidade": "KG",
+    "numOrdem": "261062",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 125,
+    "codItem": "MP-1020",
+    "descricao": "Tinta Amarelo NC Base Solvente",
+    "quantidade": 28,
+    "unidade": "KG",
+    "numOrdem": "261062",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 126,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 56,
+    "unidade": "KG",
+    "numOrdem": "261062",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 127,
+    "codItem": "MP-1006",
+    "descricao": "PE Transparente 70µm",
+    "quantidade": 746,
+    "unidade": "KG",
+    "numOrdem": "261062",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 128,
+    "codItem": "MP-1010",
+    "descricao": "Adesivo PU Base Solvente",
+    "quantidade": 37,
+    "unidade": "KG",
+    "numOrdem": "261062",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 129,
+    "codItem": "MP-1001",
+    "descricao": "BOPP Transparente 20µm",
+    "quantidade": 806,
+    "unidade": "KG",
+    "numOrdem": "261064",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 130,
+    "codItem": "MP-1015",
+    "descricao": "Tinta Ciano PU Base Solvente",
+    "quantidade": 22,
+    "unidade": "KG",
+    "numOrdem": "261064",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 131,
+    "codItem": "MP-1018",
+    "descricao": "Tinta Magenta PU Base Solvente",
+    "quantidade": 22,
+    "unidade": "KG",
+    "numOrdem": "261064",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 132,
+    "codItem": "MP-1021",
+    "descricao": "Tinta Amarelo PU Base Solvente",
+    "quantidade": 22,
+    "unidade": "KG",
+    "numOrdem": "261064",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 133,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 44,
+    "unidade": "KG",
+    "numOrdem": "261064",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 134,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 13,
+    "unidade": "UN",
+    "numOrdem": "261064",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 135,
+    "codItem": "MP-1003",
+    "descricao": "PET Transparente 12µm",
+    "quantidade": 2690,
+    "unidade": "KG",
+    "numOrdem": "261067",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 136,
+    "codItem": "MP-1011",
+    "descricao": "Tinta Branco NC Base Solvente",
+    "quantidade": 73,
+    "unidade": "KG",
+    "numOrdem": "261067",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 137,
+    "codItem": "MP-1014",
+    "descricao": "Tinta Ciano NC Base Solvente",
+    "quantidade": 73,
+    "unidade": "KG",
+    "numOrdem": "261067",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 138,
+    "codItem": "MP-1017",
+    "descricao": "Tinta Magenta NC Base Solvente",
+    "quantidade": 73,
+    "unidade": "KG",
+    "numOrdem": "261067",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 139,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 147,
+    "unidade": "KG",
+    "numOrdem": "261067",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 140,
+    "codItem": "MP-1005",
+    "descricao": "BOPP Metalizado 18µm",
+    "quantidade": 1956,
+    "unidade": "KG",
+    "numOrdem": "261067",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 141,
+    "codItem": "MP-1009",
+    "descricao": "Adesivo PU Sem Solvente",
+    "quantidade": 98,
+    "unidade": "KG",
+    "numOrdem": "261067",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 142,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 15,
+    "unidade": "UN",
+    "numOrdem": "261067",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 143,
+    "codItem": "MP-1002",
+    "descricao": "BOPP Perolizado 30µm",
+    "quantidade": 1144,
+    "unidade": "KG",
+    "numOrdem": "261071",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 144,
+    "codItem": "MP-1015",
+    "descricao": "Tinta Ciano PU Base Solvente",
+    "quantidade": 31,
+    "unidade": "KG",
+    "numOrdem": "261071",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 145,
+    "codItem": "MP-1018",
+    "descricao": "Tinta Magenta PU Base Solvente",
+    "quantidade": 31,
+    "unidade": "KG",
+    "numOrdem": "261071",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 146,
+    "codItem": "MP-1021",
+    "descricao": "Tinta Amarelo PU Base Solvente",
+    "quantidade": 31,
+    "unidade": "KG",
+    "numOrdem": "261071",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 147,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 62,
+    "unidade": "KG",
+    "numOrdem": "261071",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 148,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 15,
+    "unidade": "UN",
+    "numOrdem": "261071",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 149,
+    "codItem": "MP-1004",
+    "descricao": "PEBD Branco 60µm",
+    "quantidade": 1112,
+    "unidade": "KG",
+    "numOrdem": "261073",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 150,
+    "codItem": "MP-1011",
+    "descricao": "Tinta Branco NC Base Solvente",
+    "quantidade": 30,
+    "unidade": "KG",
+    "numOrdem": "261073",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 151,
+    "codItem": "MP-1014",
+    "descricao": "Tinta Ciano NC Base Solvente",
+    "quantidade": 30,
+    "unidade": "KG",
+    "numOrdem": "261073",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 152,
+    "codItem": "MP-1017",
+    "descricao": "Tinta Magenta NC Base Solvente",
+    "quantidade": 30,
+    "unidade": "KG",
+    "numOrdem": "261073",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 153,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 61,
+    "unidade": "KG",
+    "numOrdem": "261073",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 154,
+    "codItem": "MP-1001",
+    "descricao": "BOPP Transparente 20µm",
+    "quantidade": 1073,
+    "unidade": "KG",
+    "numOrdem": "261076",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 155,
+    "codItem": "MP-1012",
+    "descricao": "Tinta Branco PU Base Solvente",
+    "quantidade": 29,
+    "unidade": "KG",
+    "numOrdem": "261076",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 156,
+    "codItem": "MP-1015",
+    "descricao": "Tinta Ciano PU Base Solvente",
+    "quantidade": 29,
+    "unidade": "KG",
+    "numOrdem": "261076",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 157,
+    "codItem": "MP-1018",
+    "descricao": "Tinta Magenta PU Base Solvente",
+    "quantidade": 29,
+    "unidade": "KG",
+    "numOrdem": "261076",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 158,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 59,
+    "unidade": "KG",
+    "numOrdem": "261076",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 159,
+    "codItem": "MP-1008",
+    "descricao": "PEBD Coex 80µm",
+    "quantidade": 780,
+    "unidade": "KG",
+    "numOrdem": "261076",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 160,
+    "codItem": "MP-1009",
+    "descricao": "Adesivo PU Sem Solvente",
+    "quantidade": 39,
+    "unidade": "KG",
+    "numOrdem": "261076",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 161,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 7,
+    "unidade": "UN",
+    "numOrdem": "261076",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 162,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 12,
+    "unidade": "UN",
+    "numOrdem": "261078",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 163,
+    "codItem": "MP-1002",
+    "descricao": "BOPP Perolizado 30µm",
+    "quantidade": 397,
+    "unidade": "KG",
+    "numOrdem": "261082",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 164,
+    "codItem": "MP-1014",
+    "descricao": "Tinta Ciano NC Base Solvente",
+    "quantidade": 11,
+    "unidade": "KG",
+    "numOrdem": "261082",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 165,
+    "codItem": "MP-1017",
+    "descricao": "Tinta Magenta NC Base Solvente",
+    "quantidade": 11,
+    "unidade": "KG",
+    "numOrdem": "261082",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 166,
+    "codItem": "MP-1020",
+    "descricao": "Tinta Amarelo NC Base Solvente",
+    "quantidade": 11,
+    "unidade": "KG",
+    "numOrdem": "261082",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 167,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 22,
+    "unidade": "KG",
+    "numOrdem": "261082",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 168,
+    "codItem": "MP-1001",
+    "descricao": "BOPP Transparente 20µm",
+    "quantidade": 876,
+    "unidade": "KG",
+    "numOrdem": "261086",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 169,
+    "codItem": "MP-1011",
+    "descricao": "Tinta Branco NC Base Solvente",
+    "quantidade": 24,
+    "unidade": "KG",
+    "numOrdem": "261086",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 170,
+    "codItem": "MP-1014",
+    "descricao": "Tinta Ciano NC Base Solvente",
+    "quantidade": 24,
+    "unidade": "KG",
+    "numOrdem": "261086",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 171,
+    "codItem": "MP-1017",
+    "descricao": "Tinta Magenta NC Base Solvente",
+    "quantidade": 24,
+    "unidade": "KG",
+    "numOrdem": "261086",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 172,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 48,
+    "unidade": "KG",
+    "numOrdem": "261086",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 173,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 10,
+    "unidade": "UN",
+    "numOrdem": "261086",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 174,
+    "codItem": "MP-1001",
+    "descricao": "BOPP Transparente 20µm",
+    "quantidade": 1450,
+    "unidade": "KG",
+    "numOrdem": "261088",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 175,
+    "codItem": "MP-1016",
+    "descricao": "Tinta Ciano Base Água",
+    "quantidade": 40,
+    "unidade": "KG",
+    "numOrdem": "261088",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 176,
+    "codItem": "MP-1019",
+    "descricao": "Tinta Magenta Base Água",
+    "quantidade": 40,
+    "unidade": "KG",
+    "numOrdem": "261088",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 177,
+    "codItem": "MP-1022",
+    "descricao": "Tinta Amarelo Base Água",
+    "quantidade": 40,
+    "unidade": "KG",
+    "numOrdem": "261088",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 178,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 79,
+    "unidade": "KG",
+    "numOrdem": "261088",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 179,
+    "codItem": "MP-1008",
+    "descricao": "PEBD Coex 80µm",
+    "quantidade": 1055,
+    "unidade": "KG",
+    "numOrdem": "261088",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 180,
+    "codItem": "MP-1009",
+    "descricao": "Adesivo PU Sem Solvente",
+    "quantidade": 53,
+    "unidade": "KG",
+    "numOrdem": "261088",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 181,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 10,
+    "unidade": "UN",
+    "numOrdem": "261088",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 182,
+    "codItem": "MP-1001",
+    "descricao": "BOPP Transparente 20µm",
+    "quantidade": 897,
+    "unidade": "KG",
+    "numOrdem": "261090",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 183,
+    "codItem": "MP-1012",
+    "descricao": "Tinta Branco PU Base Solvente",
+    "quantidade": 24,
+    "unidade": "KG",
+    "numOrdem": "261090",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 184,
+    "codItem": "MP-1015",
+    "descricao": "Tinta Ciano PU Base Solvente",
+    "quantidade": 24,
+    "unidade": "KG",
+    "numOrdem": "261090",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 185,
+    "codItem": "MP-1018",
+    "descricao": "Tinta Magenta PU Base Solvente",
+    "quantidade": 24,
+    "unidade": "KG",
+    "numOrdem": "261090",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 186,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 49,
+    "unidade": "KG",
+    "numOrdem": "261090",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 187,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 11,
+    "unidade": "UN",
+    "numOrdem": "261090",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 188,
+    "codItem": "MP-1004",
+    "descricao": "PEBD Branco 60µm",
+    "quantidade": 2107,
+    "unidade": "KG",
+    "numOrdem": "261093",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 189,
+    "codItem": "MP-1012",
+    "descricao": "Tinta Branco PU Base Solvente",
+    "quantidade": 57,
+    "unidade": "KG",
+    "numOrdem": "261093",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 190,
+    "codItem": "MP-1015",
+    "descricao": "Tinta Ciano PU Base Solvente",
+    "quantidade": 57,
+    "unidade": "KG",
+    "numOrdem": "261093",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 191,
+    "codItem": "MP-1018",
+    "descricao": "Tinta Magenta PU Base Solvente",
+    "quantidade": 57,
+    "unidade": "KG",
+    "numOrdem": "261093",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 192,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 115,
+    "unidade": "KG",
+    "numOrdem": "261093",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 193,
+    "codItem": "MP-1007",
+    "descricao": "PET Metalizado 12µm",
+    "quantidade": 1532,
+    "unidade": "KG",
+    "numOrdem": "261093",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 194,
+    "codItem": "MP-1009",
+    "descricao": "Adesivo PU Sem Solvente",
+    "quantidade": 77,
+    "unidade": "KG",
+    "numOrdem": "261093",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 195,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 14,
+    "unidade": "UN",
+    "numOrdem": "261093",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 196,
+    "codItem": "MP-1004",
+    "descricao": "PEBD Branco 60µm",
+    "quantidade": 1912,
+    "unidade": "KG",
+    "numOrdem": "261096",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 197,
+    "codItem": "MP-1015",
+    "descricao": "Tinta Ciano PU Base Solvente",
+    "quantidade": 52,
+    "unidade": "KG",
+    "numOrdem": "261096",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 198,
+    "codItem": "MP-1018",
+    "descricao": "Tinta Magenta PU Base Solvente",
+    "quantidade": 52,
+    "unidade": "KG",
+    "numOrdem": "261096",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 199,
+    "codItem": "MP-1021",
+    "descricao": "Tinta Amarelo PU Base Solvente",
+    "quantidade": 52,
+    "unidade": "KG",
+    "numOrdem": "261096",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 200,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 104,
+    "unidade": "KG",
+    "numOrdem": "261096",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 201,
+    "codItem": "MP-1005",
+    "descricao": "BOPP Metalizado 18µm",
+    "quantidade": 1391,
+    "unidade": "KG",
+    "numOrdem": "261096",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 202,
+    "codItem": "MP-1009",
+    "descricao": "Adesivo PU Sem Solvente",
+    "quantidade": 70,
+    "unidade": "KG",
+    "numOrdem": "261096",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 203,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 11,
+    "unidade": "UN",
+    "numOrdem": "261096",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 204,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 12,
+    "unidade": "UN",
+    "numOrdem": "261099",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 205,
+    "codItem": "MP-1002",
+    "descricao": "BOPP Perolizado 30µm",
+    "quantidade": 1176,
+    "unidade": "KG",
+    "numOrdem": "261104",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 206,
+    "codItem": "MP-1011",
+    "descricao": "Tinta Branco NC Base Solvente",
+    "quantidade": 32,
+    "unidade": "KG",
+    "numOrdem": "261104",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 207,
+    "codItem": "MP-1014",
+    "descricao": "Tinta Ciano NC Base Solvente",
+    "quantidade": 32,
+    "unidade": "KG",
+    "numOrdem": "261104",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 208,
+    "codItem": "MP-1017",
+    "descricao": "Tinta Magenta NC Base Solvente",
+    "quantidade": 32,
+    "unidade": "KG",
+    "numOrdem": "261104",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 209,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 64,
+    "unidade": "KG",
+    "numOrdem": "261104",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 210,
+    "codItem": "MP-1003",
+    "descricao": "PET Transparente 12µm",
+    "quantidade": 2082,
+    "unidade": "KG",
+    "numOrdem": "261105",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 211,
+    "codItem": "MP-1011",
+    "descricao": "Tinta Branco NC Base Solvente",
+    "quantidade": 57,
+    "unidade": "KG",
+    "numOrdem": "261105",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 212,
+    "codItem": "MP-1014",
+    "descricao": "Tinta Ciano NC Base Solvente",
+    "quantidade": 57,
+    "unidade": "KG",
+    "numOrdem": "261105",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 213,
+    "codItem": "MP-1017",
+    "descricao": "Tinta Magenta NC Base Solvente",
+    "quantidade": 57,
+    "unidade": "KG",
+    "numOrdem": "261105",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 214,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 114,
+    "unidade": "KG",
+    "numOrdem": "261105",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 215,
+    "codItem": "MP-1006",
+    "descricao": "PE Transparente 70µm",
+    "quantidade": 1514,
+    "unidade": "KG",
+    "numOrdem": "261105",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 216,
+    "codItem": "MP-1010",
+    "descricao": "Adesivo PU Base Solvente",
+    "quantidade": 76,
+    "unidade": "KG",
+    "numOrdem": "261105",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 217,
+    "codItem": "MP-1004",
+    "descricao": "PEBD Branco 60µm",
+    "quantidade": 1195,
+    "unidade": "KG",
+    "numOrdem": "261109",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 218,
+    "codItem": "MP-1016",
+    "descricao": "Tinta Ciano Base Água",
+    "quantidade": 33,
+    "unidade": "KG",
+    "numOrdem": "261109",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 219,
+    "codItem": "MP-1019",
+    "descricao": "Tinta Magenta Base Água",
+    "quantidade": 33,
+    "unidade": "KG",
+    "numOrdem": "261109",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 220,
+    "codItem": "MP-1022",
+    "descricao": "Tinta Amarelo Base Água",
+    "quantidade": 33,
+    "unidade": "KG",
+    "numOrdem": "261109",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 221,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 65,
+    "unidade": "KG",
+    "numOrdem": "261109",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 222,
+    "codItem": "MP-1004",
+    "descricao": "PEBD Branco 60µm",
+    "quantidade": 843,
+    "unidade": "KG",
+    "numOrdem": "261112",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 223,
+    "codItem": "MP-1015",
+    "descricao": "Tinta Ciano PU Base Solvente",
+    "quantidade": 23,
+    "unidade": "KG",
+    "numOrdem": "261112",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 224,
+    "codItem": "MP-1018",
+    "descricao": "Tinta Magenta PU Base Solvente",
+    "quantidade": 23,
+    "unidade": "KG",
+    "numOrdem": "261112",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 225,
+    "codItem": "MP-1021",
+    "descricao": "Tinta Amarelo PU Base Solvente",
+    "quantidade": 23,
+    "unidade": "KG",
+    "numOrdem": "261112",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 226,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 46,
+    "unidade": "KG",
+    "numOrdem": "261112",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 227,
+    "codItem": "MP-1007",
+    "descricao": "PET Metalizado 12µm",
+    "quantidade": 613,
+    "unidade": "KG",
+    "numOrdem": "261112",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 228,
+    "codItem": "MP-1009",
+    "descricao": "Adesivo PU Sem Solvente",
+    "quantidade": 31,
+    "unidade": "KG",
+    "numOrdem": "261112",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 229,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 5,
+    "unidade": "UN",
+    "numOrdem": "261112",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 230,
+    "codItem": "MP-1004",
+    "descricao": "PEBD Branco 60µm",
+    "quantidade": 550,
+    "unidade": "KG",
+    "numOrdem": "261116",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 231,
+    "codItem": "MP-1015",
+    "descricao": "Tinta Ciano PU Base Solvente",
+    "quantidade": 15,
+    "unidade": "KG",
+    "numOrdem": "261116",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 232,
+    "codItem": "MP-1018",
+    "descricao": "Tinta Magenta PU Base Solvente",
+    "quantidade": 15,
+    "unidade": "KG",
+    "numOrdem": "261116",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 233,
+    "codItem": "MP-1021",
+    "descricao": "Tinta Amarelo PU Base Solvente",
+    "quantidade": 15,
+    "unidade": "KG",
+    "numOrdem": "261116",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 234,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 30,
+    "unidade": "KG",
+    "numOrdem": "261116",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 235,
+    "codItem": "MP-1007",
+    "descricao": "PET Metalizado 12µm",
+    "quantidade": 400,
+    "unidade": "KG",
+    "numOrdem": "261116",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 236,
+    "codItem": "MP-1009",
+    "descricao": "Adesivo PU Sem Solvente",
+    "quantidade": 20,
+    "unidade": "KG",
+    "numOrdem": "261116",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 237,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 3,
+    "unidade": "UN",
+    "numOrdem": "261116",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 238,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 11,
+    "unidade": "UN",
+    "numOrdem": "261117",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 239,
+    "codItem": "MP-1004",
+    "descricao": "PEBD Branco 60µm",
+    "quantidade": 424,
+    "unidade": "KG",
+    "numOrdem": "261122",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 240,
+    "codItem": "MP-1015",
+    "descricao": "Tinta Ciano PU Base Solvente",
+    "quantidade": 12,
+    "unidade": "KG",
+    "numOrdem": "261122",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 241,
+    "codItem": "MP-1018",
+    "descricao": "Tinta Magenta PU Base Solvente",
+    "quantidade": 12,
+    "unidade": "KG",
+    "numOrdem": "261122",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 242,
+    "codItem": "MP-1021",
+    "descricao": "Tinta Amarelo PU Base Solvente",
+    "quantidade": 12,
+    "unidade": "KG",
+    "numOrdem": "261122",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 243,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 23,
+    "unidade": "KG",
+    "numOrdem": "261122",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 244,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 5,
+    "unidade": "UN",
+    "numOrdem": "261122",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 245,
+    "codItem": "MP-1007",
+    "descricao": "PET Metalizado 12µm",
+    "quantidade": 1144,
+    "unidade": "KG",
+    "numOrdem": "261124",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 246,
+    "codItem": "MP-1010",
+    "descricao": "Adesivo PU Base Solvente",
+    "quantidade": 57,
+    "unidade": "KG",
+    "numOrdem": "261124",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 247,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 10,
+    "unidade": "UN",
+    "numOrdem": "261124",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 248,
+    "codItem": "MP-1003",
+    "descricao": "PET Transparente 12µm",
+    "quantidade": 241,
+    "unidade": "KG",
+    "numOrdem": "261128",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 249,
+    "codItem": "MP-1013",
+    "descricao": "Tinta Branco Base Água",
+    "quantidade": 7,
+    "unidade": "KG",
+    "numOrdem": "261128",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 250,
+    "codItem": "MP-1016",
+    "descricao": "Tinta Ciano Base Água",
+    "quantidade": 7,
+    "unidade": "KG",
+    "numOrdem": "261128",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 251,
+    "codItem": "MP-1019",
+    "descricao": "Tinta Magenta Base Água",
+    "quantidade": 7,
+    "unidade": "KG",
+    "numOrdem": "261128",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 252,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 13,
+    "unidade": "KG",
+    "numOrdem": "261128",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 253,
+    "codItem": "MP-1002",
+    "descricao": "BOPP Perolizado 30µm",
+    "quantidade": 397,
+    "unidade": "KG",
+    "numOrdem": "261130",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 254,
+    "codItem": "MP-1014",
+    "descricao": "Tinta Ciano NC Base Solvente",
+    "quantidade": 11,
+    "unidade": "KG",
+    "numOrdem": "261130",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 255,
+    "codItem": "MP-1017",
+    "descricao": "Tinta Magenta NC Base Solvente",
+    "quantidade": 11,
+    "unidade": "KG",
+    "numOrdem": "261130",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 256,
+    "codItem": "MP-1020",
+    "descricao": "Tinta Amarelo NC Base Solvente",
+    "quantidade": 11,
+    "unidade": "KG",
+    "numOrdem": "261130",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 257,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 22,
+    "unidade": "KG",
+    "numOrdem": "261130",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 258,
+    "codItem": "MP-1005",
+    "descricao": "BOPP Metalizado 18µm",
+    "quantidade": 289,
+    "unidade": "KG",
+    "numOrdem": "261130",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 259,
+    "codItem": "MP-1010",
+    "descricao": "Adesivo PU Base Solvente",
+    "quantidade": 14,
+    "unidade": "KG",
+    "numOrdem": "261130",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 260,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 2,
+    "unidade": "UN",
+    "numOrdem": "261130",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 261,
+    "codItem": "MP-1002",
+    "descricao": "BOPP Perolizado 30µm",
+    "quantidade": 706,
+    "unidade": "KG",
+    "numOrdem": "261134",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 262,
+    "codItem": "MP-1014",
+    "descricao": "Tinta Ciano NC Base Solvente",
+    "quantidade": 19,
+    "unidade": "KG",
+    "numOrdem": "261134",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 263,
+    "codItem": "MP-1017",
+    "descricao": "Tinta Magenta NC Base Solvente",
+    "quantidade": 19,
+    "unidade": "KG",
+    "numOrdem": "261134",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 264,
+    "codItem": "MP-1020",
+    "descricao": "Tinta Amarelo NC Base Solvente",
+    "quantidade": 19,
+    "unidade": "KG",
+    "numOrdem": "261134",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 265,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 38,
+    "unidade": "KG",
+    "numOrdem": "261134",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 266,
+    "codItem": "MP-1005",
+    "descricao": "BOPP Metalizado 18µm",
+    "quantidade": 513,
+    "unidade": "KG",
+    "numOrdem": "261134",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 267,
+    "codItem": "MP-1009",
+    "descricao": "Adesivo PU Sem Solvente",
+    "quantidade": 26,
+    "unidade": "KG",
+    "numOrdem": "261134",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 268,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 5,
+    "unidade": "UN",
+    "numOrdem": "261134",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 269,
+    "codItem": "MP-1004",
+    "descricao": "PEBD Branco 60µm",
+    "quantidade": 178,
+    "unidade": "KG",
+    "numOrdem": "261135",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 270,
+    "codItem": "MP-1014",
+    "descricao": "Tinta Ciano NC Base Solvente",
+    "quantidade": 5,
+    "unidade": "KG",
+    "numOrdem": "261135",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 271,
+    "codItem": "MP-1017",
+    "descricao": "Tinta Magenta NC Base Solvente",
+    "quantidade": 5,
+    "unidade": "KG",
+    "numOrdem": "261135",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 272,
+    "codItem": "MP-1020",
+    "descricao": "Tinta Amarelo NC Base Solvente",
+    "quantidade": 5,
+    "unidade": "KG",
+    "numOrdem": "261135",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 273,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 10,
+    "unidade": "KG",
+    "numOrdem": "261135",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 274,
+    "codItem": "MP-1003",
+    "descricao": "PET Transparente 12µm",
+    "quantidade": 719,
+    "unidade": "KG",
+    "numOrdem": "261139",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 275,
+    "codItem": "MP-1013",
+    "descricao": "Tinta Branco Base Água",
+    "quantidade": 20,
+    "unidade": "KG",
+    "numOrdem": "261139",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 276,
+    "codItem": "MP-1016",
+    "descricao": "Tinta Ciano Base Água",
+    "quantidade": 20,
+    "unidade": "KG",
+    "numOrdem": "261139",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 277,
+    "codItem": "MP-1019",
+    "descricao": "Tinta Magenta Base Água",
+    "quantidade": 20,
+    "unidade": "KG",
+    "numOrdem": "261139",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 278,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 39,
+    "unidade": "KG",
+    "numOrdem": "261139",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 279,
+    "codItem": "MP-1007",
+    "descricao": "PET Metalizado 12µm",
+    "quantidade": 523,
+    "unidade": "KG",
+    "numOrdem": "261139",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 280,
+    "codItem": "MP-1009",
+    "descricao": "Adesivo PU Sem Solvente",
+    "quantidade": 26,
+    "unidade": "KG",
+    "numOrdem": "261139",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 281,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 4,
+    "unidade": "UN",
+    "numOrdem": "261139",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 282,
+    "codItem": "MP-1003",
+    "descricao": "PET Transparente 12µm",
+    "quantidade": 554,
+    "unidade": "KG",
+    "numOrdem": "261143",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 283,
+    "codItem": "MP-1012",
+    "descricao": "Tinta Branco PU Base Solvente",
+    "quantidade": 15,
+    "unidade": "KG",
+    "numOrdem": "261143",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 284,
+    "codItem": "MP-1015",
+    "descricao": "Tinta Ciano PU Base Solvente",
+    "quantidade": 15,
+    "unidade": "KG",
+    "numOrdem": "261143",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 285,
+    "codItem": "MP-1018",
+    "descricao": "Tinta Magenta PU Base Solvente",
+    "quantidade": 15,
+    "unidade": "KG",
+    "numOrdem": "261143",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 286,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 30,
+    "unidade": "KG",
+    "numOrdem": "261143",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 287,
+    "codItem": "MP-1007",
+    "descricao": "PET Metalizado 12µm",
+    "quantidade": 403,
+    "unidade": "KG",
+    "numOrdem": "261143",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 288,
+    "codItem": "MP-1009",
+    "descricao": "Adesivo PU Sem Solvente",
+    "quantidade": 20,
+    "unidade": "KG",
+    "numOrdem": "261143",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 289,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 4,
+    "unidade": "UN",
+    "numOrdem": "261143",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 290,
+    "codItem": "MP-1003",
+    "descricao": "PET Transparente 12µm",
+    "quantidade": 939,
+    "unidade": "KG",
+    "numOrdem": "261146",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 291,
+    "codItem": "MP-1015",
+    "descricao": "Tinta Ciano PU Base Solvente",
+    "quantidade": 26,
+    "unidade": "KG",
+    "numOrdem": "261146",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 292,
+    "codItem": "MP-1018",
+    "descricao": "Tinta Magenta PU Base Solvente",
+    "quantidade": 26,
+    "unidade": "KG",
+    "numOrdem": "261146",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 293,
+    "codItem": "MP-1021",
+    "descricao": "Tinta Amarelo PU Base Solvente",
+    "quantidade": 26,
+    "unidade": "KG",
+    "numOrdem": "261146",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 294,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 51,
+    "unidade": "KG",
+    "numOrdem": "261146",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 295,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 14,
+    "unidade": "UN",
+    "numOrdem": "261146",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 296,
+    "codItem": "MP-1002",
+    "descricao": "BOPP Perolizado 30µm",
+    "quantidade": 2296,
+    "unidade": "KG",
+    "numOrdem": "261149",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 297,
+    "codItem": "MP-1016",
+    "descricao": "Tinta Ciano Base Água",
+    "quantidade": 63,
+    "unidade": "KG",
+    "numOrdem": "261149",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 298,
+    "codItem": "MP-1019",
+    "descricao": "Tinta Magenta Base Água",
+    "quantidade": 63,
+    "unidade": "KG",
+    "numOrdem": "261149",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 299,
+    "codItem": "MP-1022",
+    "descricao": "Tinta Amarelo Base Água",
+    "quantidade": 63,
+    "unidade": "KG",
+    "numOrdem": "261149",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 300,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 125,
+    "unidade": "KG",
+    "numOrdem": "261149",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 301,
+    "codItem": "MP-1007",
+    "descricao": "PET Metalizado 12µm",
+    "quantidade": 1670,
+    "unidade": "KG",
+    "numOrdem": "261149",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 302,
+    "codItem": "MP-1009",
+    "descricao": "Adesivo PU Sem Solvente",
+    "quantidade": 83,
+    "unidade": "KG",
+    "numOrdem": "261149",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 303,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 15,
+    "unidade": "UN",
+    "numOrdem": "261149",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 304,
+    "codItem": "MP-1004",
+    "descricao": "PEBD Branco 60µm",
+    "quantidade": 703,
+    "unidade": "KG",
+    "numOrdem": "261151",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 305,
+    "codItem": "MP-1014",
+    "descricao": "Tinta Ciano NC Base Solvente",
+    "quantidade": 19,
+    "unidade": "KG",
+    "numOrdem": "261151",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 306,
+    "codItem": "MP-1017",
+    "descricao": "Tinta Magenta NC Base Solvente",
+    "quantidade": 19,
+    "unidade": "KG",
+    "numOrdem": "261151",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 307,
+    "codItem": "MP-1020",
+    "descricao": "Tinta Amarelo NC Base Solvente",
+    "quantidade": 19,
+    "unidade": "KG",
+    "numOrdem": "261151",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 308,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 38,
+    "unidade": "KG",
+    "numOrdem": "261151",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 309,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 8,
+    "unidade": "UN",
+    "numOrdem": "261151",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 310,
+    "codItem": "MP-1004",
+    "descricao": "PEBD Branco 60µm",
+    "quantidade": 392,
+    "unidade": "KG",
+    "numOrdem": "261154",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 311,
+    "codItem": "MP-1014",
+    "descricao": "Tinta Ciano NC Base Solvente",
+    "quantidade": 11,
+    "unidade": "KG",
+    "numOrdem": "261154",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 312,
+    "codItem": "MP-1017",
+    "descricao": "Tinta Magenta NC Base Solvente",
+    "quantidade": 11,
+    "unidade": "KG",
+    "numOrdem": "261154",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 313,
+    "codItem": "MP-1020",
+    "descricao": "Tinta Amarelo NC Base Solvente",
+    "quantidade": 11,
+    "unidade": "KG",
+    "numOrdem": "261154",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 314,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 21,
+    "unidade": "KG",
+    "numOrdem": "261154",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 315,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 6,
+    "unidade": "UN",
+    "numOrdem": "261154",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 316,
+    "codItem": "MP-1001",
+    "descricao": "BOPP Transparente 20µm",
+    "quantidade": 513,
+    "unidade": "KG",
+    "numOrdem": "261158",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 317,
+    "codItem": "MP-1015",
+    "descricao": "Tinta Ciano PU Base Solvente",
+    "quantidade": 14,
+    "unidade": "KG",
+    "numOrdem": "261158",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 318,
+    "codItem": "MP-1018",
+    "descricao": "Tinta Magenta PU Base Solvente",
+    "quantidade": 14,
+    "unidade": "KG",
+    "numOrdem": "261158",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 319,
+    "codItem": "MP-1021",
+    "descricao": "Tinta Amarelo PU Base Solvente",
+    "quantidade": 14,
+    "unidade": "KG",
+    "numOrdem": "261158",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 320,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 28,
+    "unidade": "KG",
+    "numOrdem": "261158",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 321,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 6,
+    "unidade": "UN",
+    "numOrdem": "261158",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 322,
+    "codItem": "MP-1001",
+    "descricao": "BOPP Transparente 20µm",
+    "quantidade": 898,
+    "unidade": "KG",
+    "numOrdem": "261160",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 323,
+    "codItem": "MP-1014",
+    "descricao": "Tinta Ciano NC Base Solvente",
+    "quantidade": 24,
+    "unidade": "KG",
+    "numOrdem": "261160",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 324,
+    "codItem": "MP-1017",
+    "descricao": "Tinta Magenta NC Base Solvente",
+    "quantidade": 24,
+    "unidade": "KG",
+    "numOrdem": "261160",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 325,
+    "codItem": "MP-1020",
+    "descricao": "Tinta Amarelo NC Base Solvente",
+    "quantidade": 24,
+    "unidade": "KG",
+    "numOrdem": "261160",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 326,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 49,
+    "unidade": "KG",
+    "numOrdem": "261160",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 327,
+    "codItem": "MP-1003",
+    "descricao": "PET Transparente 12µm",
+    "quantidade": 263,
+    "unidade": "KG",
+    "numOrdem": "261164",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 328,
+    "codItem": "MP-1015",
+    "descricao": "Tinta Ciano PU Base Solvente",
+    "quantidade": 7,
+    "unidade": "KG",
+    "numOrdem": "261164",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 329,
+    "codItem": "MP-1018",
+    "descricao": "Tinta Magenta PU Base Solvente",
+    "quantidade": 7,
+    "unidade": "KG",
+    "numOrdem": "261164",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 330,
+    "codItem": "MP-1021",
+    "descricao": "Tinta Amarelo PU Base Solvente",
+    "quantidade": 7,
+    "unidade": "KG",
+    "numOrdem": "261164",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 331,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 14,
+    "unidade": "KG",
+    "numOrdem": "261164",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 332,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 3,
+    "unidade": "UN",
+    "numOrdem": "261164",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 333,
+    "codItem": "MP-1003",
+    "descricao": "PET Transparente 12µm",
+    "quantidade": 2081,
+    "unidade": "KG",
+    "numOrdem": "261165",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 334,
+    "codItem": "MP-1011",
+    "descricao": "Tinta Branco NC Base Solvente",
+    "quantidade": 57,
+    "unidade": "KG",
+    "numOrdem": "261165",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 335,
+    "codItem": "MP-1014",
+    "descricao": "Tinta Ciano NC Base Solvente",
+    "quantidade": 57,
+    "unidade": "KG",
+    "numOrdem": "261165",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 336,
+    "codItem": "MP-1017",
+    "descricao": "Tinta Magenta NC Base Solvente",
+    "quantidade": 57,
+    "unidade": "KG",
+    "numOrdem": "261165",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 337,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 114,
+    "unidade": "KG",
+    "numOrdem": "261165",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 338,
+    "codItem": "MP-1008",
+    "descricao": "PEBD Coex 80µm",
+    "quantidade": 1514,
+    "unidade": "KG",
+    "numOrdem": "261165",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 339,
+    "codItem": "MP-1010",
+    "descricao": "Adesivo PU Base Solvente",
+    "quantidade": 76,
+    "unidade": "KG",
+    "numOrdem": "261165",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 340,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 15,
+    "unidade": "UN",
+    "numOrdem": "261165",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 341,
+    "codItem": "MP-1003",
+    "descricao": "PET Transparente 12µm",
+    "quantidade": 1676,
+    "unidade": "KG",
+    "numOrdem": "261170",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 342,
+    "codItem": "MP-1015",
+    "descricao": "Tinta Ciano PU Base Solvente",
+    "quantidade": 46,
+    "unidade": "KG",
+    "numOrdem": "261170",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 343,
+    "codItem": "MP-1018",
+    "descricao": "Tinta Magenta PU Base Solvente",
+    "quantidade": 46,
+    "unidade": "KG",
+    "numOrdem": "261170",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 344,
+    "codItem": "MP-1021",
+    "descricao": "Tinta Amarelo PU Base Solvente",
+    "quantidade": 46,
+    "unidade": "KG",
+    "numOrdem": "261170",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 345,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 91,
+    "unidade": "KG",
+    "numOrdem": "261170",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 346,
+    "codItem": "MP-1006",
+    "descricao": "PE Transparente 70µm",
+    "quantidade": 1219,
+    "unidade": "KG",
+    "numOrdem": "261170",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 347,
+    "codItem": "MP-1009",
+    "descricao": "Adesivo PU Sem Solvente",
+    "quantidade": 61,
+    "unidade": "KG",
+    "numOrdem": "261170",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 348,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 13,
+    "unidade": "UN",
+    "numOrdem": "261170",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 349,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 7,
+    "unidade": "UN",
+    "numOrdem": "261171",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 350,
+    "codItem": "MP-1002",
+    "descricao": "BOPP Perolizado 30µm",
+    "quantidade": 507,
+    "unidade": "KG",
+    "numOrdem": "261176",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 351,
+    "codItem": "MP-1014",
+    "descricao": "Tinta Ciano NC Base Solvente",
+    "quantidade": 14,
+    "unidade": "KG",
+    "numOrdem": "261176",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 352,
+    "codItem": "MP-1017",
+    "descricao": "Tinta Magenta NC Base Solvente",
+    "quantidade": 14,
+    "unidade": "KG",
+    "numOrdem": "261176",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 353,
+    "codItem": "MP-1020",
+    "descricao": "Tinta Amarelo NC Base Solvente",
+    "quantidade": 14,
+    "unidade": "KG",
+    "numOrdem": "261176",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 354,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 28,
+    "unidade": "KG",
+    "numOrdem": "261176",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 355,
+    "codItem": "MP-1008",
+    "descricao": "PEBD Coex 80µm",
+    "quantidade": 369,
+    "unidade": "KG",
+    "numOrdem": "261176",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 356,
+    "codItem": "MP-1010",
+    "descricao": "Adesivo PU Base Solvente",
+    "quantidade": 18,
+    "unidade": "KG",
+    "numOrdem": "261176",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 357,
+    "codItem": "MP-1008",
+    "descricao": "PEBD Coex 80µm",
+    "quantidade": 920,
+    "unidade": "KG",
+    "numOrdem": "261178",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 358,
+    "codItem": "MP-1010",
+    "descricao": "Adesivo PU Base Solvente",
+    "quantidade": 46,
+    "unidade": "KG",
+    "numOrdem": "261178",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 359,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 10,
+    "unidade": "UN",
+    "numOrdem": "261178",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 360,
+    "codItem": "MP-1004",
+    "descricao": "PEBD Branco 60µm",
+    "quantidade": 490,
+    "unidade": "KG",
+    "numOrdem": "261180",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 361,
+    "codItem": "MP-1014",
+    "descricao": "Tinta Ciano NC Base Solvente",
+    "quantidade": 13,
+    "unidade": "KG",
+    "numOrdem": "261180",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 362,
+    "codItem": "MP-1017",
+    "descricao": "Tinta Magenta NC Base Solvente",
+    "quantidade": 13,
+    "unidade": "KG",
+    "numOrdem": "261180",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 363,
+    "codItem": "MP-1020",
+    "descricao": "Tinta Amarelo NC Base Solvente",
+    "quantidade": 13,
+    "unidade": "KG",
+    "numOrdem": "261180",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 364,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 27,
+    "unidade": "KG",
+    "numOrdem": "261180",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 365,
+    "codItem": "MP-1006",
+    "descricao": "PE Transparente 70µm",
+    "quantidade": 356,
+    "unidade": "KG",
+    "numOrdem": "261180",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 366,
+    "codItem": "MP-1010",
+    "descricao": "Adesivo PU Base Solvente",
+    "quantidade": 18,
+    "unidade": "KG",
+    "numOrdem": "261180",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 367,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 4,
+    "unidade": "UN",
+    "numOrdem": "261180",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 368,
+    "codItem": "MP-1007",
+    "descricao": "PET Metalizado 12µm",
+    "quantidade": 1064,
+    "unidade": "KG",
+    "numOrdem": "261184",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 369,
+    "codItem": "MP-1009",
+    "descricao": "Adesivo PU Sem Solvente",
+    "quantidade": 53,
+    "unidade": "KG",
+    "numOrdem": "261184",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 370,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 8,
+    "unidade": "UN",
+    "numOrdem": "261184",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 371,
+    "codItem": "MP-1004",
+    "descricao": "PEBD Branco 60µm",
+    "quantidade": 285,
+    "unidade": "KG",
+    "numOrdem": "261187",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 372,
+    "codItem": "MP-1015",
+    "descricao": "Tinta Ciano PU Base Solvente",
+    "quantidade": 8,
+    "unidade": "KG",
+    "numOrdem": "261187",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 373,
+    "codItem": "MP-1018",
+    "descricao": "Tinta Magenta PU Base Solvente",
+    "quantidade": 8,
+    "unidade": "KG",
+    "numOrdem": "261187",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 374,
+    "codItem": "MP-1021",
+    "descricao": "Tinta Amarelo PU Base Solvente",
+    "quantidade": 8,
+    "unidade": "KG",
+    "numOrdem": "261187",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 375,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 16,
+    "unidade": "KG",
+    "numOrdem": "261187",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 376,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 3,
+    "unidade": "UN",
+    "numOrdem": "261187",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 377,
+    "codItem": "MP-1004",
+    "descricao": "PEBD Branco 60µm",
+    "quantidade": 1874,
+    "unidade": "KG",
+    "numOrdem": "261191",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 378,
+    "codItem": "MP-1015",
+    "descricao": "Tinta Ciano PU Base Solvente",
+    "quantidade": 51,
+    "unidade": "KG",
+    "numOrdem": "261191",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 379,
+    "codItem": "MP-1018",
+    "descricao": "Tinta Magenta PU Base Solvente",
+    "quantidade": 51,
+    "unidade": "KG",
+    "numOrdem": "261191",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 380,
+    "codItem": "MP-1021",
+    "descricao": "Tinta Amarelo PU Base Solvente",
+    "quantidade": 51,
+    "unidade": "KG",
+    "numOrdem": "261191",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 381,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 102,
+    "unidade": "KG",
+    "numOrdem": "261191",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 382,
+    "codItem": "MP-1006",
+    "descricao": "PE Transparente 70µm",
+    "quantidade": 1363,
+    "unidade": "KG",
+    "numOrdem": "261191",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 383,
+    "codItem": "MP-1010",
+    "descricao": "Adesivo PU Base Solvente",
+    "quantidade": 68,
+    "unidade": "KG",
+    "numOrdem": "261191",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 384,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 14,
+    "unidade": "UN",
+    "numOrdem": "261193",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 385,
+    "codItem": "MP-1001",
+    "descricao": "BOPP Transparente 20µm",
+    "quantidade": 297,
+    "unidade": "KG",
+    "numOrdem": "261195",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 386,
+    "codItem": "MP-1016",
+    "descricao": "Tinta Ciano Base Água",
+    "quantidade": 8,
+    "unidade": "KG",
+    "numOrdem": "261195",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 387,
+    "codItem": "MP-1019",
+    "descricao": "Tinta Magenta Base Água",
+    "quantidade": 8,
+    "unidade": "KG",
+    "numOrdem": "261195",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 388,
+    "codItem": "MP-1022",
+    "descricao": "Tinta Amarelo Base Água",
+    "quantidade": 8,
+    "unidade": "KG",
+    "numOrdem": "261195",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 389,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 16,
+    "unidade": "KG",
+    "numOrdem": "261195",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 390,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 4,
+    "unidade": "UN",
+    "numOrdem": "261195",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 391,
+    "codItem": "MP-1002",
+    "descricao": "BOPP Perolizado 30µm",
+    "quantidade": 427,
+    "unidade": "KG",
+    "numOrdem": "261200",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 392,
+    "codItem": "MP-1015",
+    "descricao": "Tinta Ciano PU Base Solvente",
+    "quantidade": 12,
+    "unidade": "KG",
+    "numOrdem": "261200",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 393,
+    "codItem": "MP-1018",
+    "descricao": "Tinta Magenta PU Base Solvente",
+    "quantidade": 12,
+    "unidade": "KG",
+    "numOrdem": "261200",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 394,
+    "codItem": "MP-1021",
+    "descricao": "Tinta Amarelo PU Base Solvente",
+    "quantidade": 12,
+    "unidade": "KG",
+    "numOrdem": "261200",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 395,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 23,
+    "unidade": "KG",
+    "numOrdem": "261200",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 396,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 6,
+    "unidade": "UN",
+    "numOrdem": "261200",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 397,
+    "codItem": "MP-1005",
+    "descricao": "BOPP Metalizado 18µm",
+    "quantidade": 842,
+    "unidade": "KG",
+    "numOrdem": "261201",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 398,
+    "codItem": "MP-1009",
+    "descricao": "Adesivo PU Sem Solvente",
+    "quantidade": 42,
+    "unidade": "KG",
+    "numOrdem": "261201",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 399,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 8,
+    "unidade": "UN",
+    "numOrdem": "261201",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 400,
+    "codItem": "MP-1002",
+    "descricao": "BOPP Perolizado 30µm",
+    "quantidade": 791,
+    "unidade": "KG",
+    "numOrdem": "261205",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 401,
+    "codItem": "MP-1014",
+    "descricao": "Tinta Ciano NC Base Solvente",
+    "quantidade": 22,
+    "unidade": "KG",
+    "numOrdem": "261205",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 402,
+    "codItem": "MP-1017",
+    "descricao": "Tinta Magenta NC Base Solvente",
+    "quantidade": 22,
+    "unidade": "KG",
+    "numOrdem": "261205",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 403,
+    "codItem": "MP-1020",
+    "descricao": "Tinta Amarelo NC Base Solvente",
+    "quantidade": 22,
+    "unidade": "KG",
+    "numOrdem": "261205",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 404,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 43,
+    "unidade": "KG",
+    "numOrdem": "261205",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 405,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 10,
+    "unidade": "UN",
+    "numOrdem": "261205",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 406,
+    "codItem": "MP-1004",
+    "descricao": "PEBD Branco 60µm",
+    "quantidade": 1339,
+    "unidade": "KG",
+    "numOrdem": "261208",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 407,
+    "codItem": "MP-1015",
+    "descricao": "Tinta Ciano PU Base Solvente",
+    "quantidade": 37,
+    "unidade": "KG",
+    "numOrdem": "261208",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 408,
+    "codItem": "MP-1018",
+    "descricao": "Tinta Magenta PU Base Solvente",
+    "quantidade": 37,
+    "unidade": "KG",
+    "numOrdem": "261208",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 409,
+    "codItem": "MP-1021",
+    "descricao": "Tinta Amarelo PU Base Solvente",
+    "quantidade": 37,
+    "unidade": "KG",
+    "numOrdem": "261208",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 410,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 73,
+    "unidade": "KG",
+    "numOrdem": "261208",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 411,
+    "codItem": "MP-1007",
+    "descricao": "PET Metalizado 12µm",
+    "quantidade": 974,
+    "unidade": "KG",
+    "numOrdem": "261208",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 412,
+    "codItem": "MP-1010",
+    "descricao": "Adesivo PU Base Solvente",
+    "quantidade": 49,
+    "unidade": "KG",
+    "numOrdem": "261208",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 413,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 11,
+    "unidade": "UN",
+    "numOrdem": "261208",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 414,
+    "codItem": "MP-1002",
+    "descricao": "BOPP Perolizado 30µm",
+    "quantidade": 845,
+    "unidade": "KG",
+    "numOrdem": "261211",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 415,
+    "codItem": "MP-1016",
+    "descricao": "Tinta Ciano Base Água",
+    "quantidade": 23,
+    "unidade": "KG",
+    "numOrdem": "261211",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 416,
+    "codItem": "MP-1019",
+    "descricao": "Tinta Magenta Base Água",
+    "quantidade": 23,
+    "unidade": "KG",
+    "numOrdem": "261211",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 417,
+    "codItem": "MP-1022",
+    "descricao": "Tinta Amarelo Base Água",
+    "quantidade": 23,
+    "unidade": "KG",
+    "numOrdem": "261211",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 418,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 46,
+    "unidade": "KG",
+    "numOrdem": "261211",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 419,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 12,
+    "unidade": "UN",
+    "numOrdem": "261211",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 420,
+    "codItem": "MP-1002",
+    "descricao": "BOPP Perolizado 30µm",
+    "quantidade": 1337,
+    "unidade": "KG",
+    "numOrdem": "261213",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 421,
+    "codItem": "MP-1015",
+    "descricao": "Tinta Ciano PU Base Solvente",
+    "quantidade": 36,
+    "unidade": "KG",
+    "numOrdem": "261213",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 422,
+    "codItem": "MP-1018",
+    "descricao": "Tinta Magenta PU Base Solvente",
+    "quantidade": 36,
+    "unidade": "KG",
+    "numOrdem": "261213",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 423,
+    "codItem": "MP-1021",
+    "descricao": "Tinta Amarelo PU Base Solvente",
+    "quantidade": 36,
+    "unidade": "KG",
+    "numOrdem": "261213",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 424,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 73,
+    "unidade": "KG",
+    "numOrdem": "261213",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 425,
+    "codItem": "MP-1005",
+    "descricao": "BOPP Metalizado 18µm",
+    "quantidade": 972,
+    "unidade": "KG",
+    "numOrdem": "261213",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 426,
+    "codItem": "MP-1010",
+    "descricao": "Adesivo PU Base Solvente",
+    "quantidade": 49,
+    "unidade": "KG",
+    "numOrdem": "261213",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 427,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 8,
+    "unidade": "UN",
+    "numOrdem": "261213",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 428,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 11,
+    "unidade": "UN",
+    "numOrdem": "261217",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 429,
+    "codItem": "MP-1001",
+    "descricao": "BOPP Transparente 20µm",
+    "quantidade": 1921,
+    "unidade": "KG",
+    "numOrdem": "261220",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 430,
+    "codItem": "MP-1013",
+    "descricao": "Tinta Branco Base Água",
+    "quantidade": 52,
+    "unidade": "KG",
+    "numOrdem": "261220",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 431,
+    "codItem": "MP-1016",
+    "descricao": "Tinta Ciano Base Água",
+    "quantidade": 52,
+    "unidade": "KG",
+    "numOrdem": "261220",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 432,
+    "codItem": "MP-1019",
+    "descricao": "Tinta Magenta Base Água",
+    "quantidade": 52,
+    "unidade": "KG",
+    "numOrdem": "261220",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 433,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 105,
+    "unidade": "KG",
+    "numOrdem": "261220",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 434,
+    "codItem": "MP-1006",
+    "descricao": "PE Transparente 70µm",
+    "quantidade": 1397,
+    "unidade": "KG",
+    "numOrdem": "261220",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 435,
+    "codItem": "MP-1009",
+    "descricao": "Adesivo PU Sem Solvente",
+    "quantidade": 70,
+    "unidade": "KG",
+    "numOrdem": "261220",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 436,
+    "codItem": "MP-1003",
+    "descricao": "PET Transparente 12µm",
+    "quantidade": 1068,
+    "unidade": "KG",
+    "numOrdem": "261224",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 437,
+    "codItem": "MP-1015",
+    "descricao": "Tinta Ciano PU Base Solvente",
+    "quantidade": 29,
+    "unidade": "KG",
+    "numOrdem": "261224",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 438,
+    "codItem": "MP-1018",
+    "descricao": "Tinta Magenta PU Base Solvente",
+    "quantidade": 29,
+    "unidade": "KG",
+    "numOrdem": "261224",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 439,
+    "codItem": "MP-1021",
+    "descricao": "Tinta Amarelo PU Base Solvente",
+    "quantidade": 29,
+    "unidade": "KG",
+    "numOrdem": "261224",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 440,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 58,
+    "unidade": "KG",
+    "numOrdem": "261224",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 441,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 14,
+    "unidade": "UN",
+    "numOrdem": "261224",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 442,
+    "codItem": "MP-1002",
+    "descricao": "BOPP Perolizado 30µm",
+    "quantidade": 1492,
+    "unidade": "KG",
+    "numOrdem": "261225",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 443,
+    "codItem": "MP-1016",
+    "descricao": "Tinta Ciano Base Água",
+    "quantidade": 41,
+    "unidade": "KG",
+    "numOrdem": "261225",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 444,
+    "codItem": "MP-1019",
+    "descricao": "Tinta Magenta Base Água",
+    "quantidade": 41,
+    "unidade": "KG",
+    "numOrdem": "261225",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 445,
+    "codItem": "MP-1022",
+    "descricao": "Tinta Amarelo Base Água",
+    "quantidade": 41,
+    "unidade": "KG",
+    "numOrdem": "261225",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 446,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 81,
+    "unidade": "KG",
+    "numOrdem": "261225",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 447,
+    "codItem": "MP-1008",
+    "descricao": "PEBD Coex 80µm",
+    "quantidade": 1085,
+    "unidade": "KG",
+    "numOrdem": "261225",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 448,
+    "codItem": "MP-1010",
+    "descricao": "Adesivo PU Base Solvente",
+    "quantidade": 54,
+    "unidade": "KG",
+    "numOrdem": "261225",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 449,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 9,
+    "unidade": "UN",
+    "numOrdem": "261225",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 450,
+    "codItem": "MP-1052",
+    "descricao": "Tubete Papelão 6\"",
+    "quantidade": 8,
+    "unidade": "UN",
+    "numOrdem": "261228",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 451,
+    "codItem": "MP-1001",
+    "descricao": "BOPP Transparente 20µm",
+    "quantidade": 552,
+    "unidade": "KG",
+    "numOrdem": "261233",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 452,
+    "codItem": "MP-1015",
+    "descricao": "Tinta Ciano PU Base Solvente",
+    "quantidade": 15,
+    "unidade": "KG",
+    "numOrdem": "261233",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 453,
+    "codItem": "MP-1018",
+    "descricao": "Tinta Magenta PU Base Solvente",
+    "quantidade": 15,
+    "unidade": "KG",
+    "numOrdem": "261233",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 454,
+    "codItem": "MP-1021",
+    "descricao": "Tinta Amarelo PU Base Solvente",
+    "quantidade": 15,
+    "unidade": "KG",
+    "numOrdem": "261233",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 455,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 30,
+    "unidade": "KG",
+    "numOrdem": "261233",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 456,
+    "codItem": "MP-1007",
+    "descricao": "PET Metalizado 12µm",
+    "quantidade": 402,
+    "unidade": "KG",
+    "numOrdem": "261233",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 457,
+    "codItem": "MP-1009",
+    "descricao": "Adesivo PU Sem Solvente",
+    "quantidade": 20,
+    "unidade": "KG",
+    "numOrdem": "261233",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 458,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 3,
+    "unidade": "UN",
+    "numOrdem": "261233",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 459,
+    "codItem": "MP-1004",
+    "descricao": "PEBD Branco 60µm",
+    "quantidade": 1167,
+    "unidade": "KG",
+    "numOrdem": "261236",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 460,
+    "codItem": "MP-1016",
+    "descricao": "Tinta Ciano Base Água",
+    "quantidade": 32,
+    "unidade": "KG",
+    "numOrdem": "261236",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 461,
+    "codItem": "MP-1019",
+    "descricao": "Tinta Magenta Base Água",
+    "quantidade": 32,
+    "unidade": "KG",
+    "numOrdem": "261236",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 462,
+    "codItem": "MP-1022",
+    "descricao": "Tinta Amarelo Base Água",
+    "quantidade": 32,
+    "unidade": "KG",
+    "numOrdem": "261236",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 463,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 64,
+    "unidade": "KG",
+    "numOrdem": "261236",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 464,
+    "codItem": "MP-1006",
+    "descricao": "PE Transparente 70µm",
+    "quantidade": 849,
+    "unidade": "KG",
+    "numOrdem": "261236",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 465,
+    "codItem": "MP-1010",
+    "descricao": "Adesivo PU Base Solvente",
+    "quantidade": 42,
+    "unidade": "KG",
+    "numOrdem": "261236",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 466,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 7,
+    "unidade": "UN",
+    "numOrdem": "261236",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 467,
+    "codItem": "MP-1002",
+    "descricao": "BOPP Perolizado 30µm",
+    "quantidade": 2017,
+    "unidade": "KG",
+    "numOrdem": "261238",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 468,
+    "codItem": "MP-1015",
+    "descricao": "Tinta Ciano PU Base Solvente",
+    "quantidade": 55,
+    "unidade": "KG",
+    "numOrdem": "261238",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 469,
+    "codItem": "MP-1018",
+    "descricao": "Tinta Magenta PU Base Solvente",
+    "quantidade": 55,
+    "unidade": "KG",
+    "numOrdem": "261238",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 470,
+    "codItem": "MP-1021",
+    "descricao": "Tinta Amarelo PU Base Solvente",
+    "quantidade": 55,
+    "unidade": "KG",
+    "numOrdem": "261238",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 471,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 110,
+    "unidade": "KG",
+    "numOrdem": "261238",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 472,
+    "codItem": "MP-1007",
+    "descricao": "PET Metalizado 12µm",
+    "quantidade": 1467,
+    "unidade": "KG",
+    "numOrdem": "261238",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 473,
+    "codItem": "MP-1009",
+    "descricao": "Adesivo PU Sem Solvente",
+    "quantidade": 73,
+    "unidade": "KG",
+    "numOrdem": "261238",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 474,
+    "codItem": "MP-1001",
+    "descricao": "BOPP Transparente 20µm",
+    "quantidade": 572,
+    "unidade": "KG",
+    "numOrdem": "261240",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 475,
+    "codItem": "MP-1016",
+    "descricao": "Tinta Ciano Base Água",
+    "quantidade": 16,
+    "unidade": "KG",
+    "numOrdem": "261240",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 476,
+    "codItem": "MP-1019",
+    "descricao": "Tinta Magenta Base Água",
+    "quantidade": 16,
+    "unidade": "KG",
+    "numOrdem": "261240",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 477,
+    "codItem": "MP-1022",
+    "descricao": "Tinta Amarelo Base Água",
+    "quantidade": 16,
+    "unidade": "KG",
+    "numOrdem": "261240",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 478,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 31,
+    "unidade": "KG",
+    "numOrdem": "261240",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 479,
+    "codItem": "MP-1008",
+    "descricao": "PEBD Coex 80µm",
+    "quantidade": 416,
+    "unidade": "KG",
+    "numOrdem": "261240",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 480,
+    "codItem": "MP-1010",
+    "descricao": "Adesivo PU Base Solvente",
+    "quantidade": 21,
+    "unidade": "KG",
+    "numOrdem": "261240",
+    "codAtivUso": "20"
+  },
+  {
+    "id": 481,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 3,
+    "unidade": "UN",
+    "numOrdem": "261240",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 482,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 9,
+    "unidade": "UN",
+    "numOrdem": "261245",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 483,
+    "codItem": "MP-1002",
+    "descricao": "BOPP Perolizado 30µm",
+    "quantidade": 946,
+    "unidade": "KG",
+    "numOrdem": "261248",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 484,
+    "codItem": "MP-1014",
+    "descricao": "Tinta Ciano NC Base Solvente",
+    "quantidade": 26,
+    "unidade": "KG",
+    "numOrdem": "261248",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 485,
+    "codItem": "MP-1017",
+    "descricao": "Tinta Magenta NC Base Solvente",
+    "quantidade": 26,
+    "unidade": "KG",
+    "numOrdem": "261248",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 486,
+    "codItem": "MP-1020",
+    "descricao": "Tinta Amarelo NC Base Solvente",
+    "quantidade": 26,
+    "unidade": "KG",
+    "numOrdem": "261248",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 487,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 52,
+    "unidade": "KG",
+    "numOrdem": "261248",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 488,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 11,
+    "unidade": "UN",
+    "numOrdem": "261248",
+    "codAtivUso": "30"
+  },
+  {
+    "id": 489,
+    "codItem": "MP-1003",
+    "descricao": "PET Transparente 12µm",
+    "quantidade": 288,
+    "unidade": "KG",
+    "numOrdem": "261251",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 490,
+    "codItem": "MP-1012",
+    "descricao": "Tinta Branco PU Base Solvente",
+    "quantidade": 8,
+    "unidade": "KG",
+    "numOrdem": "261251",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 491,
+    "codItem": "MP-1015",
+    "descricao": "Tinta Ciano PU Base Solvente",
+    "quantidade": 8,
+    "unidade": "KG",
+    "numOrdem": "261251",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 492,
+    "codItem": "MP-1018",
+    "descricao": "Tinta Magenta PU Base Solvente",
+    "quantidade": 8,
+    "unidade": "KG",
+    "numOrdem": "261251",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 493,
+    "codItem": "MP-1049",
+    "descricao": "Solvente Acetato de Etila",
+    "quantidade": 16,
+    "unidade": "KG",
+    "numOrdem": "261251",
+    "codAtivUso": "10"
+  },
+  {
+    "id": 494,
+    "codItem": "MP-1051",
+    "descricao": "Tubete Papelão 3\"",
+    "quantidade": 4,
+    "unidade": "UN",
+    "numOrdem": "261251",
+    "codAtivUso": "30"
+  }
+]

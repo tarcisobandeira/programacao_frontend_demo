@@ -1,0 +1,1941 @@
+[
+  {
+    "id": 1,
+    "codEstrutura": "41000",
+    "descMaterial": "Tinta Ciano PU Base Solvente",
+    "sequencia": 1,
+    "observacoes": ""
+  },
+  {
+    "id": 2,
+    "codEstrutura": "41000",
+    "descMaterial": "Tinta Magenta PU Base Solvente",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 3,
+    "codEstrutura": "41000",
+    "descMaterial": "Tinta Amarelo PU Base Solvente",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 4,
+    "codEstrutura": "41000",
+    "descMaterial": "Tinta Preto PU Base Solvente",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 5,
+    "codEstrutura": "41000",
+    "descMaterial": "Tinta Prata PU Base Solvente",
+    "sequencia": 5,
+    "observacoes": ""
+  },
+  {
+    "id": 6,
+    "codEstrutura": "41000",
+    "descMaterial": "Tinta Vermelho Especial PU Base Solvente",
+    "sequencia": 6,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 7,
+    "codEstrutura": "41000",
+    "descMaterial": "Tinta Laranja Especial PU Base Solvente",
+    "sequencia": 7,
+    "observacoes": ""
+  },
+  {
+    "id": 8,
+    "codEstrutura": "41000",
+    "descMaterial": "Tinta Verde Especial PU Base Solvente",
+    "sequencia": 8,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 9,
+    "codEstrutura": "41000",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 9,
+    "observacoes": ""
+  },
+  {
+    "id": 10,
+    "codEstrutura": "41007",
+    "descMaterial": "Tinta Branco NC Base Solvente",
+    "sequencia": 1,
+    "observacoes": "Fundo (filme transparente)"
+  },
+  {
+    "id": 11,
+    "codEstrutura": "41007",
+    "descMaterial": "Tinta Ciano NC Base Solvente",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 12,
+    "codEstrutura": "41007",
+    "descMaterial": "Tinta Magenta NC Base Solvente",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 13,
+    "codEstrutura": "41007",
+    "descMaterial": "Tinta Amarelo NC Base Solvente",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 14,
+    "codEstrutura": "41007",
+    "descMaterial": "Tinta Preto NC Base Solvente",
+    "sequencia": 5,
+    "observacoes": ""
+  },
+  {
+    "id": 15,
+    "codEstrutura": "41007",
+    "descMaterial": "Tinta Vermelho Especial NC Base Solvente",
+    "sequencia": 6,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 16,
+    "codEstrutura": "41007",
+    "descMaterial": "Tinta Verde Especial NC Base Solvente",
+    "sequencia": 7,
+    "observacoes": ""
+  },
+  {
+    "id": 17,
+    "codEstrutura": "41007",
+    "descMaterial": "Tinta Azul Especial NC Base Solvente",
+    "sequencia": 8,
+    "observacoes": "Cor do logotipo"
+  },
+  {
+    "id": 18,
+    "codEstrutura": "41007",
+    "descMaterial": "Tinta Marrom Café NC Base Solvente",
+    "sequencia": 9,
+    "observacoes": ""
+  },
+  {
+    "id": 19,
+    "codEstrutura": "41007",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 10,
+    "observacoes": ""
+  },
+  {
+    "id": 20,
+    "codEstrutura": "41014",
+    "descMaterial": "Tinta Branco Base Água",
+    "sequencia": 1,
+    "observacoes": "Fundo (filme transparente)"
+  },
+  {
+    "id": 21,
+    "codEstrutura": "41014",
+    "descMaterial": "Tinta Ciano Base Água",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 22,
+    "codEstrutura": "41014",
+    "descMaterial": "Tinta Magenta Base Água",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 23,
+    "codEstrutura": "41014",
+    "descMaterial": "Tinta Amarelo Base Água",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 24,
+    "codEstrutura": "41014",
+    "descMaterial": "Tinta Preto Base Água",
+    "sequencia": 5,
+    "observacoes": ""
+  },
+  {
+    "id": 25,
+    "codEstrutura": "41014",
+    "descMaterial": "Tinta Vermelho Especial Base Água",
+    "sequencia": 6,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 26,
+    "codEstrutura": "41014",
+    "descMaterial": "Tinta Verde Especial Base Água",
+    "sequencia": 7,
+    "observacoes": ""
+  },
+  {
+    "id": 27,
+    "codEstrutura": "41014",
+    "descMaterial": "Tinta Marrom Café Base Água",
+    "sequencia": 8,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 28,
+    "codEstrutura": "41014",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 9,
+    "observacoes": ""
+  },
+  {
+    "id": 29,
+    "codEstrutura": "41021",
+    "descMaterial": "Tinta Branco PU Base Solvente",
+    "sequencia": 1,
+    "observacoes": "Fundo (filme transparente)"
+  },
+  {
+    "id": 30,
+    "codEstrutura": "41021",
+    "descMaterial": "Tinta Ciano PU Base Solvente",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 31,
+    "codEstrutura": "41021",
+    "descMaterial": "Tinta Magenta PU Base Solvente",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 32,
+    "codEstrutura": "41021",
+    "descMaterial": "Tinta Amarelo PU Base Solvente",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 33,
+    "codEstrutura": "41021",
+    "descMaterial": "Tinta Preto PU Base Solvente",
+    "sequencia": 5,
+    "observacoes": ""
+  },
+  {
+    "id": 34,
+    "codEstrutura": "41021",
+    "descMaterial": "Tinta Azul Especial PU Base Solvente",
+    "sequencia": 6,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 35,
+    "codEstrutura": "41021",
+    "descMaterial": "Tinta Dourado PU Base Solvente",
+    "sequencia": 7,
+    "observacoes": ""
+  },
+  {
+    "id": 36,
+    "codEstrutura": "41021",
+    "descMaterial": "Tinta Verde Especial PU Base Solvente",
+    "sequencia": 8,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 37,
+    "codEstrutura": "41021",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 9,
+    "observacoes": ""
+  },
+  {
+    "id": 38,
+    "codEstrutura": "41028",
+    "descMaterial": "Tinta Ciano PU Base Solvente",
+    "sequencia": 1,
+    "observacoes": ""
+  },
+  {
+    "id": 39,
+    "codEstrutura": "41028",
+    "descMaterial": "Tinta Magenta PU Base Solvente",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 40,
+    "codEstrutura": "41028",
+    "descMaterial": "Tinta Amarelo PU Base Solvente",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 41,
+    "codEstrutura": "41028",
+    "descMaterial": "Tinta Preto PU Base Solvente",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 42,
+    "codEstrutura": "41028",
+    "descMaterial": "Tinta Azul Especial PU Base Solvente",
+    "sequencia": 5,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 43,
+    "codEstrutura": "41028",
+    "descMaterial": "Tinta Verde Especial PU Base Solvente",
+    "sequencia": 6,
+    "observacoes": ""
+  },
+  {
+    "id": 44,
+    "codEstrutura": "41028",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 7,
+    "observacoes": ""
+  },
+  {
+    "id": 45,
+    "codEstrutura": "41035",
+    "descMaterial": "Tinta Ciano Base Água",
+    "sequencia": 1,
+    "observacoes": ""
+  },
+  {
+    "id": 46,
+    "codEstrutura": "41035",
+    "descMaterial": "Tinta Magenta Base Água",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 47,
+    "codEstrutura": "41035",
+    "descMaterial": "Tinta Amarelo Base Água",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 48,
+    "codEstrutura": "41035",
+    "descMaterial": "Tinta Preto Base Água",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 49,
+    "codEstrutura": "41035",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 5,
+    "observacoes": ""
+  },
+  {
+    "id": 50,
+    "codEstrutura": "41042",
+    "descMaterial": "Tinta Ciano Base Água",
+    "sequencia": 1,
+    "observacoes": ""
+  },
+  {
+    "id": 51,
+    "codEstrutura": "41042",
+    "descMaterial": "Tinta Magenta Base Água",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 52,
+    "codEstrutura": "41042",
+    "descMaterial": "Tinta Amarelo Base Água",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 53,
+    "codEstrutura": "41042",
+    "descMaterial": "Tinta Preto Base Água",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 54,
+    "codEstrutura": "41042",
+    "descMaterial": "Tinta Verde Especial Base Água",
+    "sequencia": 5,
+    "observacoes": "Cor do logotipo"
+  },
+  {
+    "id": 55,
+    "codEstrutura": "41042",
+    "descMaterial": "Tinta Prata Base Água",
+    "sequencia": 6,
+    "observacoes": "Cor do logotipo"
+  },
+  {
+    "id": 56,
+    "codEstrutura": "41042",
+    "descMaterial": "Tinta Marrom Café Base Água",
+    "sequencia": 7,
+    "observacoes": "Cor do logotipo"
+  },
+  {
+    "id": 57,
+    "codEstrutura": "41042",
+    "descMaterial": "Tinta Laranja Especial Base Água",
+    "sequencia": 8,
+    "observacoes": "Cor do logotipo"
+  },
+  {
+    "id": 58,
+    "codEstrutura": "41042",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 9,
+    "observacoes": ""
+  },
+  {
+    "id": 59,
+    "codEstrutura": "41049",
+    "descMaterial": "Tinta Ciano NC Base Solvente",
+    "sequencia": 1,
+    "observacoes": ""
+  },
+  {
+    "id": 60,
+    "codEstrutura": "41049",
+    "descMaterial": "Tinta Magenta NC Base Solvente",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 61,
+    "codEstrutura": "41049",
+    "descMaterial": "Tinta Amarelo NC Base Solvente",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 62,
+    "codEstrutura": "41049",
+    "descMaterial": "Tinta Preto NC Base Solvente",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 63,
+    "codEstrutura": "41049",
+    "descMaterial": "Tinta Azul Especial NC Base Solvente",
+    "sequencia": 5,
+    "observacoes": "Cor do logotipo"
+  },
+  {
+    "id": 64,
+    "codEstrutura": "41049",
+    "descMaterial": "Tinta Laranja Especial NC Base Solvente",
+    "sequencia": 6,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 65,
+    "codEstrutura": "41049",
+    "descMaterial": "Tinta Prata NC Base Solvente",
+    "sequencia": 7,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 66,
+    "codEstrutura": "41049",
+    "descMaterial": "Tinta Verde Especial NC Base Solvente",
+    "sequencia": 8,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 67,
+    "codEstrutura": "41049",
+    "descMaterial": "Tinta Dourado NC Base Solvente",
+    "sequencia": 9,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 68,
+    "codEstrutura": "41049",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 10,
+    "observacoes": ""
+  },
+  {
+    "id": 69,
+    "codEstrutura": "41056",
+    "descMaterial": "Tinta Ciano NC Base Solvente",
+    "sequencia": 1,
+    "observacoes": ""
+  },
+  {
+    "id": 70,
+    "codEstrutura": "41056",
+    "descMaterial": "Tinta Magenta NC Base Solvente",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 71,
+    "codEstrutura": "41056",
+    "descMaterial": "Tinta Amarelo NC Base Solvente",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 72,
+    "codEstrutura": "41056",
+    "descMaterial": "Tinta Preto NC Base Solvente",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 73,
+    "codEstrutura": "41056",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 5,
+    "observacoes": ""
+  },
+  {
+    "id": 74,
+    "codEstrutura": "41063",
+    "descMaterial": "Tinta Branco PU Base Solvente",
+    "sequencia": 1,
+    "observacoes": "Fundo (filme transparente)"
+  },
+  {
+    "id": 75,
+    "codEstrutura": "41063",
+    "descMaterial": "Tinta Ciano PU Base Solvente",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 76,
+    "codEstrutura": "41063",
+    "descMaterial": "Tinta Magenta PU Base Solvente",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 77,
+    "codEstrutura": "41063",
+    "descMaterial": "Tinta Amarelo PU Base Solvente",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 78,
+    "codEstrutura": "41063",
+    "descMaterial": "Tinta Preto PU Base Solvente",
+    "sequencia": 5,
+    "observacoes": ""
+  },
+  {
+    "id": 79,
+    "codEstrutura": "41063",
+    "descMaterial": "Tinta Vermelho Especial PU Base Solvente",
+    "sequencia": 6,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 80,
+    "codEstrutura": "41063",
+    "descMaterial": "Tinta Laranja Especial PU Base Solvente",
+    "sequencia": 7,
+    "observacoes": ""
+  },
+  {
+    "id": 81,
+    "codEstrutura": "41063",
+    "descMaterial": "Tinta Dourado PU Base Solvente",
+    "sequencia": 8,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 82,
+    "codEstrutura": "41063",
+    "descMaterial": "Tinta Azul Especial PU Base Solvente",
+    "sequencia": 9,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 83,
+    "codEstrutura": "41063",
+    "descMaterial": "Tinta Marrom Café PU Base Solvente",
+    "sequencia": 10,
+    "observacoes": "Cor do logotipo"
+  },
+  {
+    "id": 84,
+    "codEstrutura": "41063",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 11,
+    "observacoes": ""
+  },
+  {
+    "id": 85,
+    "codEstrutura": "41070",
+    "descMaterial": "Tinta Ciano Base Água",
+    "sequencia": 1,
+    "observacoes": ""
+  },
+  {
+    "id": 86,
+    "codEstrutura": "41070",
+    "descMaterial": "Tinta Magenta Base Água",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 87,
+    "codEstrutura": "41070",
+    "descMaterial": "Tinta Amarelo Base Água",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 88,
+    "codEstrutura": "41070",
+    "descMaterial": "Tinta Preto Base Água",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 89,
+    "codEstrutura": "41070",
+    "descMaterial": "Tinta Dourado Base Água",
+    "sequencia": 5,
+    "observacoes": "Cor do logotipo"
+  },
+  {
+    "id": 90,
+    "codEstrutura": "41070",
+    "descMaterial": "Tinta Azul Especial Base Água",
+    "sequencia": 6,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 91,
+    "codEstrutura": "41070",
+    "descMaterial": "Tinta Prata Base Água",
+    "sequencia": 7,
+    "observacoes": "Cor do logotipo"
+  },
+  {
+    "id": 92,
+    "codEstrutura": "41070",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 8,
+    "observacoes": ""
+  },
+  {
+    "id": 93,
+    "codEstrutura": "41077",
+    "descMaterial": "Tinta Ciano NC Base Solvente",
+    "sequencia": 1,
+    "observacoes": ""
+  },
+  {
+    "id": 94,
+    "codEstrutura": "41077",
+    "descMaterial": "Tinta Magenta NC Base Solvente",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 95,
+    "codEstrutura": "41077",
+    "descMaterial": "Tinta Amarelo NC Base Solvente",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 96,
+    "codEstrutura": "41077",
+    "descMaterial": "Tinta Preto NC Base Solvente",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 97,
+    "codEstrutura": "41077",
+    "descMaterial": "Tinta Laranja Especial NC Base Solvente",
+    "sequencia": 5,
+    "observacoes": ""
+  },
+  {
+    "id": 98,
+    "codEstrutura": "41077",
+    "descMaterial": "Tinta Verde Especial NC Base Solvente",
+    "sequencia": 6,
+    "observacoes": ""
+  },
+  {
+    "id": 99,
+    "codEstrutura": "41077",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 7,
+    "observacoes": ""
+  },
+  {
+    "id": 100,
+    "codEstrutura": "41084",
+    "descMaterial": "Tinta Branco PU Base Solvente",
+    "sequencia": 1,
+    "observacoes": "Fundo (filme transparente)"
+  },
+  {
+    "id": 101,
+    "codEstrutura": "41084",
+    "descMaterial": "Tinta Ciano PU Base Solvente",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 102,
+    "codEstrutura": "41084",
+    "descMaterial": "Tinta Magenta PU Base Solvente",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 103,
+    "codEstrutura": "41084",
+    "descMaterial": "Tinta Amarelo PU Base Solvente",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 104,
+    "codEstrutura": "41084",
+    "descMaterial": "Tinta Preto PU Base Solvente",
+    "sequencia": 5,
+    "observacoes": ""
+  },
+  {
+    "id": 105,
+    "codEstrutura": "41084",
+    "descMaterial": "Tinta Laranja Especial PU Base Solvente",
+    "sequencia": 6,
+    "observacoes": ""
+  },
+  {
+    "id": 106,
+    "codEstrutura": "41084",
+    "descMaterial": "Tinta Vermelho Especial PU Base Solvente",
+    "sequencia": 7,
+    "observacoes": ""
+  },
+  {
+    "id": 107,
+    "codEstrutura": "41084",
+    "descMaterial": "Tinta Prata PU Base Solvente",
+    "sequencia": 8,
+    "observacoes": ""
+  },
+  {
+    "id": 108,
+    "codEstrutura": "41084",
+    "descMaterial": "Tinta Verde Especial PU Base Solvente",
+    "sequencia": 9,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 109,
+    "codEstrutura": "41084",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 10,
+    "observacoes": ""
+  },
+  {
+    "id": 110,
+    "codEstrutura": "41091",
+    "descMaterial": "Tinta Ciano NC Base Solvente",
+    "sequencia": 1,
+    "observacoes": ""
+  },
+  {
+    "id": 111,
+    "codEstrutura": "41091",
+    "descMaterial": "Tinta Magenta NC Base Solvente",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 112,
+    "codEstrutura": "41091",
+    "descMaterial": "Tinta Amarelo NC Base Solvente",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 113,
+    "codEstrutura": "41091",
+    "descMaterial": "Tinta Preto NC Base Solvente",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 114,
+    "codEstrutura": "41091",
+    "descMaterial": "Tinta Prata NC Base Solvente",
+    "sequencia": 5,
+    "observacoes": ""
+  },
+  {
+    "id": 115,
+    "codEstrutura": "41091",
+    "descMaterial": "Tinta Dourado NC Base Solvente",
+    "sequencia": 6,
+    "observacoes": ""
+  },
+  {
+    "id": 116,
+    "codEstrutura": "41091",
+    "descMaterial": "Tinta Azul Especial NC Base Solvente",
+    "sequencia": 7,
+    "observacoes": "Cor do logotipo"
+  },
+  {
+    "id": 117,
+    "codEstrutura": "41091",
+    "descMaterial": "Tinta Laranja Especial NC Base Solvente",
+    "sequencia": 8,
+    "observacoes": "Cor do logotipo"
+  },
+  {
+    "id": 118,
+    "codEstrutura": "41091",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 9,
+    "observacoes": ""
+  },
+  {
+    "id": 119,
+    "codEstrutura": "41098",
+    "descMaterial": "Tinta Ciano NC Base Solvente",
+    "sequencia": 1,
+    "observacoes": ""
+  },
+  {
+    "id": 120,
+    "codEstrutura": "41098",
+    "descMaterial": "Tinta Magenta NC Base Solvente",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 121,
+    "codEstrutura": "41098",
+    "descMaterial": "Tinta Amarelo NC Base Solvente",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 122,
+    "codEstrutura": "41098",
+    "descMaterial": "Tinta Preto NC Base Solvente",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 123,
+    "codEstrutura": "41098",
+    "descMaterial": "Tinta Marrom Café NC Base Solvente",
+    "sequencia": 5,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 124,
+    "codEstrutura": "41098",
+    "descMaterial": "Tinta Laranja Especial NC Base Solvente",
+    "sequencia": 6,
+    "observacoes": "Cor do logotipo"
+  },
+  {
+    "id": 125,
+    "codEstrutura": "41098",
+    "descMaterial": "Tinta Azul Especial NC Base Solvente",
+    "sequencia": 7,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 126,
+    "codEstrutura": "41098",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 8,
+    "observacoes": ""
+  },
+  {
+    "id": 127,
+    "codEstrutura": "41105",
+    "descMaterial": "Tinta Ciano NC Base Solvente",
+    "sequencia": 1,
+    "observacoes": ""
+  },
+  {
+    "id": 128,
+    "codEstrutura": "41105",
+    "descMaterial": "Tinta Magenta NC Base Solvente",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 129,
+    "codEstrutura": "41105",
+    "descMaterial": "Tinta Amarelo NC Base Solvente",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 130,
+    "codEstrutura": "41105",
+    "descMaterial": "Tinta Preto NC Base Solvente",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 131,
+    "codEstrutura": "41105",
+    "descMaterial": "Tinta Vermelho Especial NC Base Solvente",
+    "sequencia": 5,
+    "observacoes": ""
+  },
+  {
+    "id": 132,
+    "codEstrutura": "41105",
+    "descMaterial": "Tinta Verde Especial NC Base Solvente",
+    "sequencia": 6,
+    "observacoes": "Cor do logotipo"
+  },
+  {
+    "id": 133,
+    "codEstrutura": "41105",
+    "descMaterial": "Tinta Azul Especial NC Base Solvente",
+    "sequencia": 7,
+    "observacoes": ""
+  },
+  {
+    "id": 134,
+    "codEstrutura": "41105",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 8,
+    "observacoes": ""
+  },
+  {
+    "id": 135,
+    "codEstrutura": "41112",
+    "descMaterial": "Tinta Ciano PU Base Solvente",
+    "sequencia": 1,
+    "observacoes": ""
+  },
+  {
+    "id": 136,
+    "codEstrutura": "41112",
+    "descMaterial": "Tinta Magenta PU Base Solvente",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 137,
+    "codEstrutura": "41112",
+    "descMaterial": "Tinta Amarelo PU Base Solvente",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 138,
+    "codEstrutura": "41112",
+    "descMaterial": "Tinta Preto PU Base Solvente",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 139,
+    "codEstrutura": "41112",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 5,
+    "observacoes": ""
+  },
+  {
+    "id": 140,
+    "codEstrutura": "41119",
+    "descMaterial": "Tinta Ciano PU Base Solvente",
+    "sequencia": 1,
+    "observacoes": ""
+  },
+  {
+    "id": 141,
+    "codEstrutura": "41119",
+    "descMaterial": "Tinta Magenta PU Base Solvente",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 142,
+    "codEstrutura": "41119",
+    "descMaterial": "Tinta Amarelo PU Base Solvente",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 143,
+    "codEstrutura": "41119",
+    "descMaterial": "Tinta Preto PU Base Solvente",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 144,
+    "codEstrutura": "41119",
+    "descMaterial": "Tinta Laranja Especial PU Base Solvente",
+    "sequencia": 5,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 145,
+    "codEstrutura": "41119",
+    "descMaterial": "Tinta Verde Especial PU Base Solvente",
+    "sequencia": 6,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 146,
+    "codEstrutura": "41119",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 7,
+    "observacoes": ""
+  },
+  {
+    "id": 147,
+    "codEstrutura": "41126",
+    "descMaterial": "Tinta Branco NC Base Solvente",
+    "sequencia": 1,
+    "observacoes": "Fundo (filme transparente)"
+  },
+  {
+    "id": 148,
+    "codEstrutura": "41126",
+    "descMaterial": "Tinta Ciano NC Base Solvente",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 149,
+    "codEstrutura": "41126",
+    "descMaterial": "Tinta Magenta NC Base Solvente",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 150,
+    "codEstrutura": "41126",
+    "descMaterial": "Tinta Amarelo NC Base Solvente",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 151,
+    "codEstrutura": "41126",
+    "descMaterial": "Tinta Preto NC Base Solvente",
+    "sequencia": 5,
+    "observacoes": ""
+  },
+  {
+    "id": 152,
+    "codEstrutura": "41126",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 6,
+    "observacoes": ""
+  },
+  {
+    "id": 153,
+    "codEstrutura": "41133",
+    "descMaterial": "Tinta Ciano Base Água",
+    "sequencia": 1,
+    "observacoes": ""
+  },
+  {
+    "id": 154,
+    "codEstrutura": "41133",
+    "descMaterial": "Tinta Magenta Base Água",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 155,
+    "codEstrutura": "41133",
+    "descMaterial": "Tinta Amarelo Base Água",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 156,
+    "codEstrutura": "41133",
+    "descMaterial": "Tinta Preto Base Água",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 157,
+    "codEstrutura": "41133",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 5,
+    "observacoes": ""
+  },
+  {
+    "id": 158,
+    "codEstrutura": "41140",
+    "descMaterial": "Tinta Ciano Base Água",
+    "sequencia": 1,
+    "observacoes": ""
+  },
+  {
+    "id": 159,
+    "codEstrutura": "41140",
+    "descMaterial": "Tinta Magenta Base Água",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 160,
+    "codEstrutura": "41140",
+    "descMaterial": "Tinta Amarelo Base Água",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 161,
+    "codEstrutura": "41140",
+    "descMaterial": "Tinta Preto Base Água",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 162,
+    "codEstrutura": "41140",
+    "descMaterial": "Tinta Marrom Café Base Água",
+    "sequencia": 5,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 163,
+    "codEstrutura": "41140",
+    "descMaterial": "Tinta Azul Especial Base Água",
+    "sequencia": 6,
+    "observacoes": ""
+  },
+  {
+    "id": 164,
+    "codEstrutura": "41140",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 7,
+    "observacoes": ""
+  },
+  {
+    "id": 165,
+    "codEstrutura": "41147",
+    "descMaterial": "Tinta Ciano PU Base Solvente",
+    "sequencia": 1,
+    "observacoes": ""
+  },
+  {
+    "id": 166,
+    "codEstrutura": "41147",
+    "descMaterial": "Tinta Magenta PU Base Solvente",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 167,
+    "codEstrutura": "41147",
+    "descMaterial": "Tinta Amarelo PU Base Solvente",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 168,
+    "codEstrutura": "41147",
+    "descMaterial": "Tinta Preto PU Base Solvente",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 169,
+    "codEstrutura": "41147",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 5,
+    "observacoes": ""
+  },
+  {
+    "id": 170,
+    "codEstrutura": "41154",
+    "descMaterial": "Tinta Ciano PU Base Solvente",
+    "sequencia": 1,
+    "observacoes": ""
+  },
+  {
+    "id": 171,
+    "codEstrutura": "41154",
+    "descMaterial": "Tinta Magenta PU Base Solvente",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 172,
+    "codEstrutura": "41154",
+    "descMaterial": "Tinta Amarelo PU Base Solvente",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 173,
+    "codEstrutura": "41154",
+    "descMaterial": "Tinta Preto PU Base Solvente",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 174,
+    "codEstrutura": "41154",
+    "descMaterial": "Tinta Laranja Especial PU Base Solvente",
+    "sequencia": 5,
+    "observacoes": "Cor do logotipo"
+  },
+  {
+    "id": 175,
+    "codEstrutura": "41154",
+    "descMaterial": "Tinta Vermelho Especial PU Base Solvente",
+    "sequencia": 6,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 176,
+    "codEstrutura": "41154",
+    "descMaterial": "Tinta Verde Especial PU Base Solvente",
+    "sequencia": 7,
+    "observacoes": "Cor do logotipo"
+  },
+  {
+    "id": 177,
+    "codEstrutura": "41154",
+    "descMaterial": "Tinta Dourado PU Base Solvente",
+    "sequencia": 8,
+    "observacoes": ""
+  },
+  {
+    "id": 178,
+    "codEstrutura": "41154",
+    "descMaterial": "Tinta Azul Especial PU Base Solvente",
+    "sequencia": 9,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 179,
+    "codEstrutura": "41154",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 10,
+    "observacoes": ""
+  },
+  {
+    "id": 180,
+    "codEstrutura": "41161",
+    "descMaterial": "Tinta Branco PU Base Solvente",
+    "sequencia": 1,
+    "observacoes": "Fundo (filme transparente)"
+  },
+  {
+    "id": 181,
+    "codEstrutura": "41161",
+    "descMaterial": "Tinta Ciano PU Base Solvente",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 182,
+    "codEstrutura": "41161",
+    "descMaterial": "Tinta Magenta PU Base Solvente",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 183,
+    "codEstrutura": "41161",
+    "descMaterial": "Tinta Amarelo PU Base Solvente",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 184,
+    "codEstrutura": "41161",
+    "descMaterial": "Tinta Preto PU Base Solvente",
+    "sequencia": 5,
+    "observacoes": ""
+  },
+  {
+    "id": 185,
+    "codEstrutura": "41161",
+    "descMaterial": "Tinta Vermelho Especial PU Base Solvente",
+    "sequencia": 6,
+    "observacoes": ""
+  },
+  {
+    "id": 186,
+    "codEstrutura": "41161",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 7,
+    "observacoes": ""
+  },
+  {
+    "id": 187,
+    "codEstrutura": "41168",
+    "descMaterial": "Tinta Ciano NC Base Solvente",
+    "sequencia": 1,
+    "observacoes": ""
+  },
+  {
+    "id": 188,
+    "codEstrutura": "41168",
+    "descMaterial": "Tinta Magenta NC Base Solvente",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 189,
+    "codEstrutura": "41168",
+    "descMaterial": "Tinta Amarelo NC Base Solvente",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 190,
+    "codEstrutura": "41168",
+    "descMaterial": "Tinta Preto NC Base Solvente",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 191,
+    "codEstrutura": "41168",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 5,
+    "observacoes": ""
+  },
+  {
+    "id": 192,
+    "codEstrutura": "41175",
+    "descMaterial": "Tinta Ciano NC Base Solvente",
+    "sequencia": 1,
+    "observacoes": ""
+  },
+  {
+    "id": 193,
+    "codEstrutura": "41175",
+    "descMaterial": "Tinta Magenta NC Base Solvente",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 194,
+    "codEstrutura": "41175",
+    "descMaterial": "Tinta Amarelo NC Base Solvente",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 195,
+    "codEstrutura": "41175",
+    "descMaterial": "Tinta Preto NC Base Solvente",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 196,
+    "codEstrutura": "41175",
+    "descMaterial": "Tinta Marrom Café NC Base Solvente",
+    "sequencia": 5,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 197,
+    "codEstrutura": "41175",
+    "descMaterial": "Tinta Verde Especial NC Base Solvente",
+    "sequencia": 6,
+    "observacoes": ""
+  },
+  {
+    "id": 198,
+    "codEstrutura": "41175",
+    "descMaterial": "Tinta Dourado NC Base Solvente",
+    "sequencia": 7,
+    "observacoes": "Cor do logotipo"
+  },
+  {
+    "id": 199,
+    "codEstrutura": "41175",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 8,
+    "observacoes": ""
+  },
+  {
+    "id": 200,
+    "codEstrutura": "41182",
+    "descMaterial": "Tinta Ciano NC Base Solvente",
+    "sequencia": 1,
+    "observacoes": ""
+  },
+  {
+    "id": 201,
+    "codEstrutura": "41182",
+    "descMaterial": "Tinta Magenta NC Base Solvente",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 202,
+    "codEstrutura": "41182",
+    "descMaterial": "Tinta Amarelo NC Base Solvente",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 203,
+    "codEstrutura": "41182",
+    "descMaterial": "Tinta Preto NC Base Solvente",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 204,
+    "codEstrutura": "41182",
+    "descMaterial": "Tinta Dourado NC Base Solvente",
+    "sequencia": 5,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 205,
+    "codEstrutura": "41182",
+    "descMaterial": "Tinta Marrom Café NC Base Solvente",
+    "sequencia": 6,
+    "observacoes": "Cor do logotipo"
+  },
+  {
+    "id": 206,
+    "codEstrutura": "41182",
+    "descMaterial": "Tinta Laranja Especial NC Base Solvente",
+    "sequencia": 7,
+    "observacoes": "Cor do logotipo"
+  },
+  {
+    "id": 207,
+    "codEstrutura": "41182",
+    "descMaterial": "Tinta Azul Especial NC Base Solvente",
+    "sequencia": 8,
+    "observacoes": "Cor do logotipo"
+  },
+  {
+    "id": 208,
+    "codEstrutura": "41182",
+    "descMaterial": "Tinta Prata NC Base Solvente",
+    "sequencia": 9,
+    "observacoes": "Cor do logotipo"
+  },
+  {
+    "id": 209,
+    "codEstrutura": "41182",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 10,
+    "observacoes": ""
+  },
+  {
+    "id": 210,
+    "codEstrutura": "41189",
+    "descMaterial": "Tinta Ciano NC Base Solvente",
+    "sequencia": 1,
+    "observacoes": ""
+  },
+  {
+    "id": 211,
+    "codEstrutura": "41189",
+    "descMaterial": "Tinta Magenta NC Base Solvente",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 212,
+    "codEstrutura": "41189",
+    "descMaterial": "Tinta Amarelo NC Base Solvente",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 213,
+    "codEstrutura": "41189",
+    "descMaterial": "Tinta Preto NC Base Solvente",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 214,
+    "codEstrutura": "41189",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 5,
+    "observacoes": ""
+  },
+  {
+    "id": 215,
+    "codEstrutura": "41196",
+    "descMaterial": "Tinta Ciano PU Base Solvente",
+    "sequencia": 1,
+    "observacoes": ""
+  },
+  {
+    "id": 216,
+    "codEstrutura": "41196",
+    "descMaterial": "Tinta Magenta PU Base Solvente",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 217,
+    "codEstrutura": "41196",
+    "descMaterial": "Tinta Amarelo PU Base Solvente",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 218,
+    "codEstrutura": "41196",
+    "descMaterial": "Tinta Preto PU Base Solvente",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 219,
+    "codEstrutura": "41196",
+    "descMaterial": "Tinta Vermelho Especial PU Base Solvente",
+    "sequencia": 5,
+    "observacoes": ""
+  },
+  {
+    "id": 220,
+    "codEstrutura": "41196",
+    "descMaterial": "Tinta Azul Especial PU Base Solvente",
+    "sequencia": 6,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 221,
+    "codEstrutura": "41196",
+    "descMaterial": "Tinta Verde Especial PU Base Solvente",
+    "sequencia": 7,
+    "observacoes": ""
+  },
+  {
+    "id": 222,
+    "codEstrutura": "41196",
+    "descMaterial": "Tinta Marrom Café PU Base Solvente",
+    "sequencia": 8,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 223,
+    "codEstrutura": "41196",
+    "descMaterial": "Tinta Laranja Especial PU Base Solvente",
+    "sequencia": 9,
+    "observacoes": "Cor do logotipo"
+  },
+  {
+    "id": 224,
+    "codEstrutura": "41196",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 10,
+    "observacoes": ""
+  },
+  {
+    "id": 225,
+    "codEstrutura": "41203",
+    "descMaterial": "Tinta Branco NC Base Solvente",
+    "sequencia": 1,
+    "observacoes": "Fundo (filme transparente)"
+  },
+  {
+    "id": 226,
+    "codEstrutura": "41203",
+    "descMaterial": "Tinta Ciano NC Base Solvente",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 227,
+    "codEstrutura": "41203",
+    "descMaterial": "Tinta Magenta NC Base Solvente",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 228,
+    "codEstrutura": "41203",
+    "descMaterial": "Tinta Amarelo NC Base Solvente",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 229,
+    "codEstrutura": "41203",
+    "descMaterial": "Tinta Preto NC Base Solvente",
+    "sequencia": 5,
+    "observacoes": ""
+  },
+  {
+    "id": 230,
+    "codEstrutura": "41203",
+    "descMaterial": "Tinta Verde Especial NC Base Solvente",
+    "sequencia": 6,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 231,
+    "codEstrutura": "41203",
+    "descMaterial": "Tinta Laranja Especial NC Base Solvente",
+    "sequencia": 7,
+    "observacoes": ""
+  },
+  {
+    "id": 232,
+    "codEstrutura": "41203",
+    "descMaterial": "Tinta Vermelho Especial NC Base Solvente",
+    "sequencia": 8,
+    "observacoes": "Cor do logotipo"
+  },
+  {
+    "id": 233,
+    "codEstrutura": "41203",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 9,
+    "observacoes": ""
+  },
+  {
+    "id": 234,
+    "codEstrutura": "41210",
+    "descMaterial": "Tinta Ciano PU Base Solvente",
+    "sequencia": 1,
+    "observacoes": ""
+  },
+  {
+    "id": 235,
+    "codEstrutura": "41210",
+    "descMaterial": "Tinta Magenta PU Base Solvente",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 236,
+    "codEstrutura": "41210",
+    "descMaterial": "Tinta Amarelo PU Base Solvente",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 237,
+    "codEstrutura": "41210",
+    "descMaterial": "Tinta Preto PU Base Solvente",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 238,
+    "codEstrutura": "41210",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 5,
+    "observacoes": ""
+  },
+  {
+    "id": 239,
+    "codEstrutura": "41217",
+    "descMaterial": "Tinta Ciano NC Base Solvente",
+    "sequencia": 1,
+    "observacoes": ""
+  },
+  {
+    "id": 240,
+    "codEstrutura": "41217",
+    "descMaterial": "Tinta Magenta NC Base Solvente",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 241,
+    "codEstrutura": "41217",
+    "descMaterial": "Tinta Amarelo NC Base Solvente",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 242,
+    "codEstrutura": "41217",
+    "descMaterial": "Tinta Preto NC Base Solvente",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 243,
+    "codEstrutura": "41217",
+    "descMaterial": "Tinta Dourado NC Base Solvente",
+    "sequencia": 5,
+    "observacoes": ""
+  },
+  {
+    "id": 244,
+    "codEstrutura": "41217",
+    "descMaterial": "Tinta Prata NC Base Solvente",
+    "sequencia": 6,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 245,
+    "codEstrutura": "41217",
+    "descMaterial": "Tinta Vermelho Especial NC Base Solvente",
+    "sequencia": 7,
+    "observacoes": "Cor do logotipo"
+  },
+  {
+    "id": 246,
+    "codEstrutura": "41217",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 8,
+    "observacoes": ""
+  },
+  {
+    "id": 247,
+    "codEstrutura": "41224",
+    "descMaterial": "Tinta Ciano PU Base Solvente",
+    "sequencia": 1,
+    "observacoes": ""
+  },
+  {
+    "id": 248,
+    "codEstrutura": "41224",
+    "descMaterial": "Tinta Magenta PU Base Solvente",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 249,
+    "codEstrutura": "41224",
+    "descMaterial": "Tinta Amarelo PU Base Solvente",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 250,
+    "codEstrutura": "41224",
+    "descMaterial": "Tinta Preto PU Base Solvente",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 251,
+    "codEstrutura": "41224",
+    "descMaterial": "Tinta Azul Especial PU Base Solvente",
+    "sequencia": 5,
+    "observacoes": "Cor do logotipo"
+  },
+  {
+    "id": 252,
+    "codEstrutura": "41224",
+    "descMaterial": "Tinta Vermelho Especial PU Base Solvente",
+    "sequencia": 6,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 253,
+    "codEstrutura": "41224",
+    "descMaterial": "Tinta Verde Especial PU Base Solvente",
+    "sequencia": 7,
+    "observacoes": "Cor do logotipo"
+  },
+  {
+    "id": 254,
+    "codEstrutura": "41224",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 8,
+    "observacoes": ""
+  },
+  {
+    "id": 255,
+    "codEstrutura": "41231",
+    "descMaterial": "Tinta Ciano NC Base Solvente",
+    "sequencia": 1,
+    "observacoes": ""
+  },
+  {
+    "id": 256,
+    "codEstrutura": "41231",
+    "descMaterial": "Tinta Magenta NC Base Solvente",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 257,
+    "codEstrutura": "41231",
+    "descMaterial": "Tinta Amarelo NC Base Solvente",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 258,
+    "codEstrutura": "41231",
+    "descMaterial": "Tinta Preto NC Base Solvente",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 259,
+    "codEstrutura": "41231",
+    "descMaterial": "Tinta Verde Especial NC Base Solvente",
+    "sequencia": 5,
+    "observacoes": ""
+  },
+  {
+    "id": 260,
+    "codEstrutura": "41231",
+    "descMaterial": "Tinta Azul Especial NC Base Solvente",
+    "sequencia": 6,
+    "observacoes": ""
+  },
+  {
+    "id": 261,
+    "codEstrutura": "41231",
+    "descMaterial": "Tinta Prata NC Base Solvente",
+    "sequencia": 7,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 262,
+    "codEstrutura": "41231",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 8,
+    "observacoes": ""
+  },
+  {
+    "id": 263,
+    "codEstrutura": "41238",
+    "descMaterial": "Tinta Branco Base Água",
+    "sequencia": 1,
+    "observacoes": "Fundo (filme transparente)"
+  },
+  {
+    "id": 264,
+    "codEstrutura": "41238",
+    "descMaterial": "Tinta Ciano Base Água",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 265,
+    "codEstrutura": "41238",
+    "descMaterial": "Tinta Magenta Base Água",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 266,
+    "codEstrutura": "41238",
+    "descMaterial": "Tinta Amarelo Base Água",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 267,
+    "codEstrutura": "41238",
+    "descMaterial": "Tinta Preto Base Água",
+    "sequencia": 5,
+    "observacoes": ""
+  },
+  {
+    "id": 268,
+    "codEstrutura": "41238",
+    "descMaterial": "Tinta Vermelho Especial Base Água",
+    "sequencia": 6,
+    "observacoes": ""
+  },
+  {
+    "id": 269,
+    "codEstrutura": "41238",
+    "descMaterial": "Tinta Verde Especial Base Água",
+    "sequencia": 7,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 270,
+    "codEstrutura": "41238",
+    "descMaterial": "Tinta Azul Especial Base Água",
+    "sequencia": 8,
+    "observacoes": "Conferir com padrão físico"
+  },
+  {
+    "id": 271,
+    "codEstrutura": "41238",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 9,
+    "observacoes": ""
+  },
+  {
+    "id": 272,
+    "codEstrutura": "41245",
+    "descMaterial": "Tinta Branco NC Base Solvente",
+    "sequencia": 1,
+    "observacoes": "Fundo (filme transparente)"
+  },
+  {
+    "id": 273,
+    "codEstrutura": "41245",
+    "descMaterial": "Tinta Ciano NC Base Solvente",
+    "sequencia": 2,
+    "observacoes": ""
+  },
+  {
+    "id": 274,
+    "codEstrutura": "41245",
+    "descMaterial": "Tinta Magenta NC Base Solvente",
+    "sequencia": 3,
+    "observacoes": ""
+  },
+  {
+    "id": 275,
+    "codEstrutura": "41245",
+    "descMaterial": "Tinta Amarelo NC Base Solvente",
+    "sequencia": 4,
+    "observacoes": ""
+  },
+  {
+    "id": 276,
+    "codEstrutura": "41245",
+    "descMaterial": "Tinta Preto NC Base Solvente",
+    "sequencia": 5,
+    "observacoes": ""
+  },
+  {
+    "id": 277,
+    "codEstrutura": "41245",
+    "descMaterial": "Verniz Sobreimpressão Brilho",
+    "sequencia": 6,
+    "observacoes": ""
+  }
+]

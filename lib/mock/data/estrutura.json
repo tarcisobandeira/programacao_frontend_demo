@@ -1,0 +1,218 @@
+[
+  {
+    "codEstrutura": "41000",
+    "descricao": "Café Torrado e Moído 500g",
+    "nomeCliente": "Alfa Alimentos",
+    "tipoProduto": "Laminado"
+  },
+  {
+    "codEstrutura": "41007",
+    "descricao": "Café Tradicional 250g",
+    "nomeCliente": "Café Serra Azul",
+    "tipoProduto": "Laminado"
+  },
+  {
+    "codEstrutura": "41014",
+    "descricao": "Leite em Pó Integral 400g",
+    "nomeCliente": "Beta Laticínios",
+    "tipoProduto": "Laminado"
+  },
+  {
+    "codEstrutura": "41021",
+    "descricao": "Queijo Ralado 50g",
+    "nomeCliente": "Beta Laticínios",
+    "tipoProduto": "Laminado"
+  },
+  {
+    "codEstrutura": "41028",
+    "descricao": "Biscoito Recheado Chocolate 140g",
+    "nomeCliente": "Biscoitos Aurora",
+    "tipoProduto": "Monocamada"
+  },
+  {
+    "codEstrutura": "41035",
+    "descricao": "Biscoito Cream Cracker 200g",
+    "nomeCliente": "Biscoitos Aurora",
+    "tipoProduto": "Monocamada"
+  },
+  {
+    "codEstrutura": "41042",
+    "descricao": "Batata Palha 120g",
+    "nomeCliente": "Snacks Crocante",
+    "tipoProduto": "Laminado"
+  },
+  {
+    "codEstrutura": "41049",
+    "descricao": "Salgadinho Milho Queijo 45g",
+    "nomeCliente": "Snacks Crocante",
+    "tipoProduto": "Laminado"
+  },
+  {
+    "codEstrutura": "41056",
+    "descricao": "Ração Cães Adultos 1kg",
+    "nomeCliente": "Pet Feliz Rações",
+    "tipoProduto": "Laminado"
+  },
+  {
+    "codEstrutura": "41063",
+    "descricao": "Petisco Gatos 60g",
+    "nomeCliente": "Pet Feliz Rações",
+    "tipoProduto": "Laminado"
+  },
+  {
+    "codEstrutura": "41070",
+    "descricao": "Picolé Morango",
+    "nomeCliente": "Sorvetes Polar",
+    "tipoProduto": "Monocamada"
+  },
+  {
+    "codEstrutura": "41077",
+    "descricao": "Pote Sorvete Napolitano - Tampa",
+    "nomeCliente": "Sorvetes Polar",
+    "tipoProduto": "Monocamada"
+  },
+  {
+    "codEstrutura": "41084",
+    "descricao": "Legumes Congelados 300g",
+    "nomeCliente": "Vale Verde Congelados",
+    "tipoProduto": "Monocamada"
+  },
+  {
+    "codEstrutura": "41091",
+    "descricao": "Pão de Queijo Congelado 1kg",
+    "nomeCliente": "Vale Verde Congelados",
+    "tipoProduto": "Laminado"
+  },
+  {
+    "codEstrutura": "41098",
+    "descricao": "Macarrão Espaguete 500g",
+    "nomeCliente": "Alfa Alimentos",
+    "tipoProduto": "Monocamada"
+  },
+  {
+    "codEstrutura": "41105",
+    "descricao": "Macarrão Parafuso 500g",
+    "nomeCliente": "Massas Nonna",
+    "tipoProduto": "Monocamada"
+  },
+  {
+    "codEstrutura": "41112",
+    "descricao": "Lenço Umedecido 50un",
+    "nomeCliente": "Higiene Lume",
+    "tipoProduto": "Laminado"
+  },
+  {
+    "codEstrutura": "41119",
+    "descricao": "Sabonete Líquido Refil 200ml",
+    "nomeCliente": "Higiene Lume",
+    "tipoProduto": "Laminado"
+  },
+  {
+    "codEstrutura": "41126",
+    "descricao": "Cereal Matinal 300g",
+    "nomeCliente": "Grão Dourado Cereais",
+    "tipoProduto": "Laminado"
+  },
+  {
+    "codEstrutura": "41133",
+    "descricao": "Granola Tradicional 800g",
+    "nomeCliente": "Doces Primavera",
+    "tipoProduto": "Laminado"
+  },
+  {
+    "codEstrutura": "41140",
+    "descricao": "Café Torrado e Moído 500g",
+    "nomeCliente": "Café Serra Azul",
+    "tipoProduto": "Laminado"
+  },
+  {
+    "codEstrutura": "41147",
+    "descricao": "Café Tradicional 250g",
+    "nomeCliente": "Café Serra Azul",
+    "tipoProduto": "Laminado"
+  },
+  {
+    "codEstrutura": "41154",
+    "descricao": "Leite em Pó Integral 400g",
+    "nomeCliente": "Beta Laticínios",
+    "tipoProduto": "Laminado"
+  },
+  {
+    "codEstrutura": "41161",
+    "descricao": "Queijo Ralado 50g",
+    "nomeCliente": "Beta Laticínios",
+    "tipoProduto": "Laminado"
+  },
+  {
+    "codEstrutura": "41168",
+    "descricao": "Biscoito Recheado Chocolate 140g",
+    "nomeCliente": "Biscoitos Aurora",
+    "tipoProduto": "Monocamada"
+  },
+  {
+    "codEstrutura": "41175",
+    "descricao": "Biscoito Cream Cracker 200g",
+    "nomeCliente": "Biscoitos Aurora",
+    "tipoProduto": "Monocamada"
+  },
+  {
+    "codEstrutura": "41182",
+    "descricao": "Batata Palha 120g",
+    "nomeCliente": "Snacks Crocante",
+    "tipoProduto": "Laminado"
+  },
+  {
+    "codEstrutura": "41189",
+    "descricao": "Salgadinho Milho Queijo 45g",
+    "nomeCliente": "Snacks Crocante",
+    "tipoProduto": "Laminado"
+  },
+  {
+    "codEstrutura": "41196",
+    "descricao": "Ração Cães Adultos 1kg",
+    "nomeCliente": "Pet Feliz Rações",
+    "tipoProduto": "Laminado"
+  },
+  {
+    "codEstrutura": "41203",
+    "descricao": "Petisco Gatos 60g",
+    "nomeCliente": "Pet Feliz Rações",
+    "tipoProduto": "Laminado"
+  },
+  {
+    "codEstrutura": "41210",
+    "descricao": "Picolé Morango",
+    "nomeCliente": "Sorvetes Polar",
+    "tipoProduto": "Monocamada"
+  },
+  {
+    "codEstrutura": "41217",
+    "descricao": "Pote Sorvete Napolitano - Tampa",
+    "nomeCliente": "Sorvetes Polar",
+    "tipoProduto": "Monocamada"
+  },
+  {
+    "codEstrutura": "41224",
+    "descricao": "Legumes Congelados 300g",
+    "nomeCliente": "Vale Verde Congelados",
+    "tipoProduto": "Monocamada"
+  },
+  {
+    "codEstrutura": "41231",
+    "descricao": "Pão de Queijo Congelado 1kg",
+    "nomeCliente": "Vale Verde Congelados",
+    "tipoProduto": "Laminado"
+  },
+  {
+    "codEstrutura": "41238",
+    "descricao": "Macarrão Espaguete 500g",
+    "nomeCliente": "Massas Nonna",
+    "tipoProduto": "Monocamada"
+  },
+  {
+    "codEstrutura": "41245",
+    "descricao": "Macarrão Parafuso 500g",
+    "nomeCliente": "Massas Nonna",
+    "tipoProduto": "Monocamada"
+  }
+]

@@ -1,0 +1,296 @@
+[
+  {
+    "id": 1,
+    "codEstrutura": "41000",
+    "componente": "Café Torrado e Moído 500g",
+    "codItem": "PA-70000"
+  },
+  {
+    "id": 2,
+    "codEstrutura": "41007",
+    "componente": "Café Tradicional 250g",
+    "codItem": "PA-70013"
+  },
+  {
+    "id": 3,
+    "codEstrutura": "41007",
+    "componente": "Café Tradicional 250g (Exportação)",
+    "codItem": "PA-70013-B"
+  },
+  {
+    "id": 4,
+    "codEstrutura": "41014",
+    "componente": "Leite em Pó Integral 400g",
+    "codItem": "PA-70026"
+  },
+  {
+    "id": 5,
+    "codEstrutura": "41014",
+    "componente": "Leite em Pó Integral 400g (Leve 3 Pague 2)",
+    "codItem": "PA-70026-B"
+  },
+  {
+    "id": 6,
+    "codEstrutura": "41021",
+    "componente": "Queijo Ralado 50g",
+    "codItem": "PA-70039"
+  },
+  {
+    "id": 7,
+    "codEstrutura": "41028",
+    "componente": "Biscoito Recheado Chocolate 140g",
+    "codItem": "PA-70052"
+  },
+  {
+    "id": 8,
+    "codEstrutura": "41035",
+    "componente": "Biscoito Cream Cracker 200g",
+    "codItem": "PA-70065"
+  },
+  {
+    "id": 9,
+    "codEstrutura": "41042",
+    "componente": "Batata Palha 120g",
+    "codItem": "PA-70078"
+  },
+  {
+    "id": 10,
+    "codEstrutura": "41049",
+    "componente": "Salgadinho Milho Queijo 45g",
+    "codItem": "PA-70091"
+  },
+  {
+    "id": 11,
+    "codEstrutura": "41049",
+    "componente": "Salgadinho Milho Queijo 45g (Exportação)",
+    "codItem": "PA-70091-B"
+  },
+  {
+    "id": 12,
+    "codEstrutura": "41056",
+    "componente": "Ração Cães Adultos 1kg",
+    "codItem": "PA-70104"
+  },
+  {
+    "id": 13,
+    "codEstrutura": "41063",
+    "componente": "Petisco Gatos 60g",
+    "codItem": "PA-70117"
+  },
+  {
+    "id": 14,
+    "codEstrutura": "41063",
+    "componente": "Petisco Gatos 60g (Promocional)",
+    "codItem": "PA-70117-B"
+  },
+  {
+    "id": 15,
+    "codEstrutura": "41070",
+    "componente": "Picolé Morango",
+    "codItem": "PA-70130"
+  },
+  {
+    "id": 16,
+    "codEstrutura": "41070",
+    "componente": "Picolé Morango (Leve 3 Pague 2)",
+    "codItem": "PA-70130-B"
+  },
+  {
+    "id": 17,
+    "codEstrutura": "41077",
+    "componente": "Pote Sorvete Napolitano - Tampa",
+    "codItem": "PA-70143"
+  },
+  {
+    "id": 18,
+    "codEstrutura": "41084",
+    "componente": "Legumes Congelados 300g",
+    "codItem": "PA-70156"
+  },
+  {
+    "id": 19,
+    "codEstrutura": "41091",
+    "componente": "Pão de Queijo Congelado 1kg",
+    "codItem": "PA-70169"
+  },
+  {
+    "id": 20,
+    "codEstrutura": "41098",
+    "componente": "Macarrão Espaguete 500g",
+    "codItem": "PA-70182"
+  },
+  {
+    "id": 21,
+    "codEstrutura": "41105",
+    "componente": "Macarrão Parafuso 500g",
+    "codItem": "PA-70195"
+  },
+  {
+    "id": 22,
+    "codEstrutura": "41112",
+    "componente": "Lenço Umedecido 50un",
+    "codItem": "PA-70208"
+  },
+  {
+    "id": 23,
+    "codEstrutura": "41119",
+    "componente": "Sabonete Líquido Refil 200ml",
+    "codItem": "PA-70221"
+  },
+  {
+    "id": 24,
+    "codEstrutura": "41126",
+    "componente": "Cereal Matinal 300g",
+    "codItem": "PA-70234"
+  },
+  {
+    "id": 25,
+    "codEstrutura": "41126",
+    "componente": "Cereal Matinal 300g (Exportação)",
+    "codItem": "PA-70234-B"
+  },
+  {
+    "id": 26,
+    "codEstrutura": "41133",
+    "componente": "Granola Tradicional 800g",
+    "codItem": "PA-70247"
+  },
+  {
+    "id": 27,
+    "codEstrutura": "41133",
+    "componente": "Granola Tradicional 800g (Promocional)",
+    "codItem": "PA-70247-B"
+  },
+  {
+    "id": 28,
+    "codEstrutura": "41140",
+    "componente": "Café Torrado e Moído 500g",
+    "codItem": "PA-70260"
+  },
+  {
+    "id": 29,
+    "codEstrutura": "41147",
+    "componente": "Café Tradicional 250g",
+    "codItem": "PA-70273"
+  },
+  {
+    "id": 30,
+    "codEstrutura": "41147",
+    "componente": "Café Tradicional 250g (Leve 3 Pague 2)",
+    "codItem": "PA-70273-B"
+  },
+  {
+    "id": 31,
+    "codEstrutura": "41154",
+    "componente": "Leite em Pó Integral 400g",
+    "codItem": "PA-70286"
+  },
+  {
+    "id": 32,
+    "codEstrutura": "41161",
+    "componente": "Queijo Ralado 50g",
+    "codItem": "PA-70299"
+  },
+  {
+    "id": 33,
+    "codEstrutura": "41168",
+    "componente": "Biscoito Recheado Chocolate 140g",
+    "codItem": "PA-70312"
+  },
+  {
+    "id": 34,
+    "codEstrutura": "41168",
+    "componente": "Biscoito Recheado Chocolate 140g (Leve 3 Pague 2)",
+    "codItem": "PA-70312-B"
+  },
+  {
+    "id": 35,
+    "codEstrutura": "41175",
+    "componente": "Biscoito Cream Cracker 200g",
+    "codItem": "PA-70325"
+  },
+  {
+    "id": 36,
+    "codEstrutura": "41182",
+    "componente": "Batata Palha 120g",
+    "codItem": "PA-70338"
+  },
+  {
+    "id": 37,
+    "codEstrutura": "41189",
+    "componente": "Salgadinho Milho Queijo 45g",
+    "codItem": "PA-70351"
+  },
+  {
+    "id": 38,
+    "codEstrutura": "41189",
+    "componente": "Salgadinho Milho Queijo 45g (Exportação)",
+    "codItem": "PA-70351-B"
+  },
+  {
+    "id": 39,
+    "codEstrutura": "41196",
+    "componente": "Ração Cães Adultos 1kg",
+    "codItem": "PA-70364"
+  },
+  {
+    "id": 40,
+    "codEstrutura": "41203",
+    "componente": "Petisco Gatos 60g",
+    "codItem": "PA-70377"
+  },
+  {
+    "id": 41,
+    "codEstrutura": "41203",
+    "componente": "Petisco Gatos 60g (Promocional)",
+    "codItem": "PA-70377-B"
+  },
+  {
+    "id": 42,
+    "codEstrutura": "41210",
+    "componente": "Picolé Morango",
+    "codItem": "PA-70390"
+  },
+  {
+    "id": 43,
+    "codEstrutura": "41217",
+    "componente": "Pote Sorvete Napolitano - Tampa",
+    "codItem": "PA-70403"
+  },
+  {
+    "id": 44,
+    "codEstrutura": "41224",
+    "componente": "Legumes Congelados 300g",
+    "codItem": "PA-70416"
+  },
+  {
+    "id": 45,
+    "codEstrutura": "41231",
+    "componente": "Pão de Queijo Congelado 1kg",
+    "codItem": "PA-70429"
+  },
+  {
+    "id": 46,
+    "codEstrutura": "41231",
+    "componente": "Pão de Queijo Congelado 1kg (Exportação)",
+    "codItem": "PA-70429-B"
+  },
+  {
+    "id": 47,
+    "codEstrutura": "41238",
+    "componente": "Macarrão Espaguete 500g",
+    "codItem": "PA-70442"
+  },
+  {
+    "id": 48,
+    "codEstrutura": "41238",
+    "componente": "Macarrão Espaguete 500g (Exportação)",
+    "codItem": "PA-70442-B"
+  },
+  {
+    "id": 49,
+    "codEstrutura": "41245",
+    "componente": "Macarrão Parafuso 500g",
+    "codItem": "PA-70455"
+  }
+]

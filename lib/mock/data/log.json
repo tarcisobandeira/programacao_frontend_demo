@@ -1,0 +1,3952 @@
+[
+  {
+    "idLog": 1,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261001",
+    "recurso": "IMP-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-11-25T00:30:00",
+    "dataHora": "2026-10-22T21:00:00"
+  },
+  {
+    "idLog": 2,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261001",
+    "recurso": "REB-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-11-20T18:00:00",
+    "dataHora": "2026-11-10T20:00:00"
+  },
+  {
+    "idLog": 3,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261001",
+    "recurso": "REB-03",
+    "valorAnterior": "2026-11-20T18:00:00",
+    "valorNovo": "2026-11-21T14:00:00",
+    "dataHora": "2026-11-12T13:25:00"
+  },
+  {
+    "idLog": 4,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261001",
+    "recurso": "REB-03",
+    "valorAnterior": "2026-11-21T14:00:00",
+    "valorNovo": "2026-11-22T16:00:00",
+    "dataHora": "2026-11-19T11:16:00"
+  },
+  {
+    "idLog": 5,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261001",
+    "recurso": "REB-03",
+    "valorAnterior": "2026-11-22T16:00:00",
+    "valorNovo": "2026-11-26T08:00:00",
+    "dataHora": "2026-11-20T21:02:00"
+  },
+  {
+    "idLog": 6,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261005",
+    "recurso": "IMP-04",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-11-27T15:00:00",
+    "dataHora": "2026-10-18T22:00:00"
+  },
+  {
+    "idLog": 7,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261005",
+    "recurso": "REB-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-01T15:00:00",
+    "dataHora": "2026-10-28T03:00:00"
+  },
+  {
+    "idLog": 8,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261005",
+    "recurso": "REB-01",
+    "valorAnterior": "2026-12-01T15:00:00",
+    "valorNovo": "2026-11-27T21:00:00",
+    "dataHora": "2026-10-31T15:42:00"
+  },
+  {
+    "idLog": 9,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261005",
+    "recurso": "REB-01",
+    "valorAnterior": "2026-11-27T21:00:00",
+    "valorNovo": "2026-11-29T11:00:00",
+    "dataHora": "2026-11-05T20:26:00"
+  },
+  {
+    "idLog": 10,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261005",
+    "recurso": "REB-01",
+    "valorAnterior": "2026-11-29T11:00:00",
+    "valorNovo": "2026-11-28T03:00:00",
+    "dataHora": "2026-11-08T20:40:00"
+  },
+  {
+    "idLog": 11,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261005",
+    "recurso": "REB-01",
+    "valorAnterior": "2026-11-28T03:00:00",
+    "valorNovo": "2026-11-28T09:00:00",
+    "dataHora": "2026-11-18T01:14:00"
+  },
+  {
+    "idLog": 12,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261006",
+    "recurso": "IMP-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-11-27T16:30:00",
+    "dataHora": "2026-10-22T08:00:00"
+  },
+  {
+    "idLog": 13,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261006",
+    "recurso": "REB-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-11-26T07:30:00",
+    "dataHora": "2026-11-01T07:00:00"
+  },
+  {
+    "idLog": 14,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261006",
+    "recurso": "REB-02",
+    "valorAnterior": "2026-11-26T07:30:00",
+    "valorNovo": "2026-11-28T22:30:00",
+    "dataHora": "2026-11-14T10:10:00"
+  },
+  {
+    "idLog": 15,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261011",
+    "recurso": "IMP-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-11-26T16:30:00",
+    "dataHora": "2026-11-02T19:00:00"
+  },
+  {
+    "idLog": 16,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261011",
+    "recurso": "IMP-03",
+    "valorAnterior": "2026-11-26T16:30:00",
+    "valorNovo": "2026-11-24T09:30:00",
+    "dataHora": "2026-11-07T16:45:00"
+  },
+  {
+    "idLog": 17,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261011",
+    "recurso": "IMP-03",
+    "valorAnterior": "2026-11-24T09:30:00",
+    "valorNovo": "2026-11-24T21:30:00",
+    "dataHora": "2026-11-10T05:02:00"
+  },
+  {
+    "idLog": 18,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261011",
+    "recurso": "IMP-03",
+    "valorAnterior": "2026-11-24T21:30:00",
+    "valorNovo": "2026-11-24T14:30:00",
+    "dataHora": "2026-11-12T17:05:00"
+  },
+  {
+    "idLog": 19,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261011",
+    "recurso": "IMP-03",
+    "valorAnterior": "2026-11-24T14:30:00",
+    "valorNovo": "2026-11-27T17:30:00",
+    "dataHora": "2026-11-20T17:20:00"
+  },
+  {
+    "idLog": 20,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261011",
+    "recurso": "REB-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-11-28T12:30:00",
+    "dataHora": "2026-10-18T13:00:00"
+  },
+  {
+    "idLog": 21,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261011",
+    "recurso": "REB-03",
+    "valorAnterior": "2026-11-28T12:30:00",
+    "valorNovo": "2026-11-29T19:30:00",
+    "dataHora": "2026-10-27T04:11:00"
+  },
+  {
+    "idLog": 22,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261011",
+    "recurso": "REB-03",
+    "valorAnterior": "2026-11-29T19:30:00",
+    "valorNovo": "2026-11-28T00:30:00",
+    "dataHora": "2026-11-17T16:52:00"
+  },
+  {
+    "idLog": 23,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261011",
+    "recurso": "REB-03",
+    "valorAnterior": "2026-11-28T00:30:00",
+    "valorNovo": "2026-11-29T01:30:00",
+    "dataHora": "2026-11-19T03:55:00"
+  },
+  {
+    "idLog": 24,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261012",
+    "recurso": "IMP-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-02T18:00:00",
+    "dataHora": "2026-11-01T02:00:00"
+  },
+  {
+    "idLog": 25,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261012",
+    "recurso": "IMP-02",
+    "valorAnterior": "2026-12-02T18:00:00",
+    "valorNovo": "2026-11-29T20:00:00",
+    "dataHora": "2026-11-23T16:24:00"
+  },
+  {
+    "idLog": 26,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261012",
+    "recurso": "REB-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-02T21:30:00",
+    "dataHora": "2026-11-10T23:00:00"
+  },
+  {
+    "idLog": 27,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261012",
+    "recurso": "REB-02",
+    "valorAnterior": "2026-12-02T21:30:00",
+    "valorNovo": "2026-12-05T13:30:00",
+    "dataHora": "2026-11-12T06:05:00"
+  },
+  {
+    "idLog": 28,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261012",
+    "recurso": "REB-02",
+    "valorAnterior": "2026-12-05T13:30:00",
+    "valorNovo": "2026-12-01T23:30:00",
+    "dataHora": "2026-11-16T12:05:00"
+  },
+  {
+    "idLog": 29,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261012",
+    "recurso": "REB-02",
+    "valorAnterior": "2026-12-01T23:30:00",
+    "valorNovo": "2026-11-29T10:30:00",
+    "dataHora": "2026-11-21T02:27:00"
+  },
+  {
+    "idLog": 30,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261012",
+    "recurso": "REB-02",
+    "valorAnterior": "2026-11-29T10:30:00",
+    "valorNovo": "2026-11-30T11:30:00",
+    "dataHora": "2026-11-21T22:11:00"
+  },
+  {
+    "idLog": 31,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261016",
+    "recurso": "IMP-04",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-05T01:30:00",
+    "dataHora": "2026-11-07T07:00:00"
+  },
+  {
+    "idLog": 32,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261016",
+    "recurso": "LAM-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-11T12:30:00",
+    "dataHora": "2026-10-28T23:00:00"
+  },
+  {
+    "idLog": 33,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261016",
+    "recurso": "LAM-02",
+    "valorAnterior": "2026-12-11T12:30:00",
+    "valorNovo": "2026-12-08T11:30:00",
+    "dataHora": "2026-10-31T02:16:00"
+  },
+  {
+    "idLog": 34,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261016",
+    "recurso": "LAM-02",
+    "valorAnterior": "2026-12-08T11:30:00",
+    "valorNovo": "2026-12-08T19:30:00",
+    "dataHora": "2026-11-04T15:54:00"
+  },
+  {
+    "idLog": 35,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261016",
+    "recurso": "LAM-02",
+    "valorAnterior": "2026-12-08T19:30:00",
+    "valorNovo": "2026-12-05T21:30:00",
+    "dataHora": "2026-11-08T13:56:00"
+  },
+  {
+    "idLog": 36,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261016",
+    "recurso": "REB-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-07T08:30:00",
+    "dataHora": "2026-10-28T03:00:00"
+  },
+  {
+    "idLog": 37,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261020",
+    "recurso": "IMP-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-07T06:30:00",
+    "dataHora": "2026-11-01T00:00:00"
+  },
+  {
+    "idLog": 38,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261020",
+    "recurso": "IMP-03",
+    "valorAnterior": "2026-12-07T06:30:00",
+    "valorNovo": "2026-12-07T16:30:00",
+    "dataHora": "2026-11-14T03:50:00"
+  },
+  {
+    "idLog": 39,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261020",
+    "recurso": "IMP-03",
+    "valorAnterior": "2026-12-07T16:30:00",
+    "valorNovo": "2026-12-09T23:30:00",
+    "dataHora": "2026-11-24T03:16:00"
+  },
+  {
+    "idLog": 40,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261020",
+    "recurso": "LAM-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-11T03:00:00",
+    "dataHora": "2026-10-18T16:00:00"
+  },
+  {
+    "idLog": 41,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261020",
+    "recurso": "REB-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-15T12:00:00",
+    "dataHora": "2026-10-19T21:00:00"
+  },
+  {
+    "idLog": 42,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261020",
+    "recurso": "REB-01",
+    "valorAnterior": "2026-12-15T12:00:00",
+    "valorNovo": "2026-12-16T08:00:00",
+    "dataHora": "2026-10-22T01:06:00"
+  },
+  {
+    "idLog": 43,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261020",
+    "recurso": "REB-01",
+    "valorAnterior": "2026-12-16T08:00:00",
+    "valorNovo": "2026-12-12T15:00:00",
+    "dataHora": "2026-10-24T14:06:00"
+  },
+  {
+    "idLog": 44,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261020",
+    "recurso": "REB-01",
+    "valorAnterior": "2026-12-12T15:00:00",
+    "valorNovo": "2026-12-10T08:00:00",
+    "dataHora": "2026-10-26T05:41:00"
+  },
+  {
+    "idLog": 45,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261020",
+    "recurso": "REB-01",
+    "valorAnterior": "2026-12-10T08:00:00",
+    "valorNovo": "2026-12-11T22:00:00",
+    "dataHora": "2026-11-13T07:02:00"
+  },
+  {
+    "idLog": 46,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261022",
+    "recurso": "IMP-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-13T15:30:00",
+    "dataHora": "2026-11-13T02:00:00"
+  },
+  {
+    "idLog": 47,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261022",
+    "recurso": "IMP-01",
+    "valorAnterior": "2026-12-13T15:30:00",
+    "valorNovo": "2026-12-16T00:30:00",
+    "dataHora": "2026-11-13T21:07:00"
+  },
+  {
+    "idLog": 48,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261022",
+    "recurso": "IMP-01",
+    "valorAnterior": "2026-12-16T00:30:00",
+    "valorNovo": "2026-12-17T00:30:00",
+    "dataHora": "2026-11-20T09:49:00"
+  },
+  {
+    "idLog": 49,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261022",
+    "recurso": "IMP-01",
+    "valorAnterior": "2026-12-17T00:30:00",
+    "valorNovo": "2026-12-15T03:30:00",
+    "dataHora": "2026-11-21T15:17:00"
+  },
+  {
+    "idLog": 50,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261022",
+    "recurso": "IMP-01",
+    "valorAnterior": "2026-12-15T03:30:00",
+    "valorNovo": "2026-12-12T18:30:00",
+    "dataHora": "2026-11-23T21:38:00"
+  },
+  {
+    "idLog": 51,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261022",
+    "recurso": "LAM-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-14T12:30:00",
+    "dataHora": "2026-10-23T11:00:00"
+  },
+  {
+    "idLog": 52,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261022",
+    "recurso": "LAM-03",
+    "valorAnterior": "2026-12-14T12:30:00",
+    "valorNovo": "2026-12-11T08:30:00",
+    "dataHora": "2026-10-25T23:05:00"
+  },
+  {
+    "idLog": 53,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261022",
+    "recurso": "LAM-03",
+    "valorAnterior": "2026-12-11T08:30:00",
+    "valorNovo": "2026-12-14T02:30:00",
+    "dataHora": "2026-11-02T20:14:00"
+  },
+  {
+    "idLog": 54,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261022",
+    "recurso": "REB-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-14T13:00:00",
+    "dataHora": "2026-10-18T02:00:00"
+  },
+  {
+    "idLog": 55,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261024",
+    "recurso": "IMP-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-13T16:30:00",
+    "dataHora": "2026-11-06T07:00:00"
+  },
+  {
+    "idLog": 56,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261024",
+    "recurso": "IMP-02",
+    "valorAnterior": "2026-12-13T16:30:00",
+    "valorNovo": "2026-12-10T04:30:00",
+    "dataHora": "2026-11-08T21:54:00"
+  },
+  {
+    "idLog": 57,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261024",
+    "recurso": "IMP-02",
+    "valorAnterior": "2026-12-10T04:30:00",
+    "valorNovo": "2026-12-12T20:30:00",
+    "dataHora": "2026-11-17T07:56:00"
+  },
+  {
+    "idLog": 58,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261024",
+    "recurso": "LAM-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-13T14:30:00",
+    "dataHora": "2026-10-18T05:00:00"
+  },
+  {
+    "idLog": 59,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261024",
+    "recurso": "REB-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-17T00:00:00",
+    "dataHora": "2026-11-12T01:00:00"
+  },
+  {
+    "idLog": 60,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261024",
+    "recurso": "REB-03",
+    "valorAnterior": "2026-12-17T00:00:00",
+    "valorNovo": "2026-12-13T16:00:00",
+    "dataHora": "2026-11-13T11:00:00"
+  },
+  {
+    "idLog": 61,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261024",
+    "recurso": "REB-03",
+    "valorAnterior": "2026-12-13T16:00:00",
+    "valorNovo": "2026-12-14T23:00:00",
+    "dataHora": "2026-11-17T10:10:00"
+  },
+  {
+    "idLog": 62,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261028",
+    "recurso": "IMP-04",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-14T06:00:00",
+    "dataHora": "2026-11-08T20:00:00"
+  },
+  {
+    "idLog": 63,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261028",
+    "recurso": "REB-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-15T07:30:00",
+    "dataHora": "2026-10-26T14:00:00"
+  },
+  {
+    "idLog": 64,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261030",
+    "recurso": "IMP-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-14T22:00:00",
+    "dataHora": "2026-10-18T15:00:00"
+  },
+  {
+    "idLog": 65,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261030",
+    "recurso": "LAM-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-12T11:00:00",
+    "dataHora": "2026-10-20T01:00:00"
+  },
+  {
+    "idLog": 66,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261030",
+    "recurso": "LAM-01",
+    "valorAnterior": "2026-12-12T11:00:00",
+    "valorNovo": "2026-12-15T15:00:00",
+    "dataHora": "2026-11-02T04:33:00"
+  },
+  {
+    "idLog": 67,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261030",
+    "recurso": "REB-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-16T21:30:00",
+    "dataHora": "2026-11-01T15:00:00"
+  },
+  {
+    "idLog": 68,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261033",
+    "recurso": "IMP-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-17T19:30:00",
+    "dataHora": "2026-11-07T06:00:00"
+  },
+  {
+    "idLog": 69,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261033",
+    "recurso": "REB-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-23T06:30:00",
+    "dataHora": "2026-11-01T11:00:00"
+  },
+  {
+    "idLog": 70,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261033",
+    "recurso": "REB-02",
+    "valorAnterior": "2026-12-23T06:30:00",
+    "valorNovo": "2026-12-25T06:30:00",
+    "dataHora": "2026-11-09T21:05:00"
+  },
+  {
+    "idLog": 71,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261033",
+    "recurso": "REB-02",
+    "valorAnterior": "2026-12-25T06:30:00",
+    "valorNovo": "2026-12-23T02:30:00",
+    "dataHora": "2026-11-15T02:58:00"
+  },
+  {
+    "idLog": 72,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261033",
+    "recurso": "REB-02",
+    "valorAnterior": "2026-12-23T02:30:00",
+    "valorNovo": "2026-12-21T20:30:00",
+    "dataHora": "2026-11-15T17:39:00"
+  },
+  {
+    "idLog": 73,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261033",
+    "recurso": "REB-02",
+    "valorAnterior": "2026-12-21T20:30:00",
+    "valorNovo": "2026-12-18T22:30:00",
+    "dataHora": "2026-11-16T18:12:00"
+  },
+  {
+    "idLog": 74,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261037",
+    "recurso": "IMP-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-18T03:30:00",
+    "dataHora": "2026-11-09T22:00:00"
+  },
+  {
+    "idLog": 75,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261037",
+    "recurso": "REB-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-18T22:00:00",
+    "dataHora": "2026-11-02T18:00:00"
+  },
+  {
+    "idLog": 76,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261040",
+    "recurso": "IMP-04",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-21T02:00:00",
+    "dataHora": "2026-11-09T12:00:00"
+  },
+  {
+    "idLog": 77,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261040",
+    "recurso": "REB-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-22T09:00:00",
+    "dataHora": "2026-10-16T19:00:00"
+  },
+  {
+    "idLog": 78,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261043",
+    "recurso": "IMP-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-21T10:00:00",
+    "dataHora": "2026-11-03T11:00:00"
+  },
+  {
+    "idLog": 79,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261043",
+    "recurso": "REB-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-22T04:30:00",
+    "dataHora": "2026-11-10T12:00:00"
+  },
+  {
+    "idLog": 80,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261045",
+    "recurso": "IMP-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-21T10:30:00",
+    "dataHora": "2026-10-26T05:00:00"
+  },
+  {
+    "idLog": 81,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261045",
+    "recurso": "REB-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-27T10:00:00",
+    "dataHora": "2026-10-17T08:00:00"
+  },
+  {
+    "idLog": 82,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261050",
+    "recurso": "IMP-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-20T23:30:00",
+    "dataHora": "2026-10-31T16:00:00"
+  },
+  {
+    "idLog": 83,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261050",
+    "recurso": "IMP-01",
+    "valorAnterior": "2026-12-20T23:30:00",
+    "valorNovo": "2026-12-23T09:30:00",
+    "dataHora": "2026-11-07T23:46:00"
+  },
+  {
+    "idLog": 84,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261050",
+    "recurso": "IMP-01",
+    "valorAnterior": "2026-12-23T09:30:00",
+    "valorNovo": "2026-12-23T22:30:00",
+    "dataHora": "2026-11-16T19:27:00"
+  },
+  {
+    "idLog": 85,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261050",
+    "recurso": "IMP-01",
+    "valorAnterior": "2026-12-23T22:30:00",
+    "valorNovo": "2026-12-24T20:30:00",
+    "dataHora": "2026-11-23T22:48:00"
+  },
+  {
+    "idLog": 86,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261050",
+    "recurso": "REB-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-29T12:00:00",
+    "dataHora": "2026-10-27T12:00:00"
+  },
+  {
+    "idLog": 87,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261053",
+    "recurso": "IMP-04",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-28T08:00:00",
+    "dataHora": "2026-11-11T01:00:00"
+  },
+  {
+    "idLog": 88,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261053",
+    "recurso": "REB-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-29T02:00:00",
+    "dataHora": "2026-11-03T18:00:00"
+  },
+  {
+    "idLog": 89,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261053",
+    "recurso": "REB-01",
+    "valorAnterior": "2026-12-29T02:00:00",
+    "valorNovo": "2026-12-26T21:00:00",
+    "dataHora": "2026-11-19T15:49:00"
+  },
+  {
+    "idLog": 90,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261053",
+    "recurso": "REB-01",
+    "valorAnterior": "2026-12-26T21:00:00",
+    "valorNovo": "2026-12-30T06:00:00",
+    "dataHora": "2026-11-20T08:23:00"
+  },
+  {
+    "idLog": 91,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261056",
+    "recurso": "IMP-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-29T04:30:00",
+    "dataHora": "2026-11-01T23:00:00"
+  },
+  {
+    "idLog": 92,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261056",
+    "recurso": "LAM-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2026-12-30T01:30:00",
+    "dataHora": "2026-10-21T03:00:00"
+  },
+  {
+    "idLog": 93,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261056",
+    "recurso": "REB-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-03T09:00:00",
+    "dataHora": "2026-11-07T20:00:00"
+  },
+  {
+    "idLog": 94,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261057",
+    "recurso": "IMP-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-07T09:00:00",
+    "dataHora": "2026-10-24T15:00:00"
+  },
+  {
+    "idLog": 95,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261057",
+    "recurso": "LAM-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-07T18:30:00",
+    "dataHora": "2026-11-06T10:00:00"
+  },
+  {
+    "idLog": 96,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261057",
+    "recurso": "REB-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-03T11:30:00",
+    "dataHora": "2026-11-05T18:00:00"
+  },
+  {
+    "idLog": 97,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261057",
+    "recurso": "REB-02",
+    "valorAnterior": "2027-01-03T11:30:00",
+    "valorNovo": "2027-01-05T20:30:00",
+    "dataHora": "2026-11-05T21:43:00"
+  },
+  {
+    "idLog": 98,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261057",
+    "recurso": "REB-02",
+    "valorAnterior": "2027-01-05T20:30:00",
+    "valorNovo": "2027-01-09T02:30:00",
+    "dataHora": "2026-11-22T21:26:00"
+  },
+  {
+    "idLog": 99,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261062",
+    "recurso": "IMP-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-10T05:30:00",
+    "dataHora": "2026-11-09T23:00:00"
+  },
+  {
+    "idLog": 100,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261062",
+    "recurso": "IMP-01",
+    "valorAnterior": "2027-01-10T05:30:00",
+    "valorNovo": "2027-01-07T19:30:00",
+    "dataHora": "2026-11-13T05:45:00"
+  },
+  {
+    "idLog": 101,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261062",
+    "recurso": "IMP-01",
+    "valorAnterior": "2027-01-07T19:30:00",
+    "valorNovo": "2027-01-06T18:30:00",
+    "dataHora": "2026-11-14T21:58:00"
+  },
+  {
+    "idLog": 102,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261062",
+    "recurso": "IMP-01",
+    "valorAnterior": "2027-01-06T18:30:00",
+    "valorNovo": "2027-01-09T15:30:00",
+    "dataHora": "2026-11-18T13:37:00"
+  },
+  {
+    "idLog": 103,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261062",
+    "recurso": "IMP-01",
+    "valorAnterior": "2027-01-09T15:30:00",
+    "valorNovo": "2027-01-07T18:30:00",
+    "dataHora": "2026-11-24T05:57:00"
+  },
+  {
+    "idLog": 104,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261062",
+    "recurso": "LAM-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-09T04:00:00",
+    "dataHora": "2026-11-02T14:00:00"
+  },
+  {
+    "idLog": 105,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261062",
+    "recurso": "REB-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-10T09:30:00",
+    "dataHora": "2026-10-18T21:00:00"
+  },
+  {
+    "idLog": 106,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261064",
+    "recurso": "IMP-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-10T06:00:00",
+    "dataHora": "2026-10-23T16:00:00"
+  },
+  {
+    "idLog": 107,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261064",
+    "recurso": "IMP-03",
+    "valorAnterior": "2027-01-10T06:00:00",
+    "valorNovo": "2027-01-14T00:00:00",
+    "dataHora": "2026-10-25T22:48:00"
+  },
+  {
+    "idLog": 108,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261064",
+    "recurso": "IMP-03",
+    "valorAnterior": "2027-01-14T00:00:00",
+    "valorNovo": "2027-01-10T10:00:00",
+    "dataHora": "2026-10-26T03:15:00"
+  },
+  {
+    "idLog": 109,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261064",
+    "recurso": "IMP-03",
+    "valorAnterior": "2027-01-10T10:00:00",
+    "valorNovo": "2027-01-10T23:00:00",
+    "dataHora": "2026-11-23T03:40:00"
+  },
+  {
+    "idLog": 110,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261064",
+    "recurso": "REB-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-12T13:30:00",
+    "dataHora": "2026-11-08T00:00:00"
+  },
+  {
+    "idLog": 111,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261064",
+    "recurso": "REB-01",
+    "valorAnterior": "2027-01-12T13:30:00",
+    "valorNovo": "2027-01-14T02:30:00",
+    "dataHora": "2026-11-14T21:20:00"
+  },
+  {
+    "idLog": 112,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261064",
+    "recurso": "REB-01",
+    "valorAnterior": "2027-01-14T02:30:00",
+    "valorNovo": "2027-01-13T13:30:00",
+    "dataHora": "2026-11-16T21:32:00"
+  },
+  {
+    "idLog": 113,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261064",
+    "recurso": "REB-01",
+    "valorAnterior": "2027-01-13T13:30:00",
+    "valorNovo": "2027-01-12T05:30:00",
+    "dataHora": "2026-11-20T05:20:00"
+  },
+  {
+    "idLog": 114,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261064",
+    "recurso": "REB-01",
+    "valorAnterior": "2027-01-12T05:30:00",
+    "valorNovo": "2027-01-11T11:30:00",
+    "dataHora": "2026-11-20T22:11:00"
+  },
+  {
+    "idLog": 115,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261067",
+    "recurso": "IMP-04",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-12T06:00:00",
+    "dataHora": "2026-11-06T20:00:00"
+  },
+  {
+    "idLog": 116,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261067",
+    "recurso": "LAM-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-12T18:00:00",
+    "dataHora": "2026-10-31T23:00:00"
+  },
+  {
+    "idLog": 117,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261067",
+    "recurso": "REB-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-17T19:30:00",
+    "dataHora": "2026-10-20T15:00:00"
+  },
+  {
+    "idLog": 118,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261067",
+    "recurso": "REB-02",
+    "valorAnterior": "2027-01-17T19:30:00",
+    "valorNovo": "2027-01-17T12:30:00",
+    "dataHora": "2026-10-22T00:39:00"
+  },
+  {
+    "idLog": 119,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261067",
+    "recurso": "REB-02",
+    "valorAnterior": "2027-01-17T12:30:00",
+    "valorNovo": "2027-01-13T22:30:00",
+    "dataHora": "2026-11-01T05:50:00"
+  },
+  {
+    "idLog": 120,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261067",
+    "recurso": "REB-02",
+    "valorAnterior": "2027-01-13T22:30:00",
+    "valorNovo": "2027-01-13T13:30:00",
+    "dataHora": "2026-11-02T20:52:00"
+  },
+  {
+    "idLog": 121,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261071",
+    "recurso": "IMP-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-12T08:00:00",
+    "dataHora": "2026-10-17T14:00:00"
+  },
+  {
+    "idLog": 122,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261071",
+    "recurso": "REB-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-10T02:00:00",
+    "dataHora": "2026-10-25T03:00:00"
+  },
+  {
+    "idLog": 123,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261071",
+    "recurso": "REB-01",
+    "valorAnterior": "2027-01-10T02:00:00",
+    "valorNovo": "2027-01-09T18:00:00",
+    "dataHora": "2026-10-29T18:39:00"
+  },
+  {
+    "idLog": 124,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261071",
+    "recurso": "REB-01",
+    "valorAnterior": "2027-01-09T18:00:00",
+    "valorNovo": "2027-01-11T18:00:00",
+    "dataHora": "2026-11-11T10:42:00"
+  },
+  {
+    "idLog": 125,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261071",
+    "recurso": "REB-01",
+    "valorAnterior": "2027-01-11T18:00:00",
+    "valorNovo": "2027-01-15T15:00:00",
+    "dataHora": "2026-11-22T18:40:00"
+  },
+  {
+    "idLog": 126,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261073",
+    "recurso": "IMP-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-15T00:00:00",
+    "dataHora": "2026-10-24T15:00:00"
+  },
+  {
+    "idLog": 127,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261073",
+    "recurso": "REB-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-15T21:30:00",
+    "dataHora": "2026-10-27T17:00:00"
+  },
+  {
+    "idLog": 128,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261076",
+    "recurso": "IMP-04",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-12T20:00:00",
+    "dataHora": "2026-11-13T22:00:00"
+  },
+  {
+    "idLog": 129,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261076",
+    "recurso": "IMP-04",
+    "valorAnterior": "2027-01-12T20:00:00",
+    "valorNovo": "2027-01-16T03:00:00",
+    "dataHora": "2026-11-14T01:25:00"
+  },
+  {
+    "idLog": 130,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261076",
+    "recurso": "IMP-04",
+    "valorAnterior": "2027-01-16T03:00:00",
+    "valorNovo": "2027-01-18T09:00:00",
+    "dataHora": "2026-11-19T21:03:00"
+  },
+  {
+    "idLog": 131,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261076",
+    "recurso": "IMP-04",
+    "valorAnterior": "2027-01-18T09:00:00",
+    "valorNovo": "2027-01-15T06:00:00",
+    "dataHora": "2026-11-22T11:33:00"
+  },
+  {
+    "idLog": 132,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261076",
+    "recurso": "LAM-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-16T13:00:00",
+    "dataHora": "2026-10-20T17:00:00"
+  },
+  {
+    "idLog": 133,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261076",
+    "recurso": "REB-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-20T13:30:00",
+    "dataHora": "2026-10-30T01:00:00"
+  },
+  {
+    "idLog": 134,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261078",
+    "recurso": "IMP-04",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-21T13:00:00",
+    "dataHora": "2026-11-10T03:00:00"
+  },
+  {
+    "idLog": 135,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261078",
+    "recurso": "IMP-04",
+    "valorAnterior": "2027-01-21T13:00:00",
+    "valorNovo": "2027-01-18T08:00:00",
+    "dataHora": "2026-11-11T01:01:00"
+  },
+  {
+    "idLog": 136,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261078",
+    "recurso": "LAM-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-27T09:00:00",
+    "dataHora": "2026-11-12T15:00:00"
+  },
+  {
+    "idLog": 137,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261078",
+    "recurso": "LAM-01",
+    "valorAnterior": "2027-01-27T09:00:00",
+    "valorNovo": "2027-01-24T10:00:00",
+    "dataHora": "2026-11-13T23:53:00"
+  },
+  {
+    "idLog": 138,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261078",
+    "recurso": "LAM-01",
+    "valorAnterior": "2027-01-24T10:00:00",
+    "valorNovo": "2027-01-22T13:00:00",
+    "dataHora": "2026-11-20T11:43:00"
+  },
+  {
+    "idLog": 139,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261078",
+    "recurso": "LAM-01",
+    "valorAnterior": "2027-01-22T13:00:00",
+    "valorNovo": "2027-01-19T08:00:00",
+    "dataHora": "2026-11-22T06:27:00"
+  },
+  {
+    "idLog": 140,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261078",
+    "recurso": "REB-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-20T18:30:00",
+    "dataHora": "2026-11-12T00:00:00"
+  },
+  {
+    "idLog": 141,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261082",
+    "recurso": "IMP-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-19T10:00:00",
+    "dataHora": "2026-10-28T22:00:00"
+  },
+  {
+    "idLog": 142,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261082",
+    "recurso": "REB-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-23T19:30:00",
+    "dataHora": "2026-11-05T17:00:00"
+  },
+  {
+    "idLog": 143,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261086",
+    "recurso": "IMP-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-19T12:30:00",
+    "dataHora": "2026-10-30T23:00:00"
+  },
+  {
+    "idLog": 144,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261086",
+    "recurso": "REB-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-24T01:00:00",
+    "dataHora": "2026-11-12T18:00:00"
+  },
+  {
+    "idLog": 145,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261088",
+    "recurso": "IMP-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-22T22:00:00",
+    "dataHora": "2026-10-29T00:00:00"
+  },
+  {
+    "idLog": 146,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261088",
+    "recurso": "LAM-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-23T16:00:00",
+    "dataHora": "2026-10-26T04:00:00"
+  },
+  {
+    "idLog": 147,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261088",
+    "recurso": "REB-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-29T17:30:00",
+    "dataHora": "2026-10-24T18:00:00"
+  },
+  {
+    "idLog": 148,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261090",
+    "recurso": "IMP-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-24T07:00:00",
+    "dataHora": "2026-10-19T19:00:00"
+  },
+  {
+    "idLog": 149,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261090",
+    "recurso": "REB-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-29T14:30:00",
+    "dataHora": "2026-10-25T11:00:00"
+  },
+  {
+    "idLog": 150,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261090",
+    "recurso": "REB-01",
+    "valorAnterior": "2027-01-29T14:30:00",
+    "valorNovo": "2027-01-29T04:30:00",
+    "dataHora": "2026-11-12T03:15:00"
+  },
+  {
+    "idLog": 151,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261090",
+    "recurso": "REB-01",
+    "valorAnterior": "2027-01-29T04:30:00",
+    "valorNovo": "2027-01-28T08:30:00",
+    "dataHora": "2026-11-15T15:30:00"
+  },
+  {
+    "idLog": 152,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261090",
+    "recurso": "REB-01",
+    "valorAnterior": "2027-01-28T08:30:00",
+    "valorNovo": "2027-01-29T21:30:00",
+    "dataHora": "2026-11-21T21:32:00"
+  },
+  {
+    "idLog": 153,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261093",
+    "recurso": "IMP-04",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-31T15:00:00",
+    "dataHora": "2026-10-21T02:00:00"
+  },
+  {
+    "idLog": 154,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261093",
+    "recurso": "IMP-04",
+    "valorAnterior": "2027-01-31T15:00:00",
+    "valorNovo": "2027-01-28T16:00:00",
+    "dataHora": "2026-10-26T02:32:00"
+  },
+  {
+    "idLog": 155,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261093",
+    "recurso": "IMP-04",
+    "valorAnterior": "2027-01-28T16:00:00",
+    "valorNovo": "2027-01-25T12:00:00",
+    "dataHora": "2026-10-30T10:17:00"
+  },
+  {
+    "idLog": 156,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261093",
+    "recurso": "LAM-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-22T00:00:00",
+    "dataHora": "2026-10-19T07:00:00"
+  },
+  {
+    "idLog": 157,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261093",
+    "recurso": "LAM-02",
+    "valorAnterior": "2027-01-22T00:00:00",
+    "valorNovo": "2027-01-25T06:00:00",
+    "dataHora": "2026-11-14T15:19:00"
+  },
+  {
+    "idLog": 158,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261093",
+    "recurso": "LAM-02",
+    "valorAnterior": "2027-01-25T06:00:00",
+    "valorNovo": "2027-01-26T23:00:00",
+    "dataHora": "2026-11-21T14:41:00"
+  },
+  {
+    "idLog": 159,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261093",
+    "recurso": "REB-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-31T12:30:00",
+    "dataHora": "2026-10-24T18:00:00"
+  },
+  {
+    "idLog": 160,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261096",
+    "recurso": "IMP-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-25T04:00:00",
+    "dataHora": "2026-10-28T19:00:00"
+  },
+  {
+    "idLog": 161,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261096",
+    "recurso": "LAM-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-29T19:00:00",
+    "dataHora": "2026-10-20T22:00:00"
+  },
+  {
+    "idLog": 162,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261096",
+    "recurso": "LAM-01",
+    "valorAnterior": "2027-01-29T19:00:00",
+    "valorNovo": "2027-01-30T09:00:00",
+    "dataHora": "2026-10-22T18:13:00"
+  },
+  {
+    "idLog": 163,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261096",
+    "recurso": "LAM-01",
+    "valorAnterior": "2027-01-30T09:00:00",
+    "valorNovo": "2027-01-27T00:00:00",
+    "dataHora": "2026-11-15T07:06:00"
+  },
+  {
+    "idLog": 164,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261096",
+    "recurso": "LAM-01",
+    "valorAnterior": "2027-01-27T00:00:00",
+    "valorNovo": "2027-01-23T06:00:00",
+    "dataHora": "2026-11-18T10:05:00"
+  },
+  {
+    "idLog": 165,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261096",
+    "recurso": "LAM-01",
+    "valorAnterior": "2027-01-23T06:00:00",
+    "valorNovo": "2027-01-25T14:00:00",
+    "dataHora": "2026-11-24T06:08:00"
+  },
+  {
+    "idLog": 166,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261096",
+    "recurso": "REB-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-04T04:00:00",
+    "dataHora": "2026-10-22T22:00:00"
+  },
+  {
+    "idLog": 167,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261096",
+    "recurso": "REB-02",
+    "valorAnterior": "2027-02-04T04:00:00",
+    "valorNovo": "2027-02-01T19:00:00",
+    "dataHora": "2026-11-16T23:20:00"
+  },
+  {
+    "idLog": 168,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261099",
+    "recurso": "IMP-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-25T03:00:00",
+    "dataHora": "2026-10-31T14:00:00"
+  },
+  {
+    "idLog": 169,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261099",
+    "recurso": "LAM-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-31T21:30:00",
+    "dataHora": "2026-11-09T20:00:00"
+  },
+  {
+    "idLog": 170,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261099",
+    "recurso": "REB-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-03T09:00:00",
+    "dataHora": "2026-11-07T09:00:00"
+  },
+  {
+    "idLog": 171,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261104",
+    "recurso": "IMP-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-27T18:00:00",
+    "dataHora": "2026-10-28T02:00:00"
+  },
+  {
+    "idLog": 172,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261104",
+    "recurso": "IMP-01",
+    "valorAnterior": "2027-01-27T18:00:00",
+    "valorNovo": "2027-01-30T17:00:00",
+    "dataHora": "2026-11-02T08:38:00"
+  },
+  {
+    "idLog": 173,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261104",
+    "recurso": "IMP-01",
+    "valorAnterior": "2027-01-30T17:00:00",
+    "valorNovo": "2027-01-28T22:00:00",
+    "dataHora": "2026-11-12T23:42:00"
+  },
+  {
+    "idLog": 174,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261104",
+    "recurso": "IMP-01",
+    "valorAnterior": "2027-01-28T22:00:00",
+    "valorNovo": "2027-01-29T20:00:00",
+    "dataHora": "2026-11-19T22:55:00"
+  },
+  {
+    "idLog": 175,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261104",
+    "recurso": "IMP-01",
+    "valorAnterior": "2027-01-29T20:00:00",
+    "valorNovo": "2027-01-27T02:00:00",
+    "dataHora": "2026-11-22T18:07:00"
+  },
+  {
+    "idLog": 176,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261104",
+    "recurso": "REB-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-06T03:00:00",
+    "dataHora": "2026-10-26T14:00:00"
+  },
+  {
+    "idLog": 177,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261105",
+    "recurso": "IMP-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-29T22:00:00",
+    "dataHora": "2026-10-26T11:00:00"
+  },
+  {
+    "idLog": 178,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261105",
+    "recurso": "LAM-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-31T15:30:00",
+    "dataHora": "2026-10-29T11:00:00"
+  },
+  {
+    "idLog": 179,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261105",
+    "recurso": "REB-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-03T16:00:00",
+    "dataHora": "2026-11-06T23:00:00"
+  },
+  {
+    "idLog": 180,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261105",
+    "recurso": "REB-03",
+    "valorAnterior": "2027-02-03T16:00:00",
+    "valorNovo": "2027-02-05T12:00:00",
+    "dataHora": "2026-11-22T18:02:00"
+  },
+  {
+    "idLog": 181,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261109",
+    "recurso": "IMP-04",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-28T20:00:00",
+    "dataHora": "2026-10-25T07:00:00"
+  },
+  {
+    "idLog": 182,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261109",
+    "recurso": "REB-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-08T16:00:00",
+    "dataHora": "2026-11-05T08:00:00"
+  },
+  {
+    "idLog": 183,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261112",
+    "recurso": "IMP-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-29T14:00:00",
+    "dataHora": "2026-11-05T01:00:00"
+  },
+  {
+    "idLog": 184,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261112",
+    "recurso": "LAM-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-02T05:00:00",
+    "dataHora": "2026-11-01T15:00:00"
+  },
+  {
+    "idLog": 185,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261112",
+    "recurso": "REB-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-08T15:30:00",
+    "dataHora": "2026-10-20T04:00:00"
+  },
+  {
+    "idLog": 186,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261116",
+    "recurso": "IMP-04",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-01-31T21:30:00",
+    "dataHora": "2026-11-03T21:00:00"
+  },
+  {
+    "idLog": 187,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261116",
+    "recurso": "LAM-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-01T22:00:00",
+    "dataHora": "2026-11-06T09:00:00"
+  },
+  {
+    "idLog": 188,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261116",
+    "recurso": "REB-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-07T17:00:00",
+    "dataHora": "2026-10-31T19:00:00"
+  },
+  {
+    "idLog": 189,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261117",
+    "recurso": "IMP-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-01T03:00:00",
+    "dataHora": "2026-10-24T08:00:00"
+  },
+  {
+    "idLog": 190,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261117",
+    "recurso": "REB-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-12T23:30:00",
+    "dataHora": "2026-11-14T00:00:00"
+  },
+  {
+    "idLog": 191,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261122",
+    "recurso": "IMP-04",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-02T11:00:00",
+    "dataHora": "2026-11-10T01:00:00"
+  },
+  {
+    "idLog": 192,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261122",
+    "recurso": "REB-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-10T17:30:00",
+    "dataHora": "2026-11-05T00:00:00"
+  },
+  {
+    "idLog": 193,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261122",
+    "recurso": "REB-01",
+    "valorAnterior": "2027-02-10T17:30:00",
+    "valorNovo": "2027-02-12T21:30:00",
+    "dataHora": "2026-11-14T08:55:00"
+  },
+  {
+    "idLog": 194,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261122",
+    "recurso": "REB-01",
+    "valorAnterior": "2027-02-12T21:30:00",
+    "valorNovo": "2027-02-09T15:30:00",
+    "dataHora": "2026-11-14T20:02:00"
+  },
+  {
+    "idLog": 195,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261122",
+    "recurso": "REB-01",
+    "valorAnterior": "2027-02-09T15:30:00",
+    "valorNovo": "2027-02-12T21:30:00",
+    "dataHora": "2026-11-15T21:09:00"
+  },
+  {
+    "idLog": 196,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261124",
+    "recurso": "IMP-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-04T14:00:00",
+    "dataHora": "2026-10-28T23:00:00"
+  },
+  {
+    "idLog": 197,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261124",
+    "recurso": "LAM-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-05T21:30:00",
+    "dataHora": "2026-11-03T18:00:00"
+  },
+  {
+    "idLog": 198,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261124",
+    "recurso": "REB-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-14T10:30:00",
+    "dataHora": "2026-10-19T15:00:00"
+  },
+  {
+    "idLog": 199,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261124",
+    "recurso": "REB-03",
+    "valorAnterior": "2027-02-14T10:30:00",
+    "valorNovo": "2027-02-17T21:30:00",
+    "dataHora": "2026-10-20T14:00:00"
+  },
+  {
+    "idLog": 200,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261124",
+    "recurso": "REB-03",
+    "valorAnterior": "2027-02-17T21:30:00",
+    "valorNovo": "2027-02-17T14:30:00",
+    "dataHora": "2026-10-23T16:04:00"
+  },
+  {
+    "idLog": 201,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261128",
+    "recurso": "IMP-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-06T13:00:00",
+    "dataHora": "2026-11-08T15:00:00"
+  },
+  {
+    "idLog": 202,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261128",
+    "recurso": "REB-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-17T02:30:00",
+    "dataHora": "2026-10-27T12:00:00"
+  },
+  {
+    "idLog": 203,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261130",
+    "recurso": "IMP-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-03T19:30:00",
+    "dataHora": "2026-11-11T06:00:00"
+  },
+  {
+    "idLog": 204,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261130",
+    "recurso": "IMP-01",
+    "valorAnterior": "2027-02-03T19:30:00",
+    "valorNovo": "2027-02-05T09:30:00",
+    "dataHora": "2026-11-21T02:50:00"
+  },
+  {
+    "idLog": 205,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261130",
+    "recurso": "LAM-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-09T07:30:00",
+    "dataHora": "2026-11-01T19:00:00"
+  },
+  {
+    "idLog": 206,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261130",
+    "recurso": "REB-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-18T09:00:00",
+    "dataHora": "2026-11-09T22:00:00"
+  },
+  {
+    "idLog": 207,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261134",
+    "recurso": "IMP-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-05T23:30:00",
+    "dataHora": "2026-10-29T18:00:00"
+  },
+  {
+    "idLog": 208,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261134",
+    "recurso": "LAM-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-08T11:30:00",
+    "dataHora": "2026-11-13T01:00:00"
+  },
+  {
+    "idLog": 209,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261134",
+    "recurso": "REB-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-20T10:00:00",
+    "dataHora": "2026-10-23T10:00:00"
+  },
+  {
+    "idLog": 210,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261135",
+    "recurso": "IMP-04",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-14T16:00:00",
+    "dataHora": "2026-11-05T02:00:00"
+  },
+  {
+    "idLog": 211,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261135",
+    "recurso": "IMP-04",
+    "valorAnterior": "2027-02-14T16:00:00",
+    "valorNovo": "2027-02-12T02:00:00",
+    "dataHora": "2026-11-22T02:32:00"
+  },
+  {
+    "idLog": 212,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261135",
+    "recurso": "IMP-04",
+    "valorAnterior": "2027-02-12T02:00:00",
+    "valorNovo": "2027-02-10T23:00:00",
+    "dataHora": "2026-11-24T06:58:00"
+  },
+  {
+    "idLog": 213,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261135",
+    "recurso": "IMP-04",
+    "valorAnterior": "2027-02-10T23:00:00",
+    "valorNovo": "2027-02-08T06:00:00",
+    "dataHora": "2026-11-24T17:04:00"
+  },
+  {
+    "idLog": 214,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261135",
+    "recurso": "REB-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-19T11:00:00",
+    "dataHora": "2026-11-01T04:00:00"
+  },
+  {
+    "idLog": 215,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261135",
+    "recurso": "REB-03",
+    "valorAnterior": "2027-02-19T11:00:00",
+    "valorNovo": "2027-02-18T21:00:00",
+    "dataHora": "2026-11-01T04:07:00"
+  },
+  {
+    "idLog": 216,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261135",
+    "recurso": "REB-03",
+    "valorAnterior": "2027-02-18T21:00:00",
+    "valorNovo": "2027-02-22T00:00:00",
+    "dataHora": "2026-11-09T04:43:00"
+  },
+  {
+    "idLog": 217,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261135",
+    "recurso": "REB-03",
+    "valorAnterior": "2027-02-22T00:00:00",
+    "valorNovo": "2027-02-25T07:00:00",
+    "dataHora": "2026-11-11T23:11:00"
+  },
+  {
+    "idLog": 218,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261135",
+    "recurso": "REB-03",
+    "valorAnterior": "2027-02-25T07:00:00",
+    "valorNovo": "2027-02-25T00:00:00",
+    "dataHora": "2026-11-19T22:22:00"
+  },
+  {
+    "idLog": 219,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261139",
+    "recurso": "IMP-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-08T02:30:00",
+    "dataHora": "2026-11-03T17:00:00"
+  },
+  {
+    "idLog": 220,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261139",
+    "recurso": "IMP-01",
+    "valorAnterior": "2027-02-08T02:30:00",
+    "valorNovo": "2027-02-11T01:30:00",
+    "dataHora": "2026-11-08T04:48:00"
+  },
+  {
+    "idLog": 221,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261139",
+    "recurso": "LAM-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-11T11:30:00",
+    "dataHora": "2026-10-22T05:00:00"
+  },
+  {
+    "idLog": 222,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261139",
+    "recurso": "REB-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-03T15:30:00",
+    "dataHora": "2026-10-25T02:00:00"
+  },
+  {
+    "idLog": 223,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261139",
+    "recurso": "REB-01",
+    "valorAnterior": "2027-03-03T15:30:00",
+    "valorNovo": "2027-02-27T15:30:00",
+    "dataHora": "2026-10-26T15:26:00"
+  },
+  {
+    "idLog": 224,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261139",
+    "recurso": "REB-01",
+    "valorAnterior": "2027-02-27T15:30:00",
+    "valorNovo": "2027-02-24T06:30:00",
+    "dataHora": "2026-11-15T05:18:00"
+  },
+  {
+    "idLog": 225,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261139",
+    "recurso": "REB-01",
+    "valorAnterior": "2027-02-24T06:30:00",
+    "valorNovo": "2027-02-24T14:30:00",
+    "dataHora": "2026-11-17T12:24:00"
+  },
+  {
+    "idLog": 226,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261143",
+    "recurso": "IMP-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-11T19:30:00",
+    "dataHora": "2026-11-08T09:00:00"
+  },
+  {
+    "idLog": 227,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261143",
+    "recurso": "LAM-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-13T07:00:00",
+    "dataHora": "2026-11-07T03:00:00"
+  },
+  {
+    "idLog": 228,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261143",
+    "recurso": "REB-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-26T08:30:00",
+    "dataHora": "2026-11-05T13:00:00"
+  },
+  {
+    "idLog": 229,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261146",
+    "recurso": "IMP-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-12T01:30:00",
+    "dataHora": "2026-10-28T15:00:00"
+  },
+  {
+    "idLog": 230,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261146",
+    "recurso": "IMP-03",
+    "valorAnterior": "2027-02-12T01:30:00",
+    "valorNovo": "2027-02-13T05:30:00",
+    "dataHora": "2026-11-20T07:44:00"
+  },
+  {
+    "idLog": 231,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261146",
+    "recurso": "REB-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-27T05:00:00",
+    "dataHora": "2026-11-10T18:00:00"
+  },
+  {
+    "idLog": 232,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261149",
+    "recurso": "IMP-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-14T02:00:00",
+    "dataHora": "2026-10-20T09:00:00"
+  },
+  {
+    "idLog": 233,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261149",
+    "recurso": "LAM-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-15T19:00:00",
+    "dataHora": "2026-11-09T00:00:00"
+  },
+  {
+    "idLog": 234,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261149",
+    "recurso": "REB-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-27T09:00:00",
+    "dataHora": "2026-11-11T00:00:00"
+  },
+  {
+    "idLog": 235,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261151",
+    "recurso": "IMP-04",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-14T11:00:00",
+    "dataHora": "2026-10-20T20:00:00"
+  },
+  {
+    "idLog": 236,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261151",
+    "recurso": "IMP-04",
+    "valorAnterior": "2027-02-14T11:00:00",
+    "valorNovo": "2027-02-17T14:00:00",
+    "dataHora": "2026-10-22T01:02:00"
+  },
+  {
+    "idLog": 237,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261151",
+    "recurso": "IMP-04",
+    "valorAnterior": "2027-02-17T14:00:00",
+    "valorNovo": "2027-02-17T00:00:00",
+    "dataHora": "2026-11-09T10:34:00"
+  },
+  {
+    "idLog": 238,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261151",
+    "recurso": "IMP-04",
+    "valorAnterior": "2027-02-17T00:00:00",
+    "valorNovo": "2027-02-16T06:00:00",
+    "dataHora": "2026-11-17T12:49:00"
+  },
+  {
+    "idLog": 239,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261151",
+    "recurso": "REB-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-27T12:00:00",
+    "dataHora": "2026-10-30T21:00:00"
+  },
+  {
+    "idLog": 240,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261154",
+    "recurso": "IMP-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-23T10:30:00",
+    "dataHora": "2026-10-23T07:00:00"
+  },
+  {
+    "idLog": 241,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261154",
+    "recurso": "IMP-01",
+    "valorAnterior": "2027-02-23T10:30:00",
+    "valorNovo": "2027-02-19T23:30:00",
+    "dataHora": "2026-11-01T00:04:00"
+  },
+  {
+    "idLog": 242,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261154",
+    "recurso": "IMP-01",
+    "valorAnterior": "2027-02-19T23:30:00",
+    "valorNovo": "2027-02-21T04:30:00",
+    "dataHora": "2026-11-09T10:19:00"
+  },
+  {
+    "idLog": 243,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261154",
+    "recurso": "IMP-01",
+    "valorAnterior": "2027-02-21T04:30:00",
+    "valorNovo": "2027-02-18T14:30:00",
+    "dataHora": "2026-11-22T11:55:00"
+  },
+  {
+    "idLog": 244,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261154",
+    "recurso": "REB-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-03T22:00:00",
+    "dataHora": "2026-11-06T18:00:00"
+  },
+  {
+    "idLog": 245,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261154",
+    "recurso": "REB-02",
+    "valorAnterior": "2027-03-03T22:00:00",
+    "valorNovo": "2027-03-01T00:00:00",
+    "dataHora": "2026-11-23T10:21:00"
+  },
+  {
+    "idLog": 246,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261158",
+    "recurso": "IMP-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-15T03:30:00",
+    "dataHora": "2026-11-05T00:00:00"
+  },
+  {
+    "idLog": 247,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261158",
+    "recurso": "IMP-03",
+    "valorAnterior": "2027-02-15T03:30:00",
+    "valorNovo": "2027-02-15T15:30:00",
+    "dataHora": "2026-11-05T17:02:00"
+  },
+  {
+    "idLog": 248,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261158",
+    "recurso": "IMP-03",
+    "valorAnterior": "2027-02-15T15:30:00",
+    "valorNovo": "2027-02-18T04:30:00",
+    "dataHora": "2026-11-07T21:59:00"
+  },
+  {
+    "idLog": 249,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261158",
+    "recurso": "IMP-03",
+    "valorAnterior": "2027-02-18T04:30:00",
+    "valorNovo": "2027-02-16T14:30:00",
+    "dataHora": "2026-11-15T21:10:00"
+  },
+  {
+    "idLog": 250,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261158",
+    "recurso": "IMP-03",
+    "valorAnterior": "2027-02-16T14:30:00",
+    "valorNovo": "2027-02-18T17:30:00",
+    "dataHora": "2026-11-16T05:06:00"
+  },
+  {
+    "idLog": 251,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261158",
+    "recurso": "REB-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-26T12:30:00",
+    "dataHora": "2026-10-27T03:00:00"
+  },
+  {
+    "idLog": 252,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261158",
+    "recurso": "REB-03",
+    "valorAnterior": "2027-02-26T12:30:00",
+    "valorNovo": "2027-02-22T14:30:00",
+    "dataHora": "2026-11-08T12:44:00"
+  },
+  {
+    "idLog": 253,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261158",
+    "recurso": "REB-03",
+    "valorAnterior": "2027-02-22T14:30:00",
+    "valorNovo": "2027-02-26T11:30:00",
+    "dataHora": "2026-11-16T13:05:00"
+  },
+  {
+    "idLog": 254,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261158",
+    "recurso": "REB-03",
+    "valorAnterior": "2027-02-26T11:30:00",
+    "valorNovo": "2027-03-01T15:30:00",
+    "dataHora": "2026-11-19T07:24:00"
+  },
+  {
+    "idLog": 255,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261160",
+    "recurso": "IMP-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-20T08:00:00",
+    "dataHora": "2026-11-03T20:00:00"
+  },
+  {
+    "idLog": 256,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261160",
+    "recurso": "REB-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-03T21:00:00",
+    "dataHora": "2026-11-04T03:00:00"
+  },
+  {
+    "idLog": 257,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261160",
+    "recurso": "REB-02",
+    "valorAnterior": "2027-03-03T21:00:00",
+    "valorNovo": "2027-03-05T07:00:00",
+    "dataHora": "2026-11-17T23:01:00"
+  },
+  {
+    "idLog": 258,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261164",
+    "recurso": "IMP-04",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-22T00:30:00",
+    "dataHora": "2026-10-25T07:00:00"
+  },
+  {
+    "idLog": 259,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261164",
+    "recurso": "REB-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-07T23:00:00",
+    "dataHora": "2026-11-05T18:00:00"
+  },
+  {
+    "idLog": 260,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261165",
+    "recurso": "IMP-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-22T00:00:00",
+    "dataHora": "2026-11-03T16:00:00"
+  },
+  {
+    "idLog": 261,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261165",
+    "recurso": "LAM-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-23T08:30:00",
+    "dataHora": "2026-10-19T15:00:00"
+  },
+  {
+    "idLog": 262,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261165",
+    "recurso": "REB-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-09T02:30:00",
+    "dataHora": "2026-10-26T20:00:00"
+  },
+  {
+    "idLog": 263,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261165",
+    "recurso": "REB-01",
+    "valorAnterior": "2027-03-09T02:30:00",
+    "valorNovo": "2027-03-08T19:30:00",
+    "dataHora": "2026-10-29T15:14:00"
+  },
+  {
+    "idLog": 264,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261165",
+    "recurso": "REB-01",
+    "valorAnterior": "2027-03-08T19:30:00",
+    "valorNovo": "2027-03-09T10:30:00",
+    "dataHora": "2026-10-31T05:32:00"
+  },
+  {
+    "idLog": 265,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261165",
+    "recurso": "REB-01",
+    "valorAnterior": "2027-03-09T10:30:00",
+    "valorNovo": "2027-03-06T18:30:00",
+    "dataHora": "2026-11-08T20:57:00"
+  },
+  {
+    "idLog": 266,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261170",
+    "recurso": "IMP-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-23T23:00:00",
+    "dataHora": "2026-10-30T05:00:00"
+  },
+  {
+    "idLog": 267,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261170",
+    "recurso": "LAM-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-24T09:30:00",
+    "dataHora": "2026-11-04T05:00:00"
+  },
+  {
+    "idLog": 268,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261170",
+    "recurso": "REB-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-10T11:30:00",
+    "dataHora": "2026-10-27T01:00:00"
+  },
+  {
+    "idLog": 269,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261171",
+    "recurso": "IMP-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-27T15:30:00",
+    "dataHora": "2026-11-06T21:00:00"
+  },
+  {
+    "idLog": 270,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261171",
+    "recurso": "IMP-01",
+    "valorAnterior": "2027-02-27T15:30:00",
+    "valorNovo": "2027-03-02T22:30:00",
+    "dataHora": "2026-11-10T16:45:00"
+  },
+  {
+    "idLog": 271,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261171",
+    "recurso": "IMP-01",
+    "valorAnterior": "2027-03-02T22:30:00",
+    "valorNovo": "2027-02-27T23:30:00",
+    "dataHora": "2026-11-13T11:38:00"
+  },
+  {
+    "idLog": 272,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261171",
+    "recurso": "IMP-01",
+    "valorAnterior": "2027-02-27T23:30:00",
+    "valorNovo": "2027-02-26T00:30:00",
+    "dataHora": "2026-11-22T16:28:00"
+  },
+  {
+    "idLog": 273,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261171",
+    "recurso": "REB-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-11T02:00:00",
+    "dataHora": "2026-11-12T13:00:00"
+  },
+  {
+    "idLog": 274,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261171",
+    "recurso": "REB-01",
+    "valorAnterior": "2027-03-11T02:00:00",
+    "valorNovo": "2027-03-07T12:00:00",
+    "dataHora": "2026-11-13T15:47:00"
+  },
+  {
+    "idLog": 275,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261171",
+    "recurso": "REB-01",
+    "valorAnterior": "2027-03-07T12:00:00",
+    "valorNovo": "2027-03-09T17:00:00",
+    "dataHora": "2026-11-18T09:58:00"
+  },
+  {
+    "idLog": 276,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261171",
+    "recurso": "REB-01",
+    "valorAnterior": "2027-03-09T17:00:00",
+    "valorNovo": "2027-03-12T21:00:00",
+    "dataHora": "2026-11-18T13:13:00"
+  },
+  {
+    "idLog": 277,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261176",
+    "recurso": "IMP-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-26T15:30:00",
+    "dataHora": "2026-10-23T22:00:00"
+  },
+  {
+    "idLog": 278,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261176",
+    "recurso": "LAM-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-02-28T08:00:00",
+    "dataHora": "2026-10-27T22:00:00"
+  },
+  {
+    "idLog": 279,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261176",
+    "recurso": "LAM-01",
+    "valorAnterior": "2027-02-28T08:00:00",
+    "valorNovo": "2027-02-27T23:00:00",
+    "dataHora": "2026-11-02T04:20:00"
+  },
+  {
+    "idLog": 280,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261176",
+    "recurso": "LAM-01",
+    "valorAnterior": "2027-02-27T23:00:00",
+    "valorNovo": "2027-02-27T14:00:00",
+    "dataHora": "2026-11-04T19:19:00"
+  },
+  {
+    "idLog": 281,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261176",
+    "recurso": "LAM-01",
+    "valorAnterior": "2027-02-27T14:00:00",
+    "valorNovo": "2027-02-27T23:00:00",
+    "dataHora": "2026-11-10T13:56:00"
+  },
+  {
+    "idLog": 282,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261176",
+    "recurso": "REB-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-15T23:30:00",
+    "dataHora": "2026-11-07T15:00:00"
+  },
+  {
+    "idLog": 283,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261176",
+    "recurso": "REB-02",
+    "valorAnterior": "2027-03-15T23:30:00",
+    "valorNovo": "2027-03-12T15:30:00",
+    "dataHora": "2026-11-22T14:57:00"
+  },
+  {
+    "idLog": 284,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261178",
+    "recurso": "IMP-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-01T02:00:00",
+    "dataHora": "2026-11-09T08:00:00"
+  },
+  {
+    "idLog": 285,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261178",
+    "recurso": "LAM-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-02T19:30:00",
+    "dataHora": "2026-10-19T13:00:00"
+  },
+  {
+    "idLog": 286,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261178",
+    "recurso": "LAM-02",
+    "valorAnterior": "2027-03-02T19:30:00",
+    "valorNovo": "2027-03-03T15:30:00",
+    "dataHora": "2026-10-21T22:20:00"
+  },
+  {
+    "idLog": 287,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261178",
+    "recurso": "LAM-02",
+    "valorAnterior": "2027-03-03T15:30:00",
+    "valorNovo": "2027-02-27T19:30:00",
+    "dataHora": "2026-10-30T09:26:00"
+  },
+  {
+    "idLog": 288,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261178",
+    "recurso": "LAM-02",
+    "valorAnterior": "2027-02-27T19:30:00",
+    "valorNovo": "2027-03-01T07:30:00",
+    "dataHora": "2026-11-13T19:54:00"
+  },
+  {
+    "idLog": 289,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261178",
+    "recurso": "LAM-02",
+    "valorAnterior": "2027-03-01T07:30:00",
+    "valorNovo": "2027-03-03T03:30:00",
+    "dataHora": "2026-11-24T12:43:00"
+  },
+  {
+    "idLog": 290,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261178",
+    "recurso": "REB-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-20T10:30:00",
+    "dataHora": "2026-10-23T05:00:00"
+  },
+  {
+    "idLog": 291,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261178",
+    "recurso": "REB-03",
+    "valorAnterior": "2027-03-20T10:30:00",
+    "valorNovo": "2027-03-19T21:30:00",
+    "dataHora": "2026-10-28T02:52:00"
+  },
+  {
+    "idLog": 292,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261178",
+    "recurso": "REB-03",
+    "valorAnterior": "2027-03-19T21:30:00",
+    "valorNovo": "2027-03-20T18:30:00",
+    "dataHora": "2026-10-28T12:01:00"
+  },
+  {
+    "idLog": 293,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261178",
+    "recurso": "REB-03",
+    "valorAnterior": "2027-03-20T18:30:00",
+    "valorNovo": "2027-03-17T01:30:00",
+    "dataHora": "2026-11-14T19:37:00"
+  },
+  {
+    "idLog": 294,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261180",
+    "recurso": "IMP-04",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-05T20:00:00",
+    "dataHora": "2026-10-16T03:00:00"
+  },
+  {
+    "idLog": 295,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261180",
+    "recurso": "LAM-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-06T21:30:00",
+    "dataHora": "2026-11-06T06:00:00"
+  },
+  {
+    "idLog": 296,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261180",
+    "recurso": "REB-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-19T12:30:00",
+    "dataHora": "2026-10-23T08:00:00"
+  },
+  {
+    "idLog": 297,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261184",
+    "recurso": "IMP-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-06T06:00:00",
+    "dataHora": "2026-11-05T23:00:00"
+  },
+  {
+    "idLog": 298,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261184",
+    "recurso": "LAM-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-07T15:00:00",
+    "dataHora": "2026-11-11T06:00:00"
+  },
+  {
+    "idLog": 299,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261184",
+    "recurso": "REB-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-17T10:30:00",
+    "dataHora": "2026-10-21T14:00:00"
+  },
+  {
+    "idLog": 300,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261184",
+    "recurso": "REB-02",
+    "valorAnterior": "2027-03-17T10:30:00",
+    "valorNovo": "2027-03-15T13:30:00",
+    "dataHora": "2026-10-23T20:22:00"
+  },
+  {
+    "idLog": 301,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261184",
+    "recurso": "REB-02",
+    "valorAnterior": "2027-03-15T13:30:00",
+    "valorNovo": "2027-03-19T08:30:00",
+    "dataHora": "2026-10-26T14:01:00"
+  },
+  {
+    "idLog": 302,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261187",
+    "recurso": "IMP-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-09T02:30:00",
+    "dataHora": "2026-10-29T09:00:00"
+  },
+  {
+    "idLog": 303,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261187",
+    "recurso": "REB-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-22T08:00:00",
+    "dataHora": "2026-11-07T06:00:00"
+  },
+  {
+    "idLog": 304,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261191",
+    "recurso": "IMP-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-09T04:30:00",
+    "dataHora": "2026-11-08T09:00:00"
+  },
+  {
+    "idLog": 305,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261191",
+    "recurso": "LAM-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-08T17:00:00",
+    "dataHora": "2026-10-31T13:00:00"
+  },
+  {
+    "idLog": 306,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261191",
+    "recurso": "LAM-02",
+    "valorAnterior": "2027-03-08T17:00:00",
+    "valorNovo": "2027-03-09T19:00:00",
+    "dataHora": "2026-11-02T11:59:00"
+  },
+  {
+    "idLog": 307,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261191",
+    "recurso": "REB-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-23T15:00:00",
+    "dataHora": "2026-10-26T19:00:00"
+  },
+  {
+    "idLog": 308,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261193",
+    "recurso": "IMP-04",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-09T17:30:00",
+    "dataHora": "2026-10-16T10:00:00"
+  },
+  {
+    "idLog": 309,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261193",
+    "recurso": "REB-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-23T14:30:00",
+    "dataHora": "2026-11-02T11:00:00"
+  },
+  {
+    "idLog": 310,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261195",
+    "recurso": "IMP-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-09T08:00:00",
+    "dataHora": "2026-11-06T05:00:00"
+  },
+  {
+    "idLog": 311,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261195",
+    "recurso": "IMP-03",
+    "valorAnterior": "2027-03-09T08:00:00",
+    "valorNovo": "2027-03-08T23:00:00",
+    "dataHora": "2026-11-08T21:44:00"
+  },
+  {
+    "idLog": 312,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261195",
+    "recurso": "IMP-03",
+    "valorAnterior": "2027-03-08T23:00:00",
+    "valorNovo": "2027-03-11T04:00:00",
+    "dataHora": "2026-11-11T04:33:00"
+  },
+  {
+    "idLog": 313,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261195",
+    "recurso": "IMP-03",
+    "valorAnterior": "2027-03-11T04:00:00",
+    "valorNovo": "2027-03-11T14:00:00",
+    "dataHora": "2026-11-19T04:20:00"
+  },
+  {
+    "idLog": 314,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261195",
+    "recurso": "REB-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-26T08:00:00",
+    "dataHora": "2026-10-23T06:00:00"
+  },
+  {
+    "idLog": 315,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261200",
+    "recurso": "IMP-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-12T18:30:00",
+    "dataHora": "2026-10-29T08:00:00"
+  },
+  {
+    "idLog": 316,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261200",
+    "recurso": "REB-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-29T02:30:00",
+    "dataHora": "2026-11-05T15:00:00"
+  },
+  {
+    "idLog": 317,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261200",
+    "recurso": "REB-03",
+    "valorAnterior": "2027-03-29T02:30:00",
+    "valorNovo": "2027-03-27T14:30:00",
+    "dataHora": "2026-11-16T03:49:00"
+  },
+  {
+    "idLog": 318,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261201",
+    "recurso": "IMP-04",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-13T08:30:00",
+    "dataHora": "2026-11-10T22:00:00"
+  },
+  {
+    "idLog": 319,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261201",
+    "recurso": "IMP-04",
+    "valorAnterior": "2027-03-13T08:30:00",
+    "valorNovo": "2027-03-15T03:30:00",
+    "dataHora": "2026-11-16T11:14:00"
+  },
+  {
+    "idLog": 320,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261201",
+    "recurso": "IMP-04",
+    "valorAnterior": "2027-03-15T03:30:00",
+    "valorNovo": "2027-03-17T09:30:00",
+    "dataHora": "2026-11-18T17:48:00"
+  },
+  {
+    "idLog": 321,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261201",
+    "recurso": "IMP-04",
+    "valorAnterior": "2027-03-17T09:30:00",
+    "valorNovo": "2027-03-16T05:30:00",
+    "dataHora": "2026-11-24T07:27:00"
+  },
+  {
+    "idLog": 322,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261201",
+    "recurso": "LAM-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-17T02:30:00",
+    "dataHora": "2026-10-23T17:00:00"
+  },
+  {
+    "idLog": 323,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261201",
+    "recurso": "REB-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-27T09:30:00",
+    "dataHora": "2026-10-17T07:00:00"
+  },
+  {
+    "idLog": 324,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261201",
+    "recurso": "REB-03",
+    "valorAnterior": "2027-03-27T09:30:00",
+    "valorNovo": "2027-03-28T18:30:00",
+    "dataHora": "2026-10-18T23:35:00"
+  },
+  {
+    "idLog": 325,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261201",
+    "recurso": "REB-03",
+    "valorAnterior": "2027-03-28T18:30:00",
+    "valorNovo": "2027-03-27T22:30:00",
+    "dataHora": "2026-11-12T06:27:00"
+  },
+  {
+    "idLog": 326,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261201",
+    "recurso": "REB-03",
+    "valorAnterior": "2027-03-27T22:30:00",
+    "valorNovo": "2027-03-29T15:30:00",
+    "dataHora": "2026-11-16T23:06:00"
+  },
+  {
+    "idLog": 327,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261205",
+    "recurso": "IMP-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-14T18:00:00",
+    "dataHora": "2026-11-04T13:00:00"
+  },
+  {
+    "idLog": 328,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261205",
+    "recurso": "REB-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-31T10:30:00",
+    "dataHora": "2026-10-19T09:00:00"
+  },
+  {
+    "idLog": 329,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261205",
+    "recurso": "REB-02",
+    "valorAnterior": "2027-03-31T10:30:00",
+    "valorNovo": "2027-03-29T00:30:00",
+    "dataHora": "2026-11-05T19:24:00"
+  },
+  {
+    "idLog": 330,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261205",
+    "recurso": "REB-02",
+    "valorAnterior": "2027-03-29T00:30:00",
+    "valorNovo": "2027-03-29T06:30:00",
+    "dataHora": "2026-11-18T04:12:00"
+  },
+  {
+    "idLog": 331,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261208",
+    "recurso": "IMP-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-17T08:30:00",
+    "dataHora": "2026-11-05T05:00:00"
+  },
+  {
+    "idLog": 332,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261208",
+    "recurso": "LAM-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-18T16:00:00",
+    "dataHora": "2026-10-17T17:00:00"
+  },
+  {
+    "idLog": 333,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261208",
+    "recurso": "REB-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-31T06:00:00",
+    "dataHora": "2026-10-16T01:00:00"
+  },
+  {
+    "idLog": 334,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261211",
+    "recurso": "IMP-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-20T02:30:00",
+    "dataHora": "2026-10-24T14:00:00"
+  },
+  {
+    "idLog": 335,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261211",
+    "recurso": "REB-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-04-01T22:30:00",
+    "dataHora": "2026-11-05T13:00:00"
+  },
+  {
+    "idLog": 336,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261213",
+    "recurso": "IMP-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-20T10:30:00",
+    "dataHora": "2026-11-10T11:00:00"
+  },
+  {
+    "idLog": 337,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261213",
+    "recurso": "LAM-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-22T06:30:00",
+    "dataHora": "2026-10-27T14:00:00"
+  },
+  {
+    "idLog": 338,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261213",
+    "recurso": "LAM-01",
+    "valorAnterior": "2027-03-22T06:30:00",
+    "valorNovo": "2027-03-21T18:30:00",
+    "dataHora": "2026-10-31T11:12:00"
+  },
+  {
+    "idLog": 339,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261213",
+    "recurso": "REB-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-04-05T03:00:00",
+    "dataHora": "2026-11-05T01:00:00"
+  },
+  {
+    "idLog": 340,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261213",
+    "recurso": "REB-01",
+    "valorAnterior": "2027-04-05T03:00:00",
+    "valorNovo": "2027-04-07T07:00:00",
+    "dataHora": "2026-11-12T17:05:00"
+  },
+  {
+    "idLog": 341,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261217",
+    "recurso": "IMP-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-23T13:00:00",
+    "dataHora": "2026-10-18T19:00:00"
+  },
+  {
+    "idLog": 342,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261217",
+    "recurso": "REB-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-04-13T12:00:00",
+    "dataHora": "2026-10-24T07:00:00"
+  },
+  {
+    "idLog": 343,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261217",
+    "recurso": "REB-03",
+    "valorAnterior": "2027-04-13T12:00:00",
+    "valorNovo": "2027-04-12T08:00:00",
+    "dataHora": "2026-10-29T02:18:00"
+  },
+  {
+    "idLog": 344,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261217",
+    "recurso": "REB-03",
+    "valorAnterior": "2027-04-12T08:00:00",
+    "valorNovo": "2027-04-08T14:00:00",
+    "dataHora": "2026-10-30T12:16:00"
+  },
+  {
+    "idLog": 345,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261217",
+    "recurso": "REB-03",
+    "valorAnterior": "2027-04-08T14:00:00",
+    "valorNovo": "2027-04-07T12:00:00",
+    "dataHora": "2026-11-14T17:14:00"
+  },
+  {
+    "idLog": 346,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261220",
+    "recurso": "IMP-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-26T13:00:00",
+    "dataHora": "2026-10-25T01:00:00"
+  },
+  {
+    "idLog": 347,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261220",
+    "recurso": "LAM-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-27T04:00:00",
+    "dataHora": "2026-10-19T02:00:00"
+  },
+  {
+    "idLog": 348,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261220",
+    "recurso": "REB-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-04-09T00:00:00",
+    "dataHora": "2026-10-19T19:00:00"
+  },
+  {
+    "idLog": 349,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261224",
+    "recurso": "IMP-04",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-27T06:30:00",
+    "dataHora": "2026-10-29T12:00:00"
+  },
+  {
+    "idLog": 350,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261224",
+    "recurso": "REB-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-04-13T05:00:00",
+    "dataHora": "2026-10-30T16:00:00"
+  },
+  {
+    "idLog": 351,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261225",
+    "recurso": "IMP-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-04-04T14:30:00",
+    "dataHora": "2026-11-12T11:00:00"
+  },
+  {
+    "idLog": 352,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261225",
+    "recurso": "LAM-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-03-31T10:00:00",
+    "dataHora": "2026-11-05T00:00:00"
+  },
+  {
+    "idLog": 353,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261225",
+    "recurso": "LAM-02",
+    "valorAnterior": "2027-03-31T10:00:00",
+    "valorNovo": "2027-04-04T01:00:00",
+    "dataHora": "2026-11-16T05:12:00"
+  },
+  {
+    "idLog": 354,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261225",
+    "recurso": "LAM-02",
+    "valorAnterior": "2027-04-04T01:00:00",
+    "valorNovo": "2027-04-05T06:00:00",
+    "dataHora": "2026-11-18T06:43:00"
+  },
+  {
+    "idLog": 355,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261225",
+    "recurso": "REB-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-04-12T02:30:00",
+    "dataHora": "2026-10-22T06:00:00"
+  },
+  {
+    "idLog": 356,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261228",
+    "recurso": "IMP-04",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-04-12T02:30:00",
+    "dataHora": "2026-10-24T17:00:00"
+  },
+  {
+    "idLog": 357,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261228",
+    "recurso": "IMP-04",
+    "valorAnterior": "2027-04-12T02:30:00",
+    "valorNovo": "2027-04-08T16:30:00",
+    "dataHora": "2026-10-28T12:57:00"
+  },
+  {
+    "idLog": 358,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261228",
+    "recurso": "IMP-04",
+    "valorAnterior": "2027-04-08T16:30:00",
+    "valorNovo": "2027-04-07T18:30:00",
+    "dataHora": "2026-11-02T15:18:00"
+  },
+  {
+    "idLog": 359,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261228",
+    "recurso": "IMP-04",
+    "valorAnterior": "2027-04-07T18:30:00",
+    "valorNovo": "2027-04-04T17:30:00",
+    "dataHora": "2026-11-16T14:37:00"
+  },
+  {
+    "idLog": 360,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261228",
+    "recurso": "REB-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-04-16T18:30:00",
+    "dataHora": "2026-10-30T18:00:00"
+  },
+  {
+    "idLog": 361,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261233",
+    "recurso": "IMP-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-04-05T22:00:00",
+    "dataHora": "2026-10-19T22:00:00"
+  },
+  {
+    "idLog": 362,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261233",
+    "recurso": "IMP-02",
+    "valorAnterior": "2027-04-05T22:00:00",
+    "valorNovo": "2027-04-09T16:00:00",
+    "dataHora": "2026-10-25T06:43:00"
+  },
+  {
+    "idLog": 363,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261233",
+    "recurso": "IMP-02",
+    "valorAnterior": "2027-04-09T16:00:00",
+    "valorNovo": "2027-04-10T21:00:00",
+    "dataHora": "2026-11-06T01:44:00"
+  },
+  {
+    "idLog": 364,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261233",
+    "recurso": "IMP-02",
+    "valorAnterior": "2027-04-10T21:00:00",
+    "valorNovo": "2027-04-11T18:00:00",
+    "dataHora": "2026-11-15T20:42:00"
+  },
+  {
+    "idLog": 365,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261233",
+    "recurso": "LAM-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-04-13T00:00:00",
+    "dataHora": "2026-11-05T00:00:00"
+  },
+  {
+    "idLog": 366,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261233",
+    "recurso": "REB-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-04-16T20:00:00",
+    "dataHora": "2026-10-26T21:00:00"
+  },
+  {
+    "idLog": 367,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261236",
+    "recurso": "IMP-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-04-13T05:30:00",
+    "dataHora": "2026-10-23T04:00:00"
+  },
+  {
+    "idLog": 368,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261236",
+    "recurso": "LAM-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-04-18T05:30:00",
+    "dataHora": "2026-10-26T17:00:00"
+  },
+  {
+    "idLog": 369,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261236",
+    "recurso": "LAM-03",
+    "valorAnterior": "2027-04-18T05:30:00",
+    "valorNovo": "2027-04-14T12:30:00",
+    "dataHora": "2026-11-04T11:49:00"
+  },
+  {
+    "idLog": 370,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261236",
+    "recurso": "REB-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-04-20T02:00:00",
+    "dataHora": "2026-10-28T18:00:00"
+  },
+  {
+    "idLog": 371,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261236",
+    "recurso": "REB-03",
+    "valorAnterior": "2027-04-20T02:00:00",
+    "valorNovo": "2027-04-19T07:00:00",
+    "dataHora": "2026-11-13T13:32:00"
+  },
+  {
+    "idLog": 372,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261238",
+    "recurso": "IMP-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-04-14T08:30:00",
+    "dataHora": "2026-11-12T17:00:00"
+  },
+  {
+    "idLog": 373,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261238",
+    "recurso": "LAM-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-04-14T19:00:00",
+    "dataHora": "2026-11-07T04:00:00"
+  },
+  {
+    "idLog": 374,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261238",
+    "recurso": "REB-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-04-21T06:00:00",
+    "dataHora": "2026-10-17T06:00:00"
+  },
+  {
+    "idLog": 375,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261240",
+    "recurso": "IMP-04",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-04-21T03:30:00",
+    "dataHora": "2026-11-06T00:00:00"
+  },
+  {
+    "idLog": 376,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261240",
+    "recurso": "IMP-04",
+    "valorAnterior": "2027-04-21T03:30:00",
+    "valorNovo": "2027-04-22T01:30:00",
+    "dataHora": "2026-11-06T18:02:00"
+  },
+  {
+    "idLog": 377,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261240",
+    "recurso": "IMP-04",
+    "valorAnterior": "2027-04-22T01:30:00",
+    "valorNovo": "2027-04-19T07:30:00",
+    "dataHora": "2026-11-12T06:53:00"
+  },
+  {
+    "idLog": 378,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261240",
+    "recurso": "IMP-04",
+    "valorAnterior": "2027-04-19T07:30:00",
+    "valorNovo": "2027-04-17T01:30:00",
+    "dataHora": "2026-11-22T12:41:00"
+  },
+  {
+    "idLog": 379,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261240",
+    "recurso": "IMP-04",
+    "valorAnterior": "2027-04-17T01:30:00",
+    "valorNovo": "2027-04-14T09:30:00",
+    "dataHora": "2026-11-23T07:47:00"
+  },
+  {
+    "idLog": 380,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261240",
+    "recurso": "LAM-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-04-25T09:00:00",
+    "dataHora": "2026-10-16T19:00:00"
+  },
+  {
+    "idLog": 381,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261240",
+    "recurso": "LAM-01",
+    "valorAnterior": "2027-04-25T09:00:00",
+    "valorNovo": "2027-04-22T01:00:00",
+    "dataHora": "2026-10-26T08:37:00"
+  },
+  {
+    "idLog": 382,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261240",
+    "recurso": "LAM-01",
+    "valorAnterior": "2027-04-22T01:00:00",
+    "valorNovo": "2027-04-20T04:00:00",
+    "dataHora": "2026-11-04T16:30:00"
+  },
+  {
+    "idLog": 383,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261240",
+    "recurso": "LAM-01",
+    "valorAnterior": "2027-04-20T04:00:00",
+    "valorNovo": "2027-04-16T10:00:00",
+    "dataHora": "2026-11-23T04:08:00"
+  },
+  {
+    "idLog": 384,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261240",
+    "recurso": "REB-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-04-23T23:30:00",
+    "dataHora": "2026-11-01T13:00:00"
+  },
+  {
+    "idLog": 385,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261245",
+    "recurso": "IMP-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-04-14T05:30:00",
+    "dataHora": "2026-11-09T06:00:00"
+  },
+  {
+    "idLog": 386,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261245",
+    "recurso": "IMP-03",
+    "valorAnterior": "2027-04-14T05:30:00",
+    "valorNovo": "2027-04-16T07:30:00",
+    "dataHora": "2026-11-11T07:38:00"
+  },
+  {
+    "idLog": 387,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261245",
+    "recurso": "REB-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-04-25T03:00:00",
+    "dataHora": "2026-11-05T23:00:00"
+  },
+  {
+    "idLog": 388,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261248",
+    "recurso": "IMP-04",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-04-18T23:00:00",
+    "dataHora": "2026-10-16T06:00:00"
+  },
+  {
+    "idLog": 389,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261248",
+    "recurso": "IMP-04",
+    "valorAnterior": "2027-04-18T23:00:00",
+    "valorNovo": "2027-04-22T00:00:00",
+    "dataHora": "2026-10-26T07:52:00"
+  },
+  {
+    "idLog": 390,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261248",
+    "recurso": "IMP-04",
+    "valorAnterior": "2027-04-22T00:00:00",
+    "valorNovo": "2027-04-24T06:00:00",
+    "dataHora": "2026-11-10T22:23:00"
+  },
+  {
+    "idLog": 391,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261248",
+    "recurso": "IMP-04",
+    "valorAnterior": "2027-04-24T06:00:00",
+    "valorNovo": "2027-04-20T17:00:00",
+    "dataHora": "2026-11-14T09:26:00"
+  },
+  {
+    "idLog": 392,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261248",
+    "recurso": "IMP-04",
+    "valorAnterior": "2027-04-20T17:00:00",
+    "valorNovo": "2027-04-19T00:00:00",
+    "dataHora": "2026-11-15T16:26:00"
+  },
+  {
+    "idLog": 393,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261248",
+    "recurso": "REB-03",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-04-27T09:00:00",
+    "dataHora": "2026-11-08T23:00:00"
+  },
+  {
+    "idLog": 394,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261251",
+    "recurso": "IMP-02",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-04-20T09:00:00",
+    "dataHora": "2026-11-10T12:00:00"
+  },
+  {
+    "idLog": 395,
+    "tabela": "PROG",
+    "coluna": "DtIniPlan",
+    "numOrdem": "261251",
+    "recurso": "REB-01",
+    "valorAnterior": "2000-01-01T00:00:00",
+    "valorNovo": "2027-04-28T04:30:00",
+    "dataHora": "2026-11-12T19:00:00"
+  }
+]

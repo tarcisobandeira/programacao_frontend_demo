@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "nome": "IMP-01 — Biscoito Recheado Chocolate 140g",
+    "codRecurso": "IMP-01",
+    "codAtiv": "10",
+    "corpo": "{\"grupos\":[{\"grupoId\":1,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"184\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"57\",\"tol\":\"± 5\"}},{\"padrao\":true,\"valores\":{\"valor\":\"104\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"122\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"18\",\"tol\":\"± 2\"}},{\"padrao\":true,\"valores\":{\"valor\":\"≥ 38\",\"tol\":\"—\"}}]},{\"grupoId\":4,\"linhas\":[{\"padrao\":true,\"valores\":{\"espec\":\"≤ 0,2 mm\",\"metodo\":\"Lupa conta-fios\",\"freq\":\"Início e a cada bobina\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 2,0\",\"metodo\":\"Espectrofotômetro\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"Sem arrancamento\",\"metodo\":\"Teste de fita\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 10\",\"metodo\":\"Cromatografia\",\"freq\":\"Por lote\"}}]}]}",
+    "criadoPor": "demo",
+    "criadoEm": "2026-10-19T11:00:00",
+    "alteradoPor": "carla.mendes",
+    "alteradoEm": "2026-11-08T09:00:00"
+  },
+  {
+    "id": 2,
+    "nome": "IMP-02 — Legumes Congelados 300g",
+    "codRecurso": "IMP-02",
+    "codAtiv": "10",
+    "corpo": "{\"grupos\":[{\"grupoId\":1,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"195\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"75\",\"tol\":\"± 5\"}},{\"padrao\":true,\"valores\":{\"valor\":\"122\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"135\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"20\",\"tol\":\"± 2\"}},{\"padrao\":true,\"valores\":{\"valor\":\"1.6\",\"tol\":\"± 0,2\"}}]},{\"grupoId\":4,\"linhas\":[{\"padrao\":true,\"valores\":{\"espec\":\"≤ 0,2 mm\",\"metodo\":\"Lupa conta-fios\",\"freq\":\"Início e a cada bobina\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 2,0\",\"metodo\":\"Espectrofotômetro\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"Sem arrancamento\",\"metodo\":\"Teste de fita\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 10\",\"metodo\":\"Cromatografia\",\"freq\":\"Por lote\"}},{\"label\":\"Verificar código de barras\",\"valores\":{\"espec\":\"Grau A\",\"metodo\":\"Leitor verificador\",\"freq\":\"A cada bobina\"}}]}]}",
+    "criadoPor": "ana.ribeiro",
+    "criadoEm": "2026-09-12T17:00:00",
+    "alteradoPor": null,
+    "alteradoEm": null
+  },
+  {
+    "id": 3,
+    "nome": "IMP-03 — Pote Sorvete Napolitano - Tampa",
+    "codRecurso": "IMP-03",
+    "codAtiv": "10",
+    "corpo": "{\"grupos\":[{\"grupoId\":1,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"216\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"68\",\"tol\":\"± 5\"}},{\"padrao\":true,\"valores\":{\"valor\":\"116\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"133\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"18\",\"tol\":\"± 2\"}},{\"padrao\":true,\"valores\":{\"valor\":\"≥ 38\",\"tol\":\"—\"}}]}]}",
+    "criadoPor": "carla.mendes",
+    "criadoEm": "2026-09-04T17:00:00",
+    "alteradoPor": null,
+    "alteradoEm": null
+  },
+  {
+    "id": 4,
+    "nome": "IMP-04 — Macarrão Parafuso 500g",
+    "codRecurso": "IMP-04",
+    "codAtiv": "10",
+    "corpo": "{\"grupos\":[{\"grupoId\":1,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"226\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"75\",\"tol\":\"± 5\"}},{\"padrao\":true,\"valores\":{\"valor\":\"129\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"115\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"18\",\"tol\":\"± 2\"}},{\"padrao\":true,\"valores\":{\"valor\":\"1.8\",\"tol\":\"± 0,2\"}}]},{\"grupoId\":4,\"linhas\":[{\"padrao\":true,\"valores\":{\"espec\":\"≤ 0,2 mm\",\"metodo\":\"Lupa conta-fios\",\"freq\":\"Início e a cada bobina\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 2,0\",\"metodo\":\"Espectrofotômetro\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"Sem arrancamento\",\"metodo\":\"Teste de fita\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 10\",\"metodo\":\"Cromatografia\",\"freq\":\"Por lote\"}}]}]}",
+    "criadoPor": "diego.alves",
+    "criadoEm": "2026-09-19T12:00:00",
+    "alteradoPor": "ana.ribeiro",
+    "alteradoEm": "2026-11-08T11:00:00"
+  },
+  {
+    "id": 5,
+    "nome": "LAM-01 — Pão de Queijo Congelado 1kg",
+    "codRecurso": "LAM-01",
+    "codAtiv": "20",
+    "corpo": "{\"grupos\":[{\"grupoId\":2,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"Adesivo PU Sem Solvente\",\"tol\":\"—\"}},{\"padrao\":true,\"valores\":{\"valor\":\"2.5\",\"tol\":\"± 0,2\"}},{\"padrao\":true,\"valores\":{\"valor\":\"54\",\"tol\":\"± 3\"}},{\"padrao\":true,\"valores\":{\"valor\":\"3.7\",\"tol\":\"± 0,5\"}},{\"padrao\":true,\"valores\":{\"valor\":\"24\",\"tol\":\"—\"}}]}]}",
+    "criadoPor": "demo",
+    "criadoEm": "2026-10-23T16:00:00",
+    "alteradoPor": null,
+    "alteradoEm": null
+  },
+  {
+    "id": 6,
+    "nome": "LAM-02 — Sabonete Líquido Refil 200ml",
+    "codRecurso": "LAM-02",
+    "codAtiv": "20",
+    "corpo": "{\"grupos\":[{\"grupoId\":2,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"Adesivo PU Base Solvente\",\"tol\":\"—\"}},{\"padrao\":true,\"valores\":{\"valor\":\"2.2\",\"tol\":\"± 0,2\"}},{\"padrao\":true,\"valores\":{\"valor\":\"46\",\"tol\":\"± 3\"}},{\"padrao\":true,\"valores\":{\"valor\":\"3.7\",\"tol\":\"± 0,5\"}},{\"padrao\":true,\"valores\":{\"valor\":\"72\",\"tol\":\"—\"}}]},{\"grupoId\":4,\"linhas\":[{\"padrao\":true,\"valores\":{\"espec\":\"≤ 0,2 mm\",\"metodo\":\"Lupa conta-fios\",\"freq\":\"Início e a cada bobina\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 2,0\",\"metodo\":\"Espectrofotômetro\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"Sem arrancamento\",\"metodo\":\"Teste de fita\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 10\",\"metodo\":\"Cromatografia\",\"freq\":\"Por lote\"}}]}]}",
+    "criadoPor": "ana.ribeiro",
+    "criadoEm": "2026-10-21T16:00:00",
+    "alteradoPor": null,
+    "alteradoEm": null
+  },
+  {
+    "id": 7,
+    "nome": "REB-01 — Macarrão Parafuso 500g",
+    "codRecurso": "REB-01",
+    "codAtiv": "30",
+    "corpo": "{\"grupos\":[{\"grupoId\":3,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"310\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"400\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"6\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"0\",\"obs\":\"Sinalizar com fita vermelha\"}},{\"padrao\":true,\"valores\":{\"valor\":\"Posição 2\",\"obs\":\"Conforme desenho do cliente\"}}]}]}",
+    "criadoPor": "carla.mendes",
+    "criadoEm": "2026-10-06T10:00:00",
+    "alteradoPor": "demo",
+    "alteradoEm": "2026-11-13T12:00:00"
+  },
+  {
+    "id": 8,
+    "nome": "REB-02 — Biscoito Recheado Chocolate 140g",
+    "codRecurso": "REB-02",
+    "codAtiv": "30",
+    "corpo": "{\"grupos\":[{\"grupoId\":3,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"490\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"400\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"6\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"1\",\"obs\":\"Sinalizar com fita vermelha\"}},{\"padrao\":true,\"valores\":{\"valor\":\"Posição 4\",\"obs\":\"Conforme desenho do cliente\"}},{\"label\":\"Etiqueta de identificação\",\"valores\":{\"valor\":\"Lado externo\",\"obs\":\"Modelo do cliente\"}}]}]}",
+    "criadoPor": "diego.alves",
+    "criadoEm": "2026-10-11T08:00:00",
+    "alteradoPor": null,
+    "alteradoEm": null
+  }
+]

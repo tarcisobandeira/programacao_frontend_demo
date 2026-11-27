@@ -1,0 +1,562 @@
+[
+  {
+    "id": 1,
+    "protocolo": {
+      "id": 1,
+      "nome": "IMP-01 — Biscoito Recheado Chocolate 140g",
+      "codRecurso": "IMP-01",
+      "codAtiv": "10",
+      "corpo": "{\"grupos\":[{\"grupoId\":1,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"184\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"57\",\"tol\":\"± 5\"}},{\"padrao\":true,\"valores\":{\"valor\":\"104\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"122\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"18\",\"tol\":\"± 2\"}},{\"padrao\":true,\"valores\":{\"valor\":\"≥ 38\",\"tol\":\"—\"}}]},{\"grupoId\":4,\"linhas\":[{\"padrao\":true,\"valores\":{\"espec\":\"≤ 0,2 mm\",\"metodo\":\"Lupa conta-fios\",\"freq\":\"Início e a cada bobina\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 2,0\",\"metodo\":\"Espectrofotômetro\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"Sem arrancamento\",\"metodo\":\"Teste de fita\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 10\",\"metodo\":\"Cromatografia\",\"freq\":\"Por lote\"}}]}]}",
+      "criadoPor": "demo",
+      "criadoEm": "2026-10-19T11:00:00",
+      "alteradoPor": "carla.mendes",
+      "alteradoEm": "2026-11-08T09:00:00"
+    },
+    "estrutura": {
+      "codEstrutura": "41056",
+      "descricao": "Ração Cães Adultos 1kg",
+      "nomeCliente": "Pet Feliz Rações",
+      "tipoProduto": "Laminado"
+    }
+  },
+  {
+    "id": 2,
+    "protocolo": {
+      "id": 1,
+      "nome": "IMP-01 — Biscoito Recheado Chocolate 140g",
+      "codRecurso": "IMP-01",
+      "codAtiv": "10",
+      "corpo": "{\"grupos\":[{\"grupoId\":1,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"184\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"57\",\"tol\":\"± 5\"}},{\"padrao\":true,\"valores\":{\"valor\":\"104\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"122\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"18\",\"tol\":\"± 2\"}},{\"padrao\":true,\"valores\":{\"valor\":\"≥ 38\",\"tol\":\"—\"}}]},{\"grupoId\":4,\"linhas\":[{\"padrao\":true,\"valores\":{\"espec\":\"≤ 0,2 mm\",\"metodo\":\"Lupa conta-fios\",\"freq\":\"Início e a cada bobina\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 2,0\",\"metodo\":\"Espectrofotômetro\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"Sem arrancamento\",\"metodo\":\"Teste de fita\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 10\",\"metodo\":\"Cromatografia\",\"freq\":\"Por lote\"}}]}]}",
+      "criadoPor": "demo",
+      "criadoEm": "2026-10-19T11:00:00",
+      "alteradoPor": "carla.mendes",
+      "alteradoEm": "2026-11-08T09:00:00"
+    },
+    "estrutura": {
+      "codEstrutura": "41084",
+      "descricao": "Legumes Congelados 300g",
+      "nomeCliente": "Vale Verde Congelados",
+      "tipoProduto": "Monocamada"
+    }
+  },
+  {
+    "id": 3,
+    "protocolo": {
+      "id": 2,
+      "nome": "IMP-02 — Legumes Congelados 300g",
+      "codRecurso": "IMP-02",
+      "codAtiv": "10",
+      "corpo": "{\"grupos\":[{\"grupoId\":1,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"195\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"75\",\"tol\":\"± 5\"}},{\"padrao\":true,\"valores\":{\"valor\":\"122\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"135\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"20\",\"tol\":\"± 2\"}},{\"padrao\":true,\"valores\":{\"valor\":\"1.6\",\"tol\":\"± 0,2\"}}]},{\"grupoId\":4,\"linhas\":[{\"padrao\":true,\"valores\":{\"espec\":\"≤ 0,2 mm\",\"metodo\":\"Lupa conta-fios\",\"freq\":\"Início e a cada bobina\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 2,0\",\"metodo\":\"Espectrofotômetro\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"Sem arrancamento\",\"metodo\":\"Teste de fita\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 10\",\"metodo\":\"Cromatografia\",\"freq\":\"Por lote\"}},{\"label\":\"Verificar código de barras\",\"valores\":{\"espec\":\"Grau A\",\"metodo\":\"Leitor verificador\",\"freq\":\"A cada bobina\"}}]}]}",
+      "criadoPor": "ana.ribeiro",
+      "criadoEm": "2026-09-12T17:00:00",
+      "alteradoPor": null,
+      "alteradoEm": null
+    },
+    "estrutura": {
+      "codEstrutura": "41105",
+      "descricao": "Macarrão Parafuso 500g",
+      "nomeCliente": "Massas Nonna",
+      "tipoProduto": "Monocamada"
+    }
+  },
+  {
+    "id": 4,
+    "protocolo": {
+      "id": 2,
+      "nome": "IMP-02 — Legumes Congelados 300g",
+      "codRecurso": "IMP-02",
+      "codAtiv": "10",
+      "corpo": "{\"grupos\":[{\"grupoId\":1,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"195\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"75\",\"tol\":\"± 5\"}},{\"padrao\":true,\"valores\":{\"valor\":\"122\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"135\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"20\",\"tol\":\"± 2\"}},{\"padrao\":true,\"valores\":{\"valor\":\"1.6\",\"tol\":\"± 0,2\"}}]},{\"grupoId\":4,\"linhas\":[{\"padrao\":true,\"valores\":{\"espec\":\"≤ 0,2 mm\",\"metodo\":\"Lupa conta-fios\",\"freq\":\"Início e a cada bobina\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 2,0\",\"metodo\":\"Espectrofotômetro\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"Sem arrancamento\",\"metodo\":\"Teste de fita\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 10\",\"metodo\":\"Cromatografia\",\"freq\":\"Por lote\"}},{\"label\":\"Verificar código de barras\",\"valores\":{\"espec\":\"Grau A\",\"metodo\":\"Leitor verificador\",\"freq\":\"A cada bobina\"}}]}]}",
+      "criadoPor": "ana.ribeiro",
+      "criadoEm": "2026-09-12T17:00:00",
+      "alteradoPor": null,
+      "alteradoEm": null
+    },
+    "estrutura": {
+      "codEstrutura": "41028",
+      "descricao": "Biscoito Recheado Chocolate 140g",
+      "nomeCliente": "Biscoitos Aurora",
+      "tipoProduto": "Monocamada"
+    }
+  },
+  {
+    "id": 5,
+    "protocolo": {
+      "id": 2,
+      "nome": "IMP-02 — Legumes Congelados 300g",
+      "codRecurso": "IMP-02",
+      "codAtiv": "10",
+      "corpo": "{\"grupos\":[{\"grupoId\":1,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"195\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"75\",\"tol\":\"± 5\"}},{\"padrao\":true,\"valores\":{\"valor\":\"122\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"135\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"20\",\"tol\":\"± 2\"}},{\"padrao\":true,\"valores\":{\"valor\":\"1.6\",\"tol\":\"± 0,2\"}}]},{\"grupoId\":4,\"linhas\":[{\"padrao\":true,\"valores\":{\"espec\":\"≤ 0,2 mm\",\"metodo\":\"Lupa conta-fios\",\"freq\":\"Início e a cada bobina\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 2,0\",\"metodo\":\"Espectrofotômetro\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"Sem arrancamento\",\"metodo\":\"Teste de fita\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 10\",\"metodo\":\"Cromatografia\",\"freq\":\"Por lote\"}},{\"label\":\"Verificar código de barras\",\"valores\":{\"espec\":\"Grau A\",\"metodo\":\"Leitor verificador\",\"freq\":\"A cada bobina\"}}]}]}",
+      "criadoPor": "ana.ribeiro",
+      "criadoEm": "2026-09-12T17:00:00",
+      "alteradoPor": null,
+      "alteradoEm": null
+    },
+    "estrutura": {
+      "codEstrutura": "41224",
+      "descricao": "Legumes Congelados 300g",
+      "nomeCliente": "Vale Verde Congelados",
+      "tipoProduto": "Monocamada"
+    }
+  },
+  {
+    "id": 6,
+    "protocolo": {
+      "id": 2,
+      "nome": "IMP-02 — Legumes Congelados 300g",
+      "codRecurso": "IMP-02",
+      "codAtiv": "10",
+      "corpo": "{\"grupos\":[{\"grupoId\":1,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"195\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"75\",\"tol\":\"± 5\"}},{\"padrao\":true,\"valores\":{\"valor\":\"122\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"135\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"20\",\"tol\":\"± 2\"}},{\"padrao\":true,\"valores\":{\"valor\":\"1.6\",\"tol\":\"± 0,2\"}}]},{\"grupoId\":4,\"linhas\":[{\"padrao\":true,\"valores\":{\"espec\":\"≤ 0,2 mm\",\"metodo\":\"Lupa conta-fios\",\"freq\":\"Início e a cada bobina\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 2,0\",\"metodo\":\"Espectrofotômetro\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"Sem arrancamento\",\"metodo\":\"Teste de fita\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 10\",\"metodo\":\"Cromatografia\",\"freq\":\"Por lote\"}},{\"label\":\"Verificar código de barras\",\"valores\":{\"espec\":\"Grau A\",\"metodo\":\"Leitor verificador\",\"freq\":\"A cada bobina\"}}]}]}",
+      "criadoPor": "ana.ribeiro",
+      "criadoEm": "2026-09-12T17:00:00",
+      "alteradoPor": null,
+      "alteradoEm": null
+    },
+    "estrutura": {
+      "codEstrutura": "41147",
+      "descricao": "Café Tradicional 250g",
+      "nomeCliente": "Café Serra Azul",
+      "tipoProduto": "Laminado"
+    }
+  },
+  {
+    "id": 7,
+    "protocolo": {
+      "id": 3,
+      "nome": "IMP-03 — Pote Sorvete Napolitano - Tampa",
+      "codRecurso": "IMP-03",
+      "codAtiv": "10",
+      "corpo": "{\"grupos\":[{\"grupoId\":1,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"216\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"68\",\"tol\":\"± 5\"}},{\"padrao\":true,\"valores\":{\"valor\":\"116\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"133\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"18\",\"tol\":\"± 2\"}},{\"padrao\":true,\"valores\":{\"valor\":\"≥ 38\",\"tol\":\"—\"}}]}]}",
+      "criadoPor": "carla.mendes",
+      "criadoEm": "2026-09-04T17:00:00",
+      "alteradoPor": null,
+      "alteradoEm": null
+    },
+    "estrutura": {
+      "codEstrutura": "41133",
+      "descricao": "Granola Tradicional 800g",
+      "nomeCliente": "Doces Primavera",
+      "tipoProduto": "Laminado"
+    }
+  },
+  {
+    "id": 8,
+    "protocolo": {
+      "id": 3,
+      "nome": "IMP-03 — Pote Sorvete Napolitano - Tampa",
+      "codRecurso": "IMP-03",
+      "codAtiv": "10",
+      "corpo": "{\"grupos\":[{\"grupoId\":1,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"216\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"68\",\"tol\":\"± 5\"}},{\"padrao\":true,\"valores\":{\"valor\":\"116\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"133\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"18\",\"tol\":\"± 2\"}},{\"padrao\":true,\"valores\":{\"valor\":\"≥ 38\",\"tol\":\"—\"}}]}]}",
+      "criadoPor": "carla.mendes",
+      "criadoEm": "2026-09-04T17:00:00",
+      "alteradoPor": null,
+      "alteradoEm": null
+    },
+    "estrutura": {
+      "codEstrutura": "41245",
+      "descricao": "Macarrão Parafuso 500g",
+      "nomeCliente": "Massas Nonna",
+      "tipoProduto": "Monocamada"
+    }
+  },
+  {
+    "id": 9,
+    "protocolo": {
+      "id": 3,
+      "nome": "IMP-03 — Pote Sorvete Napolitano - Tampa",
+      "codRecurso": "IMP-03",
+      "codAtiv": "10",
+      "corpo": "{\"grupos\":[{\"grupoId\":1,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"216\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"68\",\"tol\":\"± 5\"}},{\"padrao\":true,\"valores\":{\"valor\":\"116\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"133\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"18\",\"tol\":\"± 2\"}},{\"padrao\":true,\"valores\":{\"valor\":\"≥ 38\",\"tol\":\"—\"}}]}]}",
+      "criadoPor": "carla.mendes",
+      "criadoEm": "2026-09-04T17:00:00",
+      "alteradoPor": null,
+      "alteradoEm": null
+    },
+    "estrutura": {
+      "codEstrutura": "41231",
+      "descricao": "Pão de Queijo Congelado 1kg",
+      "nomeCliente": "Vale Verde Congelados",
+      "tipoProduto": "Laminado"
+    }
+  },
+  {
+    "id": 10,
+    "protocolo": {
+      "id": 3,
+      "nome": "IMP-03 — Pote Sorvete Napolitano - Tampa",
+      "codRecurso": "IMP-03",
+      "codAtiv": "10",
+      "corpo": "{\"grupos\":[{\"grupoId\":1,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"216\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"68\",\"tol\":\"± 5\"}},{\"padrao\":true,\"valores\":{\"valor\":\"116\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"133\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"18\",\"tol\":\"± 2\"}},{\"padrao\":true,\"valores\":{\"valor\":\"≥ 38\",\"tol\":\"—\"}}]}]}",
+      "criadoPor": "carla.mendes",
+      "criadoEm": "2026-09-04T17:00:00",
+      "alteradoPor": null,
+      "alteradoEm": null
+    },
+    "estrutura": {
+      "codEstrutura": "41098",
+      "descricao": "Macarrão Espaguete 500g",
+      "nomeCliente": "Alfa Alimentos",
+      "tipoProduto": "Monocamada"
+    }
+  },
+  {
+    "id": 11,
+    "protocolo": {
+      "id": 4,
+      "nome": "IMP-04 — Macarrão Parafuso 500g",
+      "codRecurso": "IMP-04",
+      "codAtiv": "10",
+      "corpo": "{\"grupos\":[{\"grupoId\":1,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"226\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"75\",\"tol\":\"± 5\"}},{\"padrao\":true,\"valores\":{\"valor\":\"129\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"115\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"18\",\"tol\":\"± 2\"}},{\"padrao\":true,\"valores\":{\"valor\":\"1.8\",\"tol\":\"± 0,2\"}}]},{\"grupoId\":4,\"linhas\":[{\"padrao\":true,\"valores\":{\"espec\":\"≤ 0,2 mm\",\"metodo\":\"Lupa conta-fios\",\"freq\":\"Início e a cada bobina\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 2,0\",\"metodo\":\"Espectrofotômetro\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"Sem arrancamento\",\"metodo\":\"Teste de fita\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 10\",\"metodo\":\"Cromatografia\",\"freq\":\"Por lote\"}}]}]}",
+      "criadoPor": "diego.alves",
+      "criadoEm": "2026-09-19T12:00:00",
+      "alteradoPor": "ana.ribeiro",
+      "alteradoEm": "2026-11-08T11:00:00"
+    },
+    "estrutura": {
+      "codEstrutura": "41077",
+      "descricao": "Pote Sorvete Napolitano - Tampa",
+      "nomeCliente": "Sorvetes Polar",
+      "tipoProduto": "Monocamada"
+    }
+  },
+  {
+    "id": 12,
+    "protocolo": {
+      "id": 4,
+      "nome": "IMP-04 — Macarrão Parafuso 500g",
+      "codRecurso": "IMP-04",
+      "codAtiv": "10",
+      "corpo": "{\"grupos\":[{\"grupoId\":1,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"226\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"75\",\"tol\":\"± 5\"}},{\"padrao\":true,\"valores\":{\"valor\":\"129\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"115\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"18\",\"tol\":\"± 2\"}},{\"padrao\":true,\"valores\":{\"valor\":\"1.8\",\"tol\":\"± 0,2\"}}]},{\"grupoId\":4,\"linhas\":[{\"padrao\":true,\"valores\":{\"espec\":\"≤ 0,2 mm\",\"metodo\":\"Lupa conta-fios\",\"freq\":\"Início e a cada bobina\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 2,0\",\"metodo\":\"Espectrofotômetro\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"Sem arrancamento\",\"metodo\":\"Teste de fita\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 10\",\"metodo\":\"Cromatografia\",\"freq\":\"Por lote\"}}]}]}",
+      "criadoPor": "diego.alves",
+      "criadoEm": "2026-09-19T12:00:00",
+      "alteradoPor": "ana.ribeiro",
+      "alteradoEm": "2026-11-08T11:00:00"
+    },
+    "estrutura": {
+      "codEstrutura": "41035",
+      "descricao": "Biscoito Cream Cracker 200g",
+      "nomeCliente": "Biscoitos Aurora",
+      "tipoProduto": "Monocamada"
+    }
+  },
+  {
+    "id": 13,
+    "protocolo": {
+      "id": 4,
+      "nome": "IMP-04 — Macarrão Parafuso 500g",
+      "codRecurso": "IMP-04",
+      "codAtiv": "10",
+      "corpo": "{\"grupos\":[{\"grupoId\":1,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"226\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"75\",\"tol\":\"± 5\"}},{\"padrao\":true,\"valores\":{\"valor\":\"129\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"115\",\"tol\":\"± 10\"}},{\"padrao\":true,\"valores\":{\"valor\":\"18\",\"tol\":\"± 2\"}},{\"padrao\":true,\"valores\":{\"valor\":\"1.8\",\"tol\":\"± 0,2\"}}]},{\"grupoId\":4,\"linhas\":[{\"padrao\":true,\"valores\":{\"espec\":\"≤ 0,2 mm\",\"metodo\":\"Lupa conta-fios\",\"freq\":\"Início e a cada bobina\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 2,0\",\"metodo\":\"Espectrofotômetro\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"Sem arrancamento\",\"metodo\":\"Teste de fita\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 10\",\"metodo\":\"Cromatografia\",\"freq\":\"Por lote\"}}]}]}",
+      "criadoPor": "diego.alves",
+      "criadoEm": "2026-09-19T12:00:00",
+      "alteradoPor": "ana.ribeiro",
+      "alteradoEm": "2026-11-08T11:00:00"
+    },
+    "estrutura": {
+      "codEstrutura": "41161",
+      "descricao": "Queijo Ralado 50g",
+      "nomeCliente": "Beta Laticínios",
+      "tipoProduto": "Laminado"
+    }
+  },
+  {
+    "id": 14,
+    "protocolo": {
+      "id": 5,
+      "nome": "LAM-01 — Pão de Queijo Congelado 1kg",
+      "codRecurso": "LAM-01",
+      "codAtiv": "20",
+      "corpo": "{\"grupos\":[{\"grupoId\":2,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"Adesivo PU Sem Solvente\",\"tol\":\"—\"}},{\"padrao\":true,\"valores\":{\"valor\":\"2.5\",\"tol\":\"± 0,2\"}},{\"padrao\":true,\"valores\":{\"valor\":\"54\",\"tol\":\"± 3\"}},{\"padrao\":true,\"valores\":{\"valor\":\"3.7\",\"tol\":\"± 0,5\"}},{\"padrao\":true,\"valores\":{\"valor\":\"24\",\"tol\":\"—\"}}]}]}",
+      "criadoPor": "demo",
+      "criadoEm": "2026-10-23T16:00:00",
+      "alteradoPor": null,
+      "alteradoEm": null
+    },
+    "estrutura": {
+      "codEstrutura": "41231",
+      "descricao": "Pão de Queijo Congelado 1kg",
+      "nomeCliente": "Vale Verde Congelados",
+      "tipoProduto": "Laminado"
+    }
+  },
+  {
+    "id": 15,
+    "protocolo": {
+      "id": 5,
+      "nome": "LAM-01 — Pão de Queijo Congelado 1kg",
+      "codRecurso": "LAM-01",
+      "codAtiv": "20",
+      "corpo": "{\"grupos\":[{\"grupoId\":2,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"Adesivo PU Sem Solvente\",\"tol\":\"—\"}},{\"padrao\":true,\"valores\":{\"valor\":\"2.5\",\"tol\":\"± 0,2\"}},{\"padrao\":true,\"valores\":{\"valor\":\"54\",\"tol\":\"± 3\"}},{\"padrao\":true,\"valores\":{\"valor\":\"3.7\",\"tol\":\"± 0,5\"}},{\"padrao\":true,\"valores\":{\"valor\":\"24\",\"tol\":\"—\"}}]}]}",
+      "criadoPor": "demo",
+      "criadoEm": "2026-10-23T16:00:00",
+      "alteradoPor": null,
+      "alteradoEm": null
+    },
+    "estrutura": {
+      "codEstrutura": "41161",
+      "descricao": "Queijo Ralado 50g",
+      "nomeCliente": "Beta Laticínios",
+      "tipoProduto": "Laminado"
+    }
+  },
+  {
+    "id": 16,
+    "protocolo": {
+      "id": 5,
+      "nome": "LAM-01 — Pão de Queijo Congelado 1kg",
+      "codRecurso": "LAM-01",
+      "codAtiv": "20",
+      "corpo": "{\"grupos\":[{\"grupoId\":2,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"Adesivo PU Sem Solvente\",\"tol\":\"—\"}},{\"padrao\":true,\"valores\":{\"valor\":\"2.5\",\"tol\":\"± 0,2\"}},{\"padrao\":true,\"valores\":{\"valor\":\"54\",\"tol\":\"± 3\"}},{\"padrao\":true,\"valores\":{\"valor\":\"3.7\",\"tol\":\"± 0,5\"}},{\"padrao\":true,\"valores\":{\"valor\":\"24\",\"tol\":\"—\"}}]}]}",
+      "criadoPor": "demo",
+      "criadoEm": "2026-10-23T16:00:00",
+      "alteradoPor": null,
+      "alteradoEm": null
+    },
+    "estrutura": {
+      "codEstrutura": "41154",
+      "descricao": "Leite em Pó Integral 400g",
+      "nomeCliente": "Beta Laticínios",
+      "tipoProduto": "Laminado"
+    }
+  },
+  {
+    "id": 17,
+    "protocolo": {
+      "id": 5,
+      "nome": "LAM-01 — Pão de Queijo Congelado 1kg",
+      "codRecurso": "LAM-01",
+      "codAtiv": "20",
+      "corpo": "{\"grupos\":[{\"grupoId\":2,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"Adesivo PU Sem Solvente\",\"tol\":\"—\"}},{\"padrao\":true,\"valores\":{\"valor\":\"2.5\",\"tol\":\"± 0,2\"}},{\"padrao\":true,\"valores\":{\"valor\":\"54\",\"tol\":\"± 3\"}},{\"padrao\":true,\"valores\":{\"valor\":\"3.7\",\"tol\":\"± 0,5\"}},{\"padrao\":true,\"valores\":{\"valor\":\"24\",\"tol\":\"—\"}}]}]}",
+      "criadoPor": "demo",
+      "criadoEm": "2026-10-23T16:00:00",
+      "alteradoPor": null,
+      "alteradoEm": null
+    },
+    "estrutura": {
+      "codEstrutura": "41119",
+      "descricao": "Sabonete Líquido Refil 200ml",
+      "nomeCliente": "Higiene Lume",
+      "tipoProduto": "Laminado"
+    }
+  },
+  {
+    "id": 18,
+    "protocolo": {
+      "id": 6,
+      "nome": "LAM-02 — Sabonete Líquido Refil 200ml",
+      "codRecurso": "LAM-02",
+      "codAtiv": "20",
+      "corpo": "{\"grupos\":[{\"grupoId\":2,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"Adesivo PU Base Solvente\",\"tol\":\"—\"}},{\"padrao\":true,\"valores\":{\"valor\":\"2.2\",\"tol\":\"± 0,2\"}},{\"padrao\":true,\"valores\":{\"valor\":\"46\",\"tol\":\"± 3\"}},{\"padrao\":true,\"valores\":{\"valor\":\"3.7\",\"tol\":\"± 0,5\"}},{\"padrao\":true,\"valores\":{\"valor\":\"72\",\"tol\":\"—\"}}]},{\"grupoId\":4,\"linhas\":[{\"padrao\":true,\"valores\":{\"espec\":\"≤ 0,2 mm\",\"metodo\":\"Lupa conta-fios\",\"freq\":\"Início e a cada bobina\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 2,0\",\"metodo\":\"Espectrofotômetro\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"Sem arrancamento\",\"metodo\":\"Teste de fita\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 10\",\"metodo\":\"Cromatografia\",\"freq\":\"Por lote\"}}]}]}",
+      "criadoPor": "ana.ribeiro",
+      "criadoEm": "2026-10-21T16:00:00",
+      "alteradoPor": null,
+      "alteradoEm": null
+    },
+    "estrutura": {
+      "codEstrutura": "41112",
+      "descricao": "Lenço Umedecido 50un",
+      "nomeCliente": "Higiene Lume",
+      "tipoProduto": "Laminado"
+    }
+  },
+  {
+    "id": 19,
+    "protocolo": {
+      "id": 6,
+      "nome": "LAM-02 — Sabonete Líquido Refil 200ml",
+      "codRecurso": "LAM-02",
+      "codAtiv": "20",
+      "corpo": "{\"grupos\":[{\"grupoId\":2,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"Adesivo PU Base Solvente\",\"tol\":\"—\"}},{\"padrao\":true,\"valores\":{\"valor\":\"2.2\",\"tol\":\"± 0,2\"}},{\"padrao\":true,\"valores\":{\"valor\":\"46\",\"tol\":\"± 3\"}},{\"padrao\":true,\"valores\":{\"valor\":\"3.7\",\"tol\":\"± 0,5\"}},{\"padrao\":true,\"valores\":{\"valor\":\"72\",\"tol\":\"—\"}}]},{\"grupoId\":4,\"linhas\":[{\"padrao\":true,\"valores\":{\"espec\":\"≤ 0,2 mm\",\"metodo\":\"Lupa conta-fios\",\"freq\":\"Início e a cada bobina\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 2,0\",\"metodo\":\"Espectrofotômetro\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"Sem arrancamento\",\"metodo\":\"Teste de fita\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 10\",\"metodo\":\"Cromatografia\",\"freq\":\"Por lote\"}}]}]}",
+      "criadoPor": "ana.ribeiro",
+      "criadoEm": "2026-10-21T16:00:00",
+      "alteradoPor": null,
+      "alteradoEm": null
+    },
+    "estrutura": {
+      "codEstrutura": "41021",
+      "descricao": "Queijo Ralado 50g",
+      "nomeCliente": "Beta Laticínios",
+      "tipoProduto": "Laminado"
+    }
+  },
+  {
+    "id": 20,
+    "protocolo": {
+      "id": 6,
+      "nome": "LAM-02 — Sabonete Líquido Refil 200ml",
+      "codRecurso": "LAM-02",
+      "codAtiv": "20",
+      "corpo": "{\"grupos\":[{\"grupoId\":2,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"Adesivo PU Base Solvente\",\"tol\":\"—\"}},{\"padrao\":true,\"valores\":{\"valor\":\"2.2\",\"tol\":\"± 0,2\"}},{\"padrao\":true,\"valores\":{\"valor\":\"46\",\"tol\":\"± 3\"}},{\"padrao\":true,\"valores\":{\"valor\":\"3.7\",\"tol\":\"± 0,5\"}},{\"padrao\":true,\"valores\":{\"valor\":\"72\",\"tol\":\"—\"}}]},{\"grupoId\":4,\"linhas\":[{\"padrao\":true,\"valores\":{\"espec\":\"≤ 0,2 mm\",\"metodo\":\"Lupa conta-fios\",\"freq\":\"Início e a cada bobina\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 2,0\",\"metodo\":\"Espectrofotômetro\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"Sem arrancamento\",\"metodo\":\"Teste de fita\",\"freq\":\"Início de cada OP\"}},{\"padrao\":true,\"valores\":{\"espec\":\"≤ 10\",\"metodo\":\"Cromatografia\",\"freq\":\"Por lote\"}}]}]}",
+      "criadoPor": "ana.ribeiro",
+      "criadoEm": "2026-10-21T16:00:00",
+      "alteradoPor": null,
+      "alteradoEm": null
+    },
+    "estrutura": {
+      "codEstrutura": "41007",
+      "descricao": "Café Tradicional 250g",
+      "nomeCliente": "Café Serra Azul",
+      "tipoProduto": "Laminado"
+    }
+  },
+  {
+    "id": 21,
+    "protocolo": {
+      "id": 7,
+      "nome": "REB-01 — Macarrão Parafuso 500g",
+      "codRecurso": "REB-01",
+      "codAtiv": "30",
+      "corpo": "{\"grupos\":[{\"grupoId\":3,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"310\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"400\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"6\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"0\",\"obs\":\"Sinalizar com fita vermelha\"}},{\"padrao\":true,\"valores\":{\"valor\":\"Posição 2\",\"obs\":\"Conforme desenho do cliente\"}}]}]}",
+      "criadoPor": "carla.mendes",
+      "criadoEm": "2026-10-06T10:00:00",
+      "alteradoPor": "demo",
+      "alteradoEm": "2026-11-13T12:00:00"
+    },
+    "estrutura": {
+      "codEstrutura": "41056",
+      "descricao": "Ração Cães Adultos 1kg",
+      "nomeCliente": "Pet Feliz Rações",
+      "tipoProduto": "Laminado"
+    }
+  },
+  {
+    "id": 22,
+    "protocolo": {
+      "id": 7,
+      "nome": "REB-01 — Macarrão Parafuso 500g",
+      "codRecurso": "REB-01",
+      "codAtiv": "30",
+      "corpo": "{\"grupos\":[{\"grupoId\":3,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"310\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"400\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"6\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"0\",\"obs\":\"Sinalizar com fita vermelha\"}},{\"padrao\":true,\"valores\":{\"valor\":\"Posição 2\",\"obs\":\"Conforme desenho do cliente\"}}]}]}",
+      "criadoPor": "carla.mendes",
+      "criadoEm": "2026-10-06T10:00:00",
+      "alteradoPor": "demo",
+      "alteradoEm": "2026-11-13T12:00:00"
+    },
+    "estrutura": {
+      "codEstrutura": "41035",
+      "descricao": "Biscoito Cream Cracker 200g",
+      "nomeCliente": "Biscoitos Aurora",
+      "tipoProduto": "Monocamada"
+    }
+  },
+  {
+    "id": 23,
+    "protocolo": {
+      "id": 7,
+      "nome": "REB-01 — Macarrão Parafuso 500g",
+      "codRecurso": "REB-01",
+      "codAtiv": "30",
+      "corpo": "{\"grupos\":[{\"grupoId\":3,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"310\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"400\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"6\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"0\",\"obs\":\"Sinalizar com fita vermelha\"}},{\"padrao\":true,\"valores\":{\"valor\":\"Posição 2\",\"obs\":\"Conforme desenho do cliente\"}}]}]}",
+      "criadoPor": "carla.mendes",
+      "criadoEm": "2026-10-06T10:00:00",
+      "alteradoPor": "demo",
+      "alteradoEm": "2026-11-13T12:00:00"
+    },
+    "estrutura": {
+      "codEstrutura": "41112",
+      "descricao": "Lenço Umedecido 50un",
+      "nomeCliente": "Higiene Lume",
+      "tipoProduto": "Laminado"
+    }
+  },
+  {
+    "id": 24,
+    "protocolo": {
+      "id": 7,
+      "nome": "REB-01 — Macarrão Parafuso 500g",
+      "codRecurso": "REB-01",
+      "codAtiv": "30",
+      "corpo": "{\"grupos\":[{\"grupoId\":3,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"310\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"400\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"6\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"0\",\"obs\":\"Sinalizar com fita vermelha\"}},{\"padrao\":true,\"valores\":{\"valor\":\"Posição 2\",\"obs\":\"Conforme desenho do cliente\"}}]}]}",
+      "criadoPor": "carla.mendes",
+      "criadoEm": "2026-10-06T10:00:00",
+      "alteradoPor": "demo",
+      "alteradoEm": "2026-11-13T12:00:00"
+    },
+    "estrutura": {
+      "codEstrutura": "41028",
+      "descricao": "Biscoito Recheado Chocolate 140g",
+      "nomeCliente": "Biscoitos Aurora",
+      "tipoProduto": "Monocamada"
+    }
+  },
+  {
+    "id": 25,
+    "protocolo": {
+      "id": 8,
+      "nome": "REB-02 — Biscoito Recheado Chocolate 140g",
+      "codRecurso": "REB-02",
+      "codAtiv": "30",
+      "corpo": "{\"grupos\":[{\"grupoId\":3,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"490\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"400\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"6\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"1\",\"obs\":\"Sinalizar com fita vermelha\"}},{\"padrao\":true,\"valores\":{\"valor\":\"Posição 4\",\"obs\":\"Conforme desenho do cliente\"}},{\"label\":\"Etiqueta de identificação\",\"valores\":{\"valor\":\"Lado externo\",\"obs\":\"Modelo do cliente\"}}]}]}",
+      "criadoPor": "diego.alves",
+      "criadoEm": "2026-10-11T08:00:00",
+      "alteradoPor": null,
+      "alteradoEm": null
+    },
+    "estrutura": {
+      "codEstrutura": "41112",
+      "descricao": "Lenço Umedecido 50un",
+      "nomeCliente": "Higiene Lume",
+      "tipoProduto": "Laminado"
+    }
+  },
+  {
+    "id": 26,
+    "protocolo": {
+      "id": 8,
+      "nome": "REB-02 — Biscoito Recheado Chocolate 140g",
+      "codRecurso": "REB-02",
+      "codAtiv": "30",
+      "corpo": "{\"grupos\":[{\"grupoId\":3,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"490\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"400\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"6\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"1\",\"obs\":\"Sinalizar com fita vermelha\"}},{\"padrao\":true,\"valores\":{\"valor\":\"Posição 4\",\"obs\":\"Conforme desenho do cliente\"}},{\"label\":\"Etiqueta de identificação\",\"valores\":{\"valor\":\"Lado externo\",\"obs\":\"Modelo do cliente\"}}]}]}",
+      "criadoPor": "diego.alves",
+      "criadoEm": "2026-10-11T08:00:00",
+      "alteradoPor": null,
+      "alteradoEm": null
+    },
+    "estrutura": {
+      "codEstrutura": "41245",
+      "descricao": "Macarrão Parafuso 500g",
+      "nomeCliente": "Massas Nonna",
+      "tipoProduto": "Monocamada"
+    }
+  },
+  {
+    "id": 27,
+    "protocolo": {
+      "id": 8,
+      "nome": "REB-02 — Biscoito Recheado Chocolate 140g",
+      "codRecurso": "REB-02",
+      "codAtiv": "30",
+      "corpo": "{\"grupos\":[{\"grupoId\":3,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"490\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"400\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"6\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"1\",\"obs\":\"Sinalizar com fita vermelha\"}},{\"padrao\":true,\"valores\":{\"valor\":\"Posição 4\",\"obs\":\"Conforme desenho do cliente\"}},{\"label\":\"Etiqueta de identificação\",\"valores\":{\"valor\":\"Lado externo\",\"obs\":\"Modelo do cliente\"}}]}]}",
+      "criadoPor": "diego.alves",
+      "criadoEm": "2026-10-11T08:00:00",
+      "alteradoPor": null,
+      "alteradoEm": null
+    },
+    "estrutura": {
+      "codEstrutura": "41154",
+      "descricao": "Leite em Pó Integral 400g",
+      "nomeCliente": "Beta Laticínios",
+      "tipoProduto": "Laminado"
+    }
+  },
+  {
+    "id": 28,
+    "protocolo": {
+      "id": 8,
+      "nome": "REB-02 — Biscoito Recheado Chocolate 140g",
+      "codRecurso": "REB-02",
+      "codAtiv": "30",
+      "corpo": "{\"grupos\":[{\"grupoId\":3,\"linhas\":[{\"padrao\":true,\"valores\":{\"valor\":\"490\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"400\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"6\",\"obs\":\"\"}},{\"padrao\":true,\"valores\":{\"valor\":\"1\",\"obs\":\"Sinalizar com fita vermelha\"}},{\"padrao\":true,\"valores\":{\"valor\":\"Posição 4\",\"obs\":\"Conforme desenho do cliente\"}},{\"label\":\"Etiqueta de identificação\",\"valores\":{\"valor\":\"Lado externo\",\"obs\":\"Modelo do cliente\"}}]}]}",
+      "criadoPor": "diego.alves",
+      "criadoEm": "2026-10-11T08:00:00",
+      "alteradoPor": null,
+      "alteradoEm": null
+    },
+    "estrutura": {
+      "codEstrutura": "41238",
+      "descricao": "Macarrão Espaguete 500g",
+      "nomeCliente": "Massas Nonna",
+      "tipoProduto": "Monocamada"
+    }
+  }
+]

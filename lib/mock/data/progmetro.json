@@ -1,0 +1,1451 @@
+[
+  {
+    "id": 1,
+    "CodRecurso": "REB-03",
+    "DtIniPlan": "2026-11-26T08:00:00",
+    "QTD_SALDO": 35000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 2,
+    "CodRecurso": "IMP-04",
+    "DtIniPlan": "2026-11-27T15:00:00",
+    "QTD_SALDO": 21500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 3,
+    "CodRecurso": "REB-01",
+    "DtIniPlan": "2026-11-28T09:00:00",
+    "QTD_SALDO": 21500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 4,
+    "CodRecurso": "IMP-01",
+    "DtIniPlan": "2026-11-27T16:30:00",
+    "QTD_SALDO": 15000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 5,
+    "CodRecurso": "REB-02",
+    "DtIniPlan": "2026-11-28T22:30:00",
+    "QTD_SALDO": 15000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 6,
+    "CodRecurso": "IMP-03",
+    "DtIniPlan": "2026-11-27T17:30:00",
+    "QTD_SALDO": 44500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 7,
+    "CodRecurso": "REB-03",
+    "DtIniPlan": "2026-11-29T01:30:00",
+    "QTD_SALDO": 44500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 8,
+    "CodRecurso": "IMP-02",
+    "DtIniPlan": "2026-11-29T20:00:00",
+    "QTD_SALDO": 19000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 9,
+    "CodRecurso": "REB-02",
+    "DtIniPlan": "2026-11-30T11:30:00",
+    "QTD_SALDO": 19000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 10,
+    "CodRecurso": "IMP-04",
+    "DtIniPlan": "2026-12-05T01:30:00",
+    "QTD_SALDO": 39000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 11,
+    "CodRecurso": "LAM-02",
+    "DtIniPlan": "2026-12-05T21:30:00",
+    "QTD_SALDO": 39000,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 12,
+    "CodRecurso": "REB-03",
+    "DtIniPlan": "2026-12-07T08:30:00",
+    "QTD_SALDO": 39000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 13,
+    "CodRecurso": "IMP-03",
+    "DtIniPlan": "2026-12-09T23:30:00",
+    "QTD_SALDO": 56000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 14,
+    "CodRecurso": "LAM-01",
+    "DtIniPlan": "2026-12-11T03:00:00",
+    "QTD_SALDO": 56000,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 15,
+    "CodRecurso": "REB-01",
+    "DtIniPlan": "2026-12-11T22:00:00",
+    "QTD_SALDO": 56000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 16,
+    "CodRecurso": "IMP-01",
+    "DtIniPlan": "2026-12-12T18:30:00",
+    "QTD_SALDO": 43000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 17,
+    "CodRecurso": "LAM-03",
+    "DtIniPlan": "2026-12-14T02:30:00",
+    "QTD_SALDO": 43000,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 18,
+    "CodRecurso": "REB-02",
+    "DtIniPlan": "2026-12-14T13:00:00",
+    "QTD_SALDO": 43000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 19,
+    "CodRecurso": "IMP-02",
+    "DtIniPlan": "2026-12-12T20:30:00",
+    "QTD_SALDO": 21500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 20,
+    "CodRecurso": "LAM-02",
+    "DtIniPlan": "2026-12-13T14:30:00",
+    "QTD_SALDO": 21500,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 21,
+    "CodRecurso": "REB-03",
+    "DtIniPlan": "2026-12-14T23:00:00",
+    "QTD_SALDO": 21500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 22,
+    "CodRecurso": "IMP-04",
+    "DtIniPlan": "2026-12-14T06:00:00",
+    "QTD_SALDO": 55000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 23,
+    "CodRecurso": "REB-01",
+    "DtIniPlan": "2026-12-15T07:30:00",
+    "QTD_SALDO": 55000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 24,
+    "CodRecurso": "IMP-03",
+    "DtIniPlan": "2026-12-14T22:00:00",
+    "QTD_SALDO": 49000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 25,
+    "CodRecurso": "LAM-01",
+    "DtIniPlan": "2026-12-15T15:00:00",
+    "QTD_SALDO": 49000,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 26,
+    "CodRecurso": "REB-03",
+    "DtIniPlan": "2026-12-16T21:30:00",
+    "QTD_SALDO": 49000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 27,
+    "CodRecurso": "IMP-01",
+    "DtIniPlan": "2026-12-17T19:30:00",
+    "QTD_SALDO": 11000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 28,
+    "CodRecurso": "REB-02",
+    "DtIniPlan": "2026-12-18T22:30:00",
+    "QTD_SALDO": 11000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 29,
+    "CodRecurso": "IMP-02",
+    "DtIniPlan": "2026-12-18T03:30:00",
+    "QTD_SALDO": 17500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 30,
+    "CodRecurso": "REB-01",
+    "DtIniPlan": "2026-12-18T22:00:00",
+    "QTD_SALDO": 17500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 31,
+    "CodRecurso": "IMP-04",
+    "DtIniPlan": "2026-12-21T02:00:00",
+    "QTD_SALDO": 38000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 32,
+    "CodRecurso": "REB-01",
+    "DtIniPlan": "2026-12-22T09:00:00",
+    "QTD_SALDO": 38000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 33,
+    "CodRecurso": "IMP-03",
+    "DtIniPlan": "2026-12-21T10:00:00",
+    "QTD_SALDO": 12000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 34,
+    "CodRecurso": "REB-03",
+    "DtIniPlan": "2026-12-22T04:30:00",
+    "QTD_SALDO": 12000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 35,
+    "CodRecurso": "IMP-02",
+    "DtIniPlan": "2026-12-21T10:30:00",
+    "QTD_SALDO": 34000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 36,
+    "CodRecurso": "REB-02",
+    "DtIniPlan": "2026-12-27T10:00:00",
+    "QTD_SALDO": 34000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 37,
+    "CodRecurso": "IMP-01",
+    "DtIniPlan": "2026-12-24T20:30:00",
+    "QTD_SALDO": 56500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 38,
+    "CodRecurso": "REB-03",
+    "DtIniPlan": "2026-12-29T12:00:00",
+    "QTD_SALDO": 56500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 39,
+    "CodRecurso": "IMP-04",
+    "DtIniPlan": "2026-12-28T08:00:00",
+    "QTD_SALDO": 35000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 40,
+    "CodRecurso": "REB-01",
+    "DtIniPlan": "2026-12-30T06:00:00",
+    "QTD_SALDO": 35000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 41,
+    "CodRecurso": "IMP-03",
+    "DtIniPlan": "2026-12-29T04:30:00",
+    "QTD_SALDO": 48500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 42,
+    "CodRecurso": "LAM-02",
+    "DtIniPlan": "2026-12-30T01:30:00",
+    "QTD_SALDO": 48500,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 43,
+    "CodRecurso": "REB-02",
+    "DtIniPlan": "2027-01-03T09:00:00",
+    "QTD_SALDO": 48500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 44,
+    "CodRecurso": "IMP-02",
+    "DtIniPlan": "2027-01-07T09:00:00",
+    "QTD_SALDO": 18500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 45,
+    "CodRecurso": "LAM-03",
+    "DtIniPlan": "2027-01-07T18:30:00",
+    "QTD_SALDO": 18500,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 46,
+    "CodRecurso": "REB-02",
+    "DtIniPlan": "2027-01-09T02:30:00",
+    "QTD_SALDO": 18500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 47,
+    "CodRecurso": "IMP-01",
+    "DtIniPlan": "2027-01-07T18:30:00",
+    "QTD_SALDO": 23000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 48,
+    "CodRecurso": "LAM-01",
+    "DtIniPlan": "2027-01-09T04:00:00",
+    "QTD_SALDO": 23000,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 49,
+    "CodRecurso": "REB-03",
+    "DtIniPlan": "2027-01-10T09:30:00",
+    "QTD_SALDO": 23000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 50,
+    "CodRecurso": "IMP-03",
+    "DtIniPlan": "2027-01-10T23:00:00",
+    "QTD_SALDO": 52000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 51,
+    "CodRecurso": "REB-01",
+    "DtIniPlan": "2027-01-11T11:30:00",
+    "QTD_SALDO": 52000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 52,
+    "CodRecurso": "IMP-04",
+    "DtIniPlan": "2027-01-12T06:00:00",
+    "QTD_SALDO": 58500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 53,
+    "CodRecurso": "LAM-02",
+    "DtIniPlan": "2027-01-12T18:00:00",
+    "QTD_SALDO": 58500,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 54,
+    "CodRecurso": "REB-02",
+    "DtIniPlan": "2027-01-13T13:30:00",
+    "QTD_SALDO": 58500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 55,
+    "CodRecurso": "IMP-02",
+    "DtIniPlan": "2027-01-12T08:00:00",
+    "QTD_SALDO": 59000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 56,
+    "CodRecurso": "REB-01",
+    "DtIniPlan": "2027-01-15T15:00:00",
+    "QTD_SALDO": 59000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 57,
+    "CodRecurso": "IMP-01",
+    "DtIniPlan": "2027-01-15T00:00:00",
+    "QTD_SALDO": 51500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 58,
+    "CodRecurso": "REB-03",
+    "DtIniPlan": "2027-01-15T21:30:00",
+    "QTD_SALDO": 51500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 59,
+    "CodRecurso": "IMP-04",
+    "DtIniPlan": "2027-01-15T06:00:00",
+    "QTD_SALDO": 29500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 60,
+    "CodRecurso": "LAM-03",
+    "DtIniPlan": "2027-01-16T13:00:00",
+    "QTD_SALDO": 29500,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 61,
+    "CodRecurso": "REB-03",
+    "DtIniPlan": "2027-01-20T13:30:00",
+    "QTD_SALDO": 29500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 62,
+    "CodRecurso": "IMP-04",
+    "DtIniPlan": "2027-01-18T08:00:00",
+    "QTD_SALDO": 49000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 63,
+    "CodRecurso": "LAM-01",
+    "DtIniPlan": "2027-01-19T08:00:00",
+    "QTD_SALDO": 49000,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 64,
+    "CodRecurso": "REB-02",
+    "DtIniPlan": "2027-01-20T18:30:00",
+    "QTD_SALDO": 49000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 65,
+    "CodRecurso": "IMP-02",
+    "DtIniPlan": "2027-01-19T10:00:00",
+    "QTD_SALDO": 25000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 66,
+    "CodRecurso": "REB-01",
+    "DtIniPlan": "2027-01-23T19:30:00",
+    "QTD_SALDO": 25000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 67,
+    "CodRecurso": "IMP-03",
+    "DtIniPlan": "2027-01-19T12:30:00",
+    "QTD_SALDO": 40500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 68,
+    "CodRecurso": "REB-02",
+    "DtIniPlan": "2027-01-24T01:00:00",
+    "QTD_SALDO": 40500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 69,
+    "CodRecurso": "IMP-01",
+    "DtIniPlan": "2027-01-22T22:00:00",
+    "QTD_SALDO": 41500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 70,
+    "CodRecurso": "LAM-03",
+    "DtIniPlan": "2027-01-23T16:00:00",
+    "QTD_SALDO": 41500,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 71,
+    "CodRecurso": "REB-03",
+    "DtIniPlan": "2027-01-29T17:30:00",
+    "QTD_SALDO": 41500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 72,
+    "CodRecurso": "IMP-01",
+    "DtIniPlan": "2027-01-24T07:00:00",
+    "QTD_SALDO": 43500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 73,
+    "CodRecurso": "REB-01",
+    "DtIniPlan": "2027-01-29T21:30:00",
+    "QTD_SALDO": 43500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 74,
+    "CodRecurso": "IMP-04",
+    "DtIniPlan": "2027-01-25T12:00:00",
+    "QTD_SALDO": 56000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 75,
+    "CodRecurso": "LAM-02",
+    "DtIniPlan": "2027-01-26T23:00:00",
+    "QTD_SALDO": 56000,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 76,
+    "CodRecurso": "REB-01",
+    "DtIniPlan": "2027-01-31T12:30:00",
+    "QTD_SALDO": 56000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 77,
+    "CodRecurso": "IMP-03",
+    "DtIniPlan": "2027-01-25T04:00:00",
+    "QTD_SALDO": 42500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 78,
+    "CodRecurso": "LAM-01",
+    "DtIniPlan": "2027-01-25T14:00:00",
+    "QTD_SALDO": 42500,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 79,
+    "CodRecurso": "REB-02",
+    "DtIniPlan": "2027-02-01T19:00:00",
+    "QTD_SALDO": 42500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 80,
+    "CodRecurso": "IMP-02",
+    "DtIniPlan": "2027-01-25T03:00:00",
+    "QTD_SALDO": 47500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 81,
+    "CodRecurso": "LAM-02",
+    "DtIniPlan": "2027-01-31T21:30:00",
+    "QTD_SALDO": 47500,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 82,
+    "CodRecurso": "REB-03",
+    "DtIniPlan": "2027-02-03T09:00:00",
+    "QTD_SALDO": 47500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 83,
+    "CodRecurso": "IMP-01",
+    "DtIniPlan": "2027-01-27T02:00:00",
+    "QTD_SALDO": 56000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 84,
+    "CodRecurso": "REB-02",
+    "DtIniPlan": "2027-02-06T03:00:00",
+    "QTD_SALDO": 56000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 85,
+    "CodRecurso": "IMP-02",
+    "DtIniPlan": "2027-01-29T22:00:00",
+    "QTD_SALDO": 58000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 86,
+    "CodRecurso": "LAM-03",
+    "DtIniPlan": "2027-01-31T15:30:00",
+    "QTD_SALDO": 58000,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 87,
+    "CodRecurso": "REB-03",
+    "DtIniPlan": "2027-02-05T12:00:00",
+    "QTD_SALDO": 58000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 88,
+    "CodRecurso": "IMP-04",
+    "DtIniPlan": "2027-01-28T20:00:00",
+    "QTD_SALDO": 52000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 89,
+    "CodRecurso": "REB-02",
+    "DtIniPlan": "2027-02-08T16:00:00",
+    "QTD_SALDO": 52000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 90,
+    "CodRecurso": "IMP-03",
+    "DtIniPlan": "2027-01-29T14:00:00",
+    "QTD_SALDO": 18500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 91,
+    "CodRecurso": "LAM-01",
+    "DtIniPlan": "2027-02-02T05:00:00",
+    "QTD_SALDO": 18500,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 92,
+    "CodRecurso": "REB-03",
+    "DtIniPlan": "2027-02-08T15:30:00",
+    "QTD_SALDO": 18500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 93,
+    "CodRecurso": "IMP-04",
+    "DtIniPlan": "2027-01-31T21:30:00",
+    "QTD_SALDO": 12500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 94,
+    "CodRecurso": "LAM-03",
+    "DtIniPlan": "2027-02-01T22:00:00",
+    "QTD_SALDO": 12500,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 95,
+    "CodRecurso": "REB-01",
+    "DtIniPlan": "2027-02-07T17:00:00",
+    "QTD_SALDO": 12500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 96,
+    "CodRecurso": "IMP-01",
+    "DtIniPlan": "2027-02-01T03:00:00",
+    "QTD_SALDO": 44000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 97,
+    "CodRecurso": "REB-02",
+    "DtIniPlan": "2027-02-12T23:30:00",
+    "QTD_SALDO": 44000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 98,
+    "CodRecurso": "IMP-04",
+    "DtIniPlan": "2027-02-02T11:00:00",
+    "QTD_SALDO": 20500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 99,
+    "CodRecurso": "REB-01",
+    "DtIniPlan": "2027-02-12T21:30:00",
+    "QTD_SALDO": 20500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 100,
+    "CodRecurso": "IMP-03",
+    "DtIniPlan": "2027-02-04T14:00:00",
+    "QTD_SALDO": 38000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 101,
+    "CodRecurso": "LAM-01",
+    "DtIniPlan": "2027-02-05T21:30:00",
+    "QTD_SALDO": 38000,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 102,
+    "CodRecurso": "REB-03",
+    "DtIniPlan": "2027-02-17T14:30:00",
+    "QTD_SALDO": 38000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 103,
+    "CodRecurso": "IMP-02",
+    "DtIniPlan": "2027-02-06T13:00:00",
+    "QTD_SALDO": 12000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 104,
+    "CodRecurso": "REB-01",
+    "DtIniPlan": "2027-02-17T02:30:00",
+    "QTD_SALDO": 12000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 105,
+    "CodRecurso": "IMP-01",
+    "DtIniPlan": "2027-02-05T09:30:00",
+    "QTD_SALDO": 9500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 106,
+    "CodRecurso": "LAM-03",
+    "DtIniPlan": "2027-02-09T07:30:00",
+    "QTD_SALDO": 9500,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 107,
+    "CodRecurso": "REB-01",
+    "DtIniPlan": "2027-02-18T09:00:00",
+    "QTD_SALDO": 9500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 108,
+    "CodRecurso": "IMP-03",
+    "DtIniPlan": "2027-02-05T23:30:00",
+    "QTD_SALDO": 19000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 109,
+    "CodRecurso": "LAM-02",
+    "DtIniPlan": "2027-02-08T11:30:00",
+    "QTD_SALDO": 19000,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 110,
+    "CodRecurso": "REB-02",
+    "DtIniPlan": "2027-02-20T10:00:00",
+    "QTD_SALDO": 19000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 111,
+    "CodRecurso": "IMP-04",
+    "DtIniPlan": "2027-02-08T06:00:00",
+    "QTD_SALDO": 9000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 112,
+    "CodRecurso": "REB-03",
+    "DtIniPlan": "2027-02-25T00:00:00",
+    "QTD_SALDO": 9000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 113,
+    "CodRecurso": "IMP-01",
+    "DtIniPlan": "2027-02-11T01:30:00",
+    "QTD_SALDO": 16000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 114,
+    "CodRecurso": "LAM-01",
+    "DtIniPlan": "2027-02-11T11:30:00",
+    "QTD_SALDO": 16000,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 115,
+    "CodRecurso": "REB-01",
+    "DtIniPlan": "2027-02-24T14:30:00",
+    "QTD_SALDO": 16000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 116,
+    "CodRecurso": "IMP-03",
+    "DtIniPlan": "2027-02-11T19:30:00",
+    "QTD_SALDO": 14000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 117,
+    "CodRecurso": "LAM-02",
+    "DtIniPlan": "2027-02-13T07:00:00",
+    "QTD_SALDO": 14000,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 118,
+    "CodRecurso": "REB-03",
+    "DtIniPlan": "2027-02-26T08:30:00",
+    "QTD_SALDO": 14000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 119,
+    "CodRecurso": "IMP-03",
+    "DtIniPlan": "2027-02-13T05:30:00",
+    "QTD_SALDO": 55000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 120,
+    "CodRecurso": "REB-01",
+    "DtIniPlan": "2027-02-27T05:00:00",
+    "QTD_SALDO": 55000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 121,
+    "CodRecurso": "IMP-02",
+    "DtIniPlan": "2027-02-14T02:00:00",
+    "QTD_SALDO": 59000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 122,
+    "CodRecurso": "LAM-02",
+    "DtIniPlan": "2027-02-15T19:00:00",
+    "QTD_SALDO": 59000,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 123,
+    "CodRecurso": "REB-02",
+    "DtIniPlan": "2027-02-27T09:00:00",
+    "QTD_SALDO": 59000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 124,
+    "CodRecurso": "IMP-04",
+    "DtIniPlan": "2027-02-16T06:00:00",
+    "QTD_SALDO": 32000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 125,
+    "CodRecurso": "REB-03",
+    "DtIniPlan": "2027-02-27T12:00:00",
+    "QTD_SALDO": 32000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 126,
+    "CodRecurso": "IMP-01",
+    "DtIniPlan": "2027-02-18T14:30:00",
+    "QTD_SALDO": 22500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 127,
+    "CodRecurso": "REB-02",
+    "DtIniPlan": "2027-03-01T00:00:00",
+    "QTD_SALDO": 22500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 128,
+    "CodRecurso": "IMP-03",
+    "DtIniPlan": "2027-02-18T17:30:00",
+    "QTD_SALDO": 23500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 129,
+    "CodRecurso": "REB-03",
+    "DtIniPlan": "2027-03-01T15:30:00",
+    "QTD_SALDO": 23500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 130,
+    "CodRecurso": "IMP-02",
+    "DtIniPlan": "2027-02-20T08:00:00",
+    "QTD_SALDO": 40500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 131,
+    "CodRecurso": "REB-02",
+    "DtIniPlan": "2027-03-05T07:00:00",
+    "QTD_SALDO": 40500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 132,
+    "CodRecurso": "IMP-04",
+    "DtIniPlan": "2027-02-22T00:30:00",
+    "QTD_SALDO": 13500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 133,
+    "CodRecurso": "REB-02",
+    "DtIniPlan": "2027-03-07T23:00:00",
+    "QTD_SALDO": 13500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 134,
+    "CodRecurso": "IMP-01",
+    "DtIniPlan": "2027-02-22T00:00:00",
+    "QTD_SALDO": 58500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 135,
+    "CodRecurso": "LAM-03",
+    "DtIniPlan": "2027-02-23T08:30:00",
+    "QTD_SALDO": 58500,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 136,
+    "CodRecurso": "REB-01",
+    "DtIniPlan": "2027-03-06T18:30:00",
+    "QTD_SALDO": 58500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 137,
+    "CodRecurso": "IMP-03",
+    "DtIniPlan": "2027-02-23T23:00:00",
+    "QTD_SALDO": 52500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 138,
+    "CodRecurso": "LAM-02",
+    "DtIniPlan": "2027-02-24T09:30:00",
+    "QTD_SALDO": 52500,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 139,
+    "CodRecurso": "REB-03",
+    "DtIniPlan": "2027-03-10T11:30:00",
+    "QTD_SALDO": 52500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 140,
+    "CodRecurso": "IMP-01",
+    "DtIniPlan": "2027-02-26T00:30:00",
+    "QTD_SALDO": 28500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 141,
+    "CodRecurso": "REB-01",
+    "DtIniPlan": "2027-03-12T21:00:00",
+    "QTD_SALDO": 28500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 142,
+    "CodRecurso": "IMP-02",
+    "DtIniPlan": "2027-02-26T15:30:00",
+    "QTD_SALDO": 15000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 143,
+    "CodRecurso": "LAM-01",
+    "DtIniPlan": "2027-02-27T23:00:00",
+    "QTD_SALDO": 15000,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 144,
+    "CodRecurso": "REB-02",
+    "DtIniPlan": "2027-03-12T15:30:00",
+    "QTD_SALDO": 15000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 145,
+    "CodRecurso": "IMP-01",
+    "DtIniPlan": "2027-03-01T02:00:00",
+    "QTD_SALDO": 39500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 146,
+    "CodRecurso": "LAM-02",
+    "DtIniPlan": "2027-03-03T03:30:00",
+    "QTD_SALDO": 39500,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 147,
+    "CodRecurso": "REB-03",
+    "DtIniPlan": "2027-03-17T01:30:00",
+    "QTD_SALDO": 39500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 148,
+    "CodRecurso": "IMP-04",
+    "DtIniPlan": "2027-03-05T20:00:00",
+    "QTD_SALDO": 15000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 149,
+    "CodRecurso": "LAM-03",
+    "DtIniPlan": "2027-03-06T21:30:00",
+    "QTD_SALDO": 15000,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 150,
+    "CodRecurso": "REB-01",
+    "DtIniPlan": "2027-03-19T12:30:00",
+    "QTD_SALDO": 15000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 151,
+    "CodRecurso": "IMP-03",
+    "DtIniPlan": "2027-03-06T06:00:00",
+    "QTD_SALDO": 32000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 152,
+    "CodRecurso": "LAM-01",
+    "DtIniPlan": "2027-03-07T15:00:00",
+    "QTD_SALDO": 32000,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 153,
+    "CodRecurso": "REB-02",
+    "DtIniPlan": "2027-03-19T08:30:00",
+    "QTD_SALDO": 32000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 154,
+    "CodRecurso": "IMP-01",
+    "DtIniPlan": "2027-03-09T02:30:00",
+    "QTD_SALDO": 12500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 155,
+    "CodRecurso": "REB-02",
+    "DtIniPlan": "2027-03-22T08:00:00",
+    "QTD_SALDO": 12500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 156,
+    "CodRecurso": "IMP-02",
+    "DtIniPlan": "2027-03-09T04:30:00",
+    "QTD_SALDO": 54500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 157,
+    "CodRecurso": "LAM-02",
+    "DtIniPlan": "2027-03-09T19:00:00",
+    "QTD_SALDO": 54500,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 158,
+    "CodRecurso": "REB-03",
+    "DtIniPlan": "2027-03-23T15:00:00",
+    "QTD_SALDO": 54500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 159,
+    "CodRecurso": "IMP-04",
+    "DtIniPlan": "2027-03-09T17:30:00",
+    "QTD_SALDO": 56500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 160,
+    "CodRecurso": "REB-02",
+    "DtIniPlan": "2027-03-23T14:30:00",
+    "QTD_SALDO": 56500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 161,
+    "CodRecurso": "IMP-03",
+    "DtIniPlan": "2027-03-11T14:00:00",
+    "QTD_SALDO": 17500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 162,
+    "CodRecurso": "REB-01",
+    "DtIniPlan": "2027-03-26T08:00:00",
+    "QTD_SALDO": 17500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 163,
+    "CodRecurso": "IMP-01",
+    "DtIniPlan": "2027-03-12T18:30:00",
+    "QTD_SALDO": 22500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 164,
+    "CodRecurso": "REB-03",
+    "DtIniPlan": "2027-03-27T14:30:00",
+    "QTD_SALDO": 22500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 165,
+    "CodRecurso": "IMP-04",
+    "DtIniPlan": "2027-03-16T05:30:00",
+    "QTD_SALDO": 30500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 166,
+    "CodRecurso": "LAM-03",
+    "DtIniPlan": "2027-03-17T02:30:00",
+    "QTD_SALDO": 30500,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 167,
+    "CodRecurso": "REB-03",
+    "DtIniPlan": "2027-03-29T15:30:00",
+    "QTD_SALDO": 30500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 168,
+    "CodRecurso": "IMP-03",
+    "DtIniPlan": "2027-03-14T18:00:00",
+    "QTD_SALDO": 41000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 169,
+    "CodRecurso": "REB-02",
+    "DtIniPlan": "2027-03-29T06:30:00",
+    "QTD_SALDO": 41000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 170,
+    "CodRecurso": "IMP-02",
+    "DtIniPlan": "2027-03-17T08:30:00",
+    "QTD_SALDO": 42000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 171,
+    "CodRecurso": "LAM-02",
+    "DtIniPlan": "2027-03-18T16:00:00",
+    "QTD_SALDO": 42000,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 172,
+    "CodRecurso": "REB-01",
+    "DtIniPlan": "2027-03-31T06:00:00",
+    "QTD_SALDO": 42000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 173,
+    "CodRecurso": "IMP-03",
+    "DtIniPlan": "2027-03-20T02:30:00",
+    "QTD_SALDO": 47500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 174,
+    "CodRecurso": "REB-02",
+    "DtIniPlan": "2027-04-01T22:30:00",
+    "QTD_SALDO": 47500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 175,
+    "CodRecurso": "IMP-01",
+    "DtIniPlan": "2027-03-20T10:30:00",
+    "QTD_SALDO": 30000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 176,
+    "CodRecurso": "LAM-01",
+    "DtIniPlan": "2027-03-21T18:30:00",
+    "QTD_SALDO": 30000,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 177,
+    "CodRecurso": "REB-01",
+    "DtIniPlan": "2027-04-07T07:00:00",
+    "QTD_SALDO": 30000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 178,
+    "CodRecurso": "IMP-02",
+    "DtIniPlan": "2027-03-23T13:00:00",
+    "QTD_SALDO": 42500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 179,
+    "CodRecurso": "REB-03",
+    "DtIniPlan": "2027-04-07T12:00:00",
+    "QTD_SALDO": 42500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 180,
+    "CodRecurso": "IMP-03",
+    "DtIniPlan": "2027-03-26T13:00:00",
+    "QTD_SALDO": 58500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 181,
+    "CodRecurso": "LAM-03",
+    "DtIniPlan": "2027-03-27T04:00:00",
+    "QTD_SALDO": 58500,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 182,
+    "CodRecurso": "REB-02",
+    "DtIniPlan": "2027-04-09T00:00:00",
+    "QTD_SALDO": 58500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 183,
+    "CodRecurso": "IMP-04",
+    "DtIniPlan": "2027-03-27T06:30:00",
+    "QTD_SALDO": 57000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 184,
+    "CodRecurso": "REB-03",
+    "DtIniPlan": "2027-04-13T05:00:00",
+    "QTD_SALDO": 57000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 185,
+    "CodRecurso": "IMP-01",
+    "DtIniPlan": "2027-04-04T14:30:00",
+    "QTD_SALDO": 35500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 186,
+    "CodRecurso": "LAM-02",
+    "DtIniPlan": "2027-04-05T06:00:00",
+    "QTD_SALDO": 35500,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 187,
+    "CodRecurso": "REB-01",
+    "DtIniPlan": "2027-04-12T02:30:00",
+    "QTD_SALDO": 35500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 188,
+    "CodRecurso": "IMP-04",
+    "DtIniPlan": "2027-04-04T17:30:00",
+    "QTD_SALDO": 32000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 189,
+    "CodRecurso": "REB-03",
+    "DtIniPlan": "2027-04-16T18:30:00",
+    "QTD_SALDO": 32000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 190,
+    "CodRecurso": "IMP-02",
+    "DtIniPlan": "2027-04-11T18:00:00",
+    "QTD_SALDO": 12000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 191,
+    "CodRecurso": "LAM-01",
+    "DtIniPlan": "2027-04-13T00:00:00",
+    "QTD_SALDO": 12000,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 192,
+    "CodRecurso": "REB-02",
+    "DtIniPlan": "2027-04-16T20:00:00",
+    "QTD_SALDO": 12000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 193,
+    "CodRecurso": "IMP-03",
+    "DtIniPlan": "2027-04-13T05:30:00",
+    "QTD_SALDO": 29000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 194,
+    "CodRecurso": "LAM-03",
+    "DtIniPlan": "2027-04-14T12:30:00",
+    "QTD_SALDO": 29000,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 195,
+    "CodRecurso": "REB-03",
+    "DtIniPlan": "2027-04-19T07:00:00",
+    "QTD_SALDO": 29000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 196,
+    "CodRecurso": "IMP-01",
+    "DtIniPlan": "2027-04-14T08:30:00",
+    "QTD_SALDO": 46500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 197,
+    "CodRecurso": "LAM-02",
+    "DtIniPlan": "2027-04-14T19:00:00",
+    "QTD_SALDO": 46500,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 198,
+    "CodRecurso": "REB-01",
+    "DtIniPlan": "2027-04-21T06:00:00",
+    "QTD_SALDO": 46500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 199,
+    "CodRecurso": "IMP-04",
+    "DtIniPlan": "2027-04-14T09:30:00",
+    "QTD_SALDO": 13000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 200,
+    "CodRecurso": "LAM-01",
+    "DtIniPlan": "2027-04-16T10:00:00",
+    "QTD_SALDO": 13000,
+    "CodSetor": "02-LAM"
+  },
+  {
+    "id": 201,
+    "CodRecurso": "REB-02",
+    "DtIniPlan": "2027-04-23T23:30:00",
+    "QTD_SALDO": 13000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 202,
+    "CodRecurso": "IMP-03",
+    "DtIniPlan": "2027-04-16T07:30:00",
+    "QTD_SALDO": 37000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 203,
+    "CodRecurso": "REB-01",
+    "DtIniPlan": "2027-04-25T03:00:00",
+    "QTD_SALDO": 37000,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 204,
+    "CodRecurso": "IMP-04",
+    "DtIniPlan": "2027-04-19T00:00:00",
+    "QTD_SALDO": 44500,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 205,
+    "CodRecurso": "REB-03",
+    "DtIniPlan": "2027-04-27T09:00:00",
+    "QTD_SALDO": 44500,
+    "CodSetor": "03-REB"
+  },
+  {
+    "id": 206,
+    "CodRecurso": "IMP-02",
+    "DtIniPlan": "2027-04-20T09:00:00",
+    "QTD_SALDO": 17000,
+    "CodSetor": "01-IMP"
+  },
+  {
+    "id": 207,
+    "CodRecurso": "REB-01",
+    "DtIniPlan": "2027-04-28T04:30:00",
+    "QTD_SALDO": 17000,
+    "CodSetor": "03-REB"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "CodRecurso": "IMP-01",
+    "CodSetor": "01-IMP"
+  },
+  {
+    "CodRecurso": "IMP-02",
+    "CodSetor": "01-IMP"
+  },
+  {
+    "CodRecurso": "IMP-03",
+    "CodSetor": "01-IMP"
+  },
+  {
+    "CodRecurso": "IMP-04",
+    "CodSetor": "01-IMP"
+  },
+  {
+    "CodRecurso": "LAM-01",
+    "CodSetor": "02-LAM"
+  },
+  {
+    "CodRecurso": "LAM-02",
+    "CodSetor": "02-LAM"
+  },
+  {
+    "CodRecurso": "LAM-03",
+    "CodSetor": "02-LAM"
+  },
+  {
+    "CodRecurso": "REB-01",
+    "CodSetor": "03-REB"
+  },
+  {
+    "CodRecurso": "REB-02",
+    "CodSetor": "03-REB"
+  },
+  {
+    "CodRecurso": "REB-03",
+    "CodSetor": "03-REB"
+  }
+]

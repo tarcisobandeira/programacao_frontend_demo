@@ -1,0 +1,83 @@
+@media print {
+  @page { size: landscape; margin: 10mm; }
+
+  :global(html), :global(body) { background: #fff !important; }
+
+  :global(body) * { visibility: hidden !important; }
+  .areaImpressao, .areaImpressao * { visibility: visible !important; }
+
+  .areaImpressao {
+    display: block !important;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    overflow: visible !important;
+    height: auto !important;
+    color: #000 !important;
+    background: #fff !important;
+  }
+
+  .areaImpressao :global(table) {
+    width: 100% !important;
+    font-size: 9px !important;
+    table-layout: auto !important;
+  }
+
+  .areaImpressao :global(.print-table) :global(tbody) :global(tr:nth-child(10n):not(:last-child)) {
+    break-after: page !important;
+    page-break-after: always !important;
+  }
+
+  .areaImpressao :global(th),
+  .areaImpressao :global(td) {
+    color: #000 !important;
+    background: #fff !important;
+    border: 1px solid #999 !important;
+    white-space: normal !important;
+    word-break: break-word !important;
+    overflow: hidden !important;
+    vertical-align: middle !important;
+    padding: 1px 3px !important;
+  }
+
+  .areaImpressao :global(tr) {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  .areaImpressao :global(th.print-truncate),
+  .areaImpressao :global(td.print-truncate) {
+    max-width: 90px !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+  }
+
+  .areaImpressao :global(th.print-narrow),
+  .areaImpressao :global(td.print-narrow) {
+    max-width: 48px !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+  }
+
+  .areaImpressao :global(.print-nowrap),
+  .areaImpressao :global(.empenho-linha.empenho-nowrap) {
+    white-space: nowrap !important;
+    word-break: normal !important;
+  }
+
+  .areaImpressao :global(.print-plain) {
+    color: #000 !important;
+    text-decoration: none !important;
+  }
+
+  .areaImpressao :global(.empenho-linha) {
+    overflow: visible !important;
+    text-overflow: clip !important;
+    white-space: normal !important;
+    word-break: break-word !important;
+    max-width: none !important;
+  }
+}
