@@ -97,16 +97,18 @@ Login fixo: em modo demo o visitante já entra logado.
 ## 7. README público
 
 - [x] `README.md`: o que é o projeto, cada tela e seus recursos, stack, como rodar, variáveis de ambiente, como funciona o modo demo, regeneração dos dados e estrutura de pastas
-- [ ] Preencher o link "Demo online" no topo do README depois do deploy
+- [x] Link "Demo online" no topo do README
 - [ ] (Opcional) Screenshots
 
 ---
 
 ## 8. Publicar no GitHub
 
-- [ ] Criar repositório `programacao_frontend_demo` no GitHub (público)
-- [ ] `git remote add origin <url>`
-- [ ] `git push -u origin main`
+- [x] Repositório público criado e `main` enviada: https://github.com/tarcisobandeira/programacao_frontend_demo
+- [x] Modo demo ligado por padrão (só desliga com `NEXT_PUBLIC_DEMO=false`), então o deploy não precisa de variável de ambiente
+- [x] `npm run build` de produção passando
+- [x] Deploy na Vercel: https://programacaofrontenddemo.vercel.app (cada push na `main` publica de novo)
+- [x] Link do deploy no topo do README e no campo "Website" do repositório
 
 ---
 

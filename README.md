@@ -2,7 +2,7 @@
 
 Painel web para acompanhar a **programação de produção** de uma indústria de embalagens flexíveis: o que cada máquina vai produzir, quando, para qual cliente, com quais materiais e seguindo quais parâmetros técnicos (protocolos).
 
-> **🔗 Demo online:** _em breve_ <!-- substituir pelo link do deploy -->
+> **🔗 Demo online:** <https://programacaofrontenddemo.vercel.app>
 
 Esta é a **versão demo pública**: todos os dados são **fictícios**, gerados por script, e nenhuma alteração é gravada. É possível navegar por todas as telas, inclusive as administrativas, sem login.
 
